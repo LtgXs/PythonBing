@@ -11,9 +11,9 @@
 ||*Copyright: 上空から見たソマロイ橋、トロムソ、ノルウェー (© Roberto Moiola/Sysaworld/Getty Images)*
 ||
 |||
-|2026-11-28|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.VltavaPrague_EN-IN7319350687_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.VltavaPrague_EN-IN7319350687_UHD.jpg)|
-||*Copyright: Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)*
+|2026-11-29|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-IN7715485918_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-IN7715485918_UHD.jpg)|
+||*Copyright: Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)*
 ||
 |||
 |2026-11-29|**Region: pt-BR**||
