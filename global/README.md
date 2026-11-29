@@ -11,9 +11,9 @@
 ||*Copyright: クイラング、トロッターニッシュ半島、スカイ島、スコットランド (© Matt Anderson Photography/Getty Images)*
 ||
 |||
-|2026-11-29|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-IN7715485918_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-IN7715485918_UHD.jpg)|
-||*Copyright: Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)*
+|2026-11-30|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-IN7608776732_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-IN7608776732_UHD.jpg)|
+||*Copyright: The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)*
 ||
 |||
 |2026-11-30|**Region: pt-BR**||
