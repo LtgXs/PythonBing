@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-11-29
-![](https://www.bing.com/th?id=OHR.VltavaPrague_EN-GB9335121200_UHD.jpg&w=1000)Download: [Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](https://www.bing.com/th?id=OHR.VltavaPrague_EN-GB9335121200_UHD.jpg)
+Update: 2026-11-30
+![](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-GB9867775795_UHD.jpg&w=1000)Download: [Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-GB9867775795_UHD.jpg)
 
 Auto get programm by LtgX
