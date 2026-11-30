@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-11-30
-![](https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg&w=1000)Download: [奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)](https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg)
+Update: 2026-12-01
+![](https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&w=1000)Download: [帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg)
 
 Auto get programm by LtgX
