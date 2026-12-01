@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-01
-![](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-GB0968932187_UHD.jpg&w=1000)Download: [The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-GB0968932187_UHD.jpg)
+Update: 2026-12-02
+![](https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-GB9528770369_UHD.jpg&w=1000)Download: [Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-GB9528770369_UHD.jpg)
 
 Auto get programm by LtgX

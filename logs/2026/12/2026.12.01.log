@@ -1,0 +1,60 @@
+
+Program started at 06:20:26
+Operating System Name: Linux
+Operating System Version: #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervm3lb7s
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[06:20:26] Start geting CN Bing Wallpaper
+[06:20:26] Successful get url: https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg
+[06:20:26] Image saved to img/background.jpg
+[06:20:26] Info saved to README.md
+[06:20:26] Image saved to history/2026/12/01.md
+[06:20:26] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-01 01:20:26.514247-05:00
+[06:20:26] Successful get url: https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg
+[06:20:26] Picture infomations saved to  global/en-US/README.md
+[06:20:26] Picture infomations saved to global/en-US/history/2026/12/01_en-US.md
+[06:20:26] Start geting global Bing Wallpaper, region=ja-JP, local time is 2026-12-01 15:20:26.809375+09:00
+[06:20:26] Successful get url: https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_UHD.jpg
+[06:20:27] Picture infomations saved to  global/ja-JP/README.md
+[06:20:27] Picture infomations saved to global/ja-JP/history/2026/12/01_ja-JP.md
+[06:20:27] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-01 11:50:27.113104+05:30
+[06:20:27] Successful get url: https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-IN7975920153_UHD.jpg
+[06:20:27] Picture infomations saved to  global/en-IN/README.md
+[06:20:27] Picture infomations saved to global/en-IN/history/2026/12/01_en-IN.md
+[06:20:27] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-01 03:20:27.360959-03:00
+[06:20:27] Successful get url: https://www.bing.com/th?id=OHR.EmperorAntarctica_PT-BR4857749452_UHD.jpg
+[06:20:27] Picture infomations saved to  global/pt-BR/README.md
+[06:20:27] Picture infomations saved to global/pt-BR/history/2026/12/02_pt-BR.md
+[06:20:27] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-01 07:20:27.635447+01:00
+[06:20:27] Successful get url: https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-FR3759602204_UHD.jpg
+[06:20:27] Picture infomations saved to  global/fr-FR/README.md
+[06:20:27] Picture infomations saved to global/fr-FR/history/2026/12/01_fr-FR.md
+[06:20:27] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-01 07:20:27.853950+01:00
+[06:20:27] Successful get url: https://www.bing.com/th?id=OHR.EmperorAntarctica_DE-DE3841709810_UHD.jpg
+[06:20:28] Picture infomations saved to  global/de-DE/README.md
+[06:20:28] Picture infomations saved to global/de-DE/history/2026/12/01_de-DE.md
+[06:20:28] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-01 01:20:28.191675-05:00
+[06:20:28] Successful get url: https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-CA9624004180_UHD.jpg
+[06:20:28] Picture infomations saved to  global/en-CA/README.md
+[06:20:28] Picture infomations saved to global/en-CA/history/2026/12/02_en-CA.md
+[06:20:28] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-01 06:20:28.807697+00:00
+[06:20:28] Successful get url: https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-GB9528770369_UHD.jpg
+[06:20:29] Picture infomations saved to  global/en-GB/README.md
+[06:20:29] Picture infomations saved to global/en-GB/history/2026/12/02_en-GB.md
+[06:20:29] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-01 07:20:29.113431+01:00
+[06:20:29] Successful get url: https://www.bing.com/th?id=OHR.EmperorAntarctica_IT-IT6418038587_UHD.jpg
+[06:20:29] Picture infomations saved to  global/it-IT/README.md
+[06:20:29] Picture infomations saved to global/it-IT/history/2026/12/01_it-IT.md
+[06:20:29] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-01 07:20:29.560132+01:00
+[06:20:29] Successful get url: https://www.bing.com/th?id=OHR.EmperorAntarctica_ES-ES7170202449_UHD.jpg
+[06:20:29] Picture infomations saved to  global/es-ES/README.md
+[06:20:29] Picture infomations saved to global/es-ES/history/2026/12/01_es-ES.md
+[06:20:29] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-01 01:20:29.881042-05:00
+[06:20:29] Successful get url: https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-CA7931777936_UHD.jpg
+[06:20:30] Picture infomations saved to  global/fr-CA/README.md
+[06:20:30] Picture infomations saved to global/fr-CA/history/2026/12/02_fr-CA.md
+Program exit at 06:20:30
