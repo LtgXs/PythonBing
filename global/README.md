@@ -1,9 +1,9 @@
 ## Today's Bing Wallpaper
 |      |      |      |
 | :----: | :----: | :----: |
-|2026-12-02|**Region: en-US**||
-||![](https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)|
-||*Copyright: Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)*
+|2026-12-03|**Region: en-US**||
+||![](https://www.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg)|
+||*Copyright: The historic city of Valletta, Malta (© RudyBalasko/Getty Images)*
 ||
 |||
 |2026-12-02|**Region: ja-JP**||

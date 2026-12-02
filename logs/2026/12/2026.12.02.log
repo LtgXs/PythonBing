@@ -58,3 +58,63 @@ Python Interpreter Name: CPython
 [06:49:26] Picture infomations saved to  global/fr-CA/README.md
 [06:49:26] Picture infomations saved to global/fr-CA/history/2026/12/03_fr-CA.md
 Program exit at 06:49:26
+
+Program started at 13:26:09
+Operating System Name: Linux
+Operating System Version: #19-Ubuntu SMP PREEMPT Tue Nov 10 20:30:58 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: ip-10-0-143-211
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[13:26:09] Start geting CN Bing Wallpaper
+[13:26:09] Successful get url: https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg
+[13:26:09] Image saved to img/background.jpg
+[13:26:09] Info saved to README.md
+[13:26:09] Image saved to history/2026/12/02.md
+[13:26:09] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-02 08:26:09.699561-05:00
+[13:26:09] Successful get url: https://www.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg
+[13:26:09] Picture infomations saved to  global/en-US/README.md
+[13:26:09] Picture infomations saved to global/en-US/history/2026/12/03_en-US.md
+[13:26:09] Start geting global Bing Wallpaper, region=ja-JP, local time is 2026-12-02 22:26:09.910322+09:00
+[13:26:09] Successful get url: https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_UHD.jpg
+[13:26:10] Picture infomations saved to  global/ja-JP/README.md
+[13:26:10] Picture infomations saved to global/ja-JP/history/2026/12/02_ja-JP.md
+[13:26:10] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-02 18:56:10.297706+05:30
+[13:26:10] Successful get url: https://www.bing.com/th?id=OHR.ValettaSunrise_EN-IN8479375270_UHD.jpg
+[13:26:10] Picture infomations saved to  global/en-IN/README.md
+[13:26:10] Picture infomations saved to global/en-IN/history/2026/12/02_en-IN.md
+[13:26:10] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-02 10:26:10.563562-03:00
+[13:26:10] Successful get url: https://www.bing.com/th?id=OHR.ValettaSunrise_PT-BR7022481952_UHD.jpg
+[13:26:10] Picture infomations saved to  global/pt-BR/README.md
+[13:26:10] Picture infomations saved to global/pt-BR/history/2026/12/03_pt-BR.md
+[13:26:10] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-02 14:26:10.885496+01:00
+[13:26:10] Successful get url: https://www.bing.com/th?id=OHR.ValettaSunrise_FR-FR3681826465_UHD.jpg
+[13:26:11] Picture infomations saved to  global/fr-FR/README.md
+[13:26:11] Picture infomations saved to global/fr-FR/history/2026/12/02_fr-FR.md
+[13:26:11] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-02 14:26:11.137317+01:00
+[13:26:11] Successful get url: https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_UHD.jpg
+[13:26:11] Picture infomations saved to  global/de-DE/README.md
+[13:26:11] Picture infomations saved to global/de-DE/history/2026/12/02_de-DE.md
+[13:26:11] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-02 08:26:11.411254-05:00
+[13:26:11] Successful get url: https://www.bing.com/th?id=OHR.ValettaSunrise_EN-CA4720770252_UHD.jpg
+[13:26:11] Picture infomations saved to  global/en-CA/README.md
+[13:26:11] Picture infomations saved to global/en-CA/history/2026/12/03_en-CA.md
+[13:26:11] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-02 13:26:11.632092+00:00
+[13:26:11] Successful get url: https://www.bing.com/th?id=OHR.ValettaSunrise_EN-GB2954604986_UHD.jpg
+[13:26:11] Picture infomations saved to  global/en-GB/README.md
+[13:26:11] Picture infomations saved to global/en-GB/history/2026/12/03_en-GB.md
+[13:26:11] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-02 14:26:11.801708+01:00
+[13:26:11] Successful get url: https://www.bing.com/th?id=OHR.ValettaSunrise_IT-IT6961262669_UHD.jpg
+[13:26:12] Picture infomations saved to  global/it-IT/README.md
+[13:26:12] Picture infomations saved to global/it-IT/history/2026/12/02_it-IT.md
+[13:26:12] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-02 14:26:12.204087+01:00
+[13:26:12] Successful get url: https://www.bing.com/th?id=OHR.ValettaSunrise_ES-ES7433688038_UHD.jpg
+[13:26:12] Picture infomations saved to  global/es-ES/README.md
+[13:26:12] Picture infomations saved to global/es-ES/history/2026/12/02_es-ES.md
+[13:26:12] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-02 08:26:12.394264-05:00
+[13:26:12] Successful get url: https://www.bing.com/th?id=OHR.ValettaSunrise_FR-CA9725687188_UHD.jpg
+[13:26:12] Picture infomations saved to  global/fr-CA/README.md
+[13:26:12] Picture infomations saved to global/fr-CA/history/2026/12/03_fr-CA.md
+Program exit at 13:26:12
