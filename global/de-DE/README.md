@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-01
-![](https://www.bing.com/th?id=OHR.EmperorAntarctica_DE-DE3841709810_UHD.jpg&w=1000)Download: [Kaiserpinguine, Königin-Maud-Land, Antarktis (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_DE-DE3841709810_UHD.jpg)
+Update: 2026-12-02
+![](https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_UHD.jpg&w=1000)Download: [Die Altstadt von Valletta, Malta (© RudyBalasko/Getty Images)](https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_UHD.jpg)
 
 Auto get programm by LtgX

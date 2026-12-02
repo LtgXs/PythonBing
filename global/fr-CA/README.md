@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-02
-![](https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-CA7931777936_UHD.jpg&w=1000)Download: [Manchots empereurs, Terre de la Reine-Maud, Antarctique (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-CA7931777936_UHD.jpg)
+Update: 2026-12-03
+![](https://www.bing.com/th?id=OHR.ValettaSunrise_FR-CA9725687188_UHD.jpg&w=1000)Download: [La ville historique de La Valette, Malte (© RudyBalasko/Getty Images)](https://www.bing.com/th?id=OHR.ValettaSunrise_FR-CA9725687188_UHD.jpg)
 
 Auto get programm by LtgX
