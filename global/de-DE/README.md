@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-02
-![](https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_UHD.jpg&w=1000)Download: [Die Altstadt von Valletta, Malta (© RudyBalasko/Getty Images)](https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_UHD.jpg)
+Update: 2026-12-03
+![](https://www.bing.com/th?id=OHR.FicasBenghalensis_DE-DE0055546952_UHD.jpg&w=1000)Download: [Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien (© Vincent Grafhorst/Minden Pictures)](https://www.bing.com/th?id=OHR.FicasBenghalensis_DE-DE0055546952_UHD.jpg)
 
 Auto get programm by LtgX

@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-02
-![](https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_UHD.jpg&w=1000)Download: [歴史ある街バレッタ、マルタ (© RudyBalasko/Getty Images)](https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_UHD.jpg)
+Update: 2026-12-03
+![](https://www.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_UHD.jpg&w=1000)Download: [アーチ状の遺跡に根を張るベンガルボダイジュ、ランタンボール国立公園、インド (© Vincent Grafhorst/Minden Pictures)](https://www.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_UHD.jpg)
 
 Auto get programm by LtgX
