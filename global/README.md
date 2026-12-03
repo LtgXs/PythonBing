@@ -6,9 +6,9 @@
 ||*Copyright: Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)*
 ||
 |||
-|2026-12-03|**Region: ja-JP**||
-||![](https://www.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_UHD.jpg)|
-||*Copyright: アーチ状の遺跡に根を張るベンガルボダイジュ、ランタンボール国立公園、インド (© Vincent Grafhorst/Minden Pictures)*
+|2026-12-04|**Region: ja-JP**||
+||![](https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_UHD.jpg)|
+||*Copyright: チーターの母子、サンブル、ケニア (© Andy Rouse/Nature Picture Library)*
 ||
 |||
 |2026-12-03|**Region: en-IN**||

@@ -58,3 +58,63 @@ Python Interpreter Name: CPython
 [11:27:07] Picture infomations saved to  global/fr-CA/README.md
 [11:27:07] Picture infomations saved to global/fr-CA/history/2026/12/04_fr-CA.md
 Program exit at 11:27:07
+
+Program started at 17:42:27
+Operating System Name: Linux
+Operating System Version: #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervm5g69j
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[17:42:27] Start geting CN Bing Wallpaper
+[17:42:27] Successful get url: https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg
+[17:42:28] Image saved to img/background.jpg
+[17:42:28] Info saved to README.md
+[17:42:28] Image saved to history/2026/12/04.md
+[17:42:28] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-03 12:42:28.147865-05:00
+[17:42:28] Successful get url: https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg
+[17:42:28] Picture infomations saved to  global/en-US/README.md
+[17:42:28] Picture infomations saved to global/en-US/history/2026/12/04_en-US.md
+[17:42:28] Start geting global Bing Wallpaper, region=ja-JP, local time is 2026-12-04 02:42:28.321764+09:00
+[17:42:28] Successful get url: https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_UHD.jpg
+[17:42:28] Picture infomations saved to  global/ja-JP/README.md
+[17:42:28] Picture infomations saved to global/ja-JP/history/2026/12/04_ja-JP.md
+[17:42:28] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-03 23:12:28.566218+05:30
+[17:42:28] Successful get url: https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-IN3320512938_UHD.jpg
+[17:42:28] Picture infomations saved to  global/en-IN/README.md
+[17:42:28] Picture infomations saved to global/en-IN/history/2026/12/03_en-IN.md
+[17:42:28] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-03 14:42:28.737553-03:00
+[17:42:28] Successful get url: https://www.bing.com/th?id=OHR.FicasBenghalensis_PT-BR4607538254_UHD.jpg
+[17:42:29] Picture infomations saved to  global/pt-BR/README.md
+[17:42:29] Picture infomations saved to global/pt-BR/history/2026/12/04_pt-BR.md
+[17:42:29] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-03 18:42:29.015401+01:00
+[17:42:29] Successful get url: https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-FR8483922744_UHD.jpg
+[17:42:29] Picture infomations saved to  global/fr-FR/README.md
+[17:42:29] Picture infomations saved to global/fr-FR/history/2026/12/03_fr-FR.md
+[17:42:29] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-03 18:42:29.154642+01:00
+[17:42:29] Successful get url: https://www.bing.com/th?id=OHR.FicasBenghalensis_DE-DE0055546952_UHD.jpg
+[17:42:29] Picture infomations saved to  global/de-DE/README.md
+[17:42:29] Picture infomations saved to global/de-DE/history/2026/12/03_de-DE.md
+[17:42:29] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-03 12:42:29.291913-05:00
+[17:42:29] Successful get url: https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-CA9767595945_UHD.jpg
+[17:42:29] Picture infomations saved to  global/en-CA/README.md
+[17:42:29] Picture infomations saved to global/en-CA/history/2026/12/04_en-CA.md
+[17:42:29] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-03 17:42:29.414977+00:00
+[17:42:29] Successful get url: https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-GB5925866069_UHD.jpg
+[17:42:29] Picture infomations saved to  global/en-GB/README.md
+[17:42:29] Picture infomations saved to global/en-GB/history/2026/12/04_en-GB.md
+[17:42:29] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-03 18:42:29.587325+01:00
+[17:42:29] Successful get url: https://www.bing.com/th?id=OHR.FicasBenghalensis_IT-IT7386722000_UHD.jpg
+[17:42:29] Picture infomations saved to  global/it-IT/README.md
+[17:42:29] Picture infomations saved to global/it-IT/history/2026/12/03_it-IT.md
+[17:42:29] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-03 18:42:29.813411+01:00
+[17:42:29] Successful get url: https://www.bing.com/th?id=OHR.FicasBenghalensis_ES-ES7672672064_UHD.jpg
+[17:42:29] Picture infomations saved to  global/es-ES/README.md
+[17:42:29] Picture infomations saved to global/es-ES/history/2026/12/03_es-ES.md
+[17:42:29] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-03 12:42:29.970713-05:00
+[17:42:30] Successful get url: https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-CA5942727388_UHD.jpg
+[17:42:30] Picture infomations saved to  global/fr-CA/README.md
+[17:42:30] Picture infomations saved to global/fr-CA/history/2026/12/04_fr-CA.md
+Program exit at 17:42:30

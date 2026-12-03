@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-03
-![](https://www.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_UHD.jpg&w=1000)Download: [アーチ状の遺跡に根を張るベンガルボダイジュ、ランタンボール国立公園、インド (© Vincent Grafhorst/Minden Pictures)](https://www.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_UHD.jpg)
+Update: 2026-12-04
+![](https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_UHD.jpg&w=1000)Download: [チーターの母子、サンブル、ケニア (© Andy Rouse/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_UHD.jpg)
 
 Auto get programm by LtgX
