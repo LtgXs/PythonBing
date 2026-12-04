@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-03
-![](https://www.bing.com/th?id=OHR.FicasBenghalensis_ES-ES7672672064_UHD.jpg&w=1000)Download: [Baniano indio sobre un arco en ruinas, Parque Nacional de Ranthambore, India (© Vincent Grafhorst/Minden Pictures)](https://www.bing.com/th?id=OHR.FicasBenghalensis_ES-ES7672672064_UHD.jpg)
+Update: 2026-12-04
+![](https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_UHD.jpg&w=1000)Download: [Hembra de guepardo y su cría, Samburu, Kenia (© Andy Rouse/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_UHD.jpg)
 
 Auto get programm by LtgX

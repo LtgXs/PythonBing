@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-04
-![](https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg&w=1000)Download: [雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg)
+Update: 2026-12-05
+![](https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg&w=1000)Download: [鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)](https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg)
 
 Auto get programm by LtgX

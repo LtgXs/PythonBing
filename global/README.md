@@ -1,59 +1,59 @@
 ## Today's Bing Wallpaper
 |      |      |      |
 | :----: | :----: | :----: |
-|2026-12-04|**Region: en-US**||
-||![](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg)|
-||*Copyright: Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)*
+|2026-12-05|**Region: en-US**||
+||![](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg)|
+||*Copyright: Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)*
 ||
 |||
-|2026-12-04|**Region: ja-JP**||
-||![](https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_UHD.jpg)|
-||*Copyright: チーターの母子、サンブル、ケニア (© Andy Rouse/Nature Picture Library)*
+|2026-12-05|**Region: ja-JP**||
+||![](https://www.bing.com/th?id=OHR.SanibelMangroves_JA-JP9170961291_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.SanibelMangroves_JA-JP9170961291_UHD.jpg)|
+||*Copyright: ボウマンズ・ビーチのマングローブ水路、サニベル島、フロリダ州、アメリカ (© Diana Robinson Photography/Getty Images)*
 ||
 |||
-|2026-12-03|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-IN3320512938_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-IN3320512938_UHD.jpg)|
-||*Copyright: Indian banyan tree on arch ruin, Ranthambore National Park (© Vincent Grafhorst/Minden Pictures)*
+|2026-12-04|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.CheetahLove_EN-IN8834942764_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CheetahLove_EN-IN8834942764_UHD.jpg)|
+||*Copyright: Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)*
 ||
 |||
-|2026-12-04|**Region: pt-BR**||
-||![](https://www.bing.com/th?id=OHR.FicasBenghalensis_PT-BR4607538254_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FicasBenghalensis_PT-BR4607538254_UHD.jpg)|
-||*Copyright: Figueira-de-bengala sobre ruína em arco, Parque Nacional de Ranthambore, Índia (© Vincent Grafhorst/Minden Pictures)*
+|2026-12-05|**Region: pt-BR**||
+||![](https://www.bing.com/th?id=OHR.CheetahLove_PT-BR0231011800_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CheetahLove_PT-BR0231011800_UHD.jpg)|
+||*Copyright: Fêmea de guepardo e filhote, Samburu, Quênia (© Andy Rouse/Nature Picture Library)*
 ||
 |||
-|2026-12-03|**Region: fr-FR**||
-||![](https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-FR8483922744_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-FR8483922744_UHD.jpg)|
-||*Copyright: Banyan indien sur une arche en ruines, Parc national de Ranthambore, Inde (© Vincent Grafhorst/Minden Pictures)*
+|2026-12-04|**Region: fr-FR**||
+||![](https://www.bing.com/th?id=OHR.CheetahLove_FR-FR2952592865_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CheetahLove_FR-FR2952592865_UHD.jpg)|
+||*Copyright: Guéparde et son petit, Samburu, Kenya (© Andy Rouse/Nature Picture Library)*
 ||
 |||
-|2026-12-03|**Region: de-DE**||
-||![](https://www.bing.com/th?id=OHR.FicasBenghalensis_DE-DE0055546952_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FicasBenghalensis_DE-DE0055546952_UHD.jpg)|
-||*Copyright: Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien (© Vincent Grafhorst/Minden Pictures)*
+|2026-12-04|**Region: de-DE**||
+||![](https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_UHD.jpg)|
+||*Copyright: Gepardenweibchen mit Jungtier, Samburu, Kenia (© Andy Rouse/Nature Picture Library)*
 ||
 |||
-|2026-12-04|**Region: en-CA**||
-||![](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-CA9767595945_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-CA9767595945_UHD.jpg)|
-||*Copyright: Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)*
+|2026-12-05|**Region: en-CA**||
+||![](https://www.bing.com/th?id=OHR.CheetahLove_EN-CA0189833149_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CheetahLove_EN-CA0189833149_UHD.jpg)|
+||*Copyright: Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)*
 ||
 |||
-|2026-12-04|**Region: en-GB**||
-||![](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-GB5925866069_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-GB5925866069_UHD.jpg)|
-||*Copyright: Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)*
+|2026-12-05|**Region: en-GB**||
+||![](https://www.bing.com/th?id=OHR.CheetahLove_EN-GB3627847747_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CheetahLove_EN-GB3627847747_UHD.jpg)|
+||*Copyright: Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)*
 ||
 |||
-|2026-12-03|**Region: it-IT**||
-||![](https://www.bing.com/th?id=OHR.FicasBenghalensis_IT-IT7386722000_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FicasBenghalensis_IT-IT7386722000_UHD.jpg)|
-||*Copyright: Baniano sulle rovine di un arco, Parco Nazionale di Ranthambore, India (© Vincent Grafhorst/Minden Pictures)*
+|2026-12-04|**Region: it-IT**||
+||![](https://www.bing.com/th?id=OHR.CheetahLove_IT-IT8909260700_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CheetahLove_IT-IT8909260700_UHD.jpg)|
+||*Copyright: Un ghepardo col suo cucciolo, Samburu, Kenya (© Andy Rouse/Nature Picture Library)*
 ||
 |||
-|2026-12-03|**Region: es-ES**||
-||![](https://www.bing.com/th?id=OHR.FicasBenghalensis_ES-ES7672672064_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FicasBenghalensis_ES-ES7672672064_UHD.jpg)|
-||*Copyright: Baniano indio sobre un arco en ruinas, Parque Nacional de Ranthambore, India (© Vincent Grafhorst/Minden Pictures)*
+|2026-12-04|**Region: es-ES**||
+||![](https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_UHD.jpg)|
+||*Copyright: Hembra de guepardo y su cría, Samburu, Kenia (© Andy Rouse/Nature Picture Library)*
 ||
 |||
-|2026-12-04|**Region: fr-CA**||
-||![](https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-CA5942727388_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-CA5942727388_UHD.jpg)|
-||*Copyright: Banian indien sur une arche en ruine, parc national de Ranthambore, Inde (© Vincent Grafhorst/Minden Pictures)*
+|2026-12-05|**Region: fr-CA**||
+||![](https://www.bing.com/th?id=OHR.CheetahLove_FR-CA0085123942_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CheetahLove_FR-CA0085123942_UHD.jpg)|
+||*Copyright: Guéparde et son petit, Samburu, Kenya (© Andy Rouse/Nature Picture Library)*
 ||
 |||
 
