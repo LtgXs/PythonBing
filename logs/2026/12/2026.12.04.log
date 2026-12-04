@@ -58,3 +58,63 @@ Python Interpreter Name: CPython
 [17:54:07] Picture infomations saved to  global/fr-CA/README.md
 [17:54:07] Picture infomations saved to global/fr-CA/history/2026/12/05_fr-CA.md
 Program exit at 17:54:07
+
+Program started at 22:56:02
+Operating System Name: Linux
+Operating System Version: #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervm5g69j
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[22:56:02] Start geting CN Bing Wallpaper
+[22:56:04] Successful get url: https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg
+[22:56:04] Image saved to img/background.jpg
+[22:56:04] Info saved to README.md
+[22:56:04] Image saved to history/2026/12/05.md
+[22:56:04] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-04 17:56:04.723091-05:00
+[22:56:04] Successful get url: https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg
+[22:56:04] Picture infomations saved to  global/en-US/README.md
+[22:56:04] Picture infomations saved to global/en-US/history/2026/12/05_en-US.md
+[22:56:04] Start geting global Bing Wallpaper, region=ja-JP, local time is 2026-12-05 07:56:04.902857+09:00
+[22:56:04] Successful get url: https://www.bing.com/th?id=OHR.SanibelMangroves_JA-JP9170961291_UHD.jpg
+[22:56:05] Picture infomations saved to  global/ja-JP/README.md
+[22:56:05] Picture infomations saved to global/ja-JP/history/2026/12/05_ja-JP.md
+[22:56:05] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-05 04:26:05.077347+05:30
+[22:56:05] Successful get url: https://www.bing.com/th?id=OHR.SanibelMangroves_EN-IN9001508760_UHD.jpg
+[22:56:05] Picture infomations saved to  global/en-IN/README.md
+[22:56:05] Picture infomations saved to global/en-IN/history/2026/12/05_en-IN.md
+[22:56:05] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-04 19:56:05.208008-03:00
+[22:56:05] Successful get url: https://www.bing.com/th?id=OHR.CheetahLove_PT-BR0231011800_UHD.jpg
+[22:56:05] Picture infomations saved to  global/pt-BR/README.md
+[22:56:05] Picture infomations saved to global/pt-BR/history/2026/12/05_pt-BR.md
+[22:56:05] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-04 23:56:05.467643+01:00
+[22:56:05] Successful get url: https://www.bing.com/th?id=OHR.CheetahLove_FR-FR2952592865_UHD.jpg
+[22:56:05] Picture infomations saved to  global/fr-FR/README.md
+[22:56:05] Picture infomations saved to global/fr-FR/history/2026/12/04_fr-FR.md
+[22:56:05] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-04 23:56:05.620411+01:00
+[22:56:05] Successful get url: https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_UHD.jpg
+[22:56:05] Picture infomations saved to  global/de-DE/README.md
+[22:56:05] Picture infomations saved to global/de-DE/history/2026/12/04_de-DE.md
+[22:56:05] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-04 17:56:05.902743-05:00
+[22:56:05] Successful get url: https://www.bing.com/th?id=OHR.CheetahLove_EN-CA0189833149_UHD.jpg
+[22:56:06] Picture infomations saved to  global/en-CA/README.md
+[22:56:06] Picture infomations saved to global/en-CA/history/2026/12/05_en-CA.md
+[22:56:06] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-04 22:56:06.111838+00:00
+[22:56:06] Successful get url: https://www.bing.com/th?id=OHR.CheetahLove_EN-GB3627847747_UHD.jpg
+[22:56:06] Picture infomations saved to  global/en-GB/README.md
+[22:56:06] Picture infomations saved to global/en-GB/history/2026/12/05_en-GB.md
+[22:56:06] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-04 23:56:06.230936+01:00
+[22:56:06] Successful get url: https://www.bing.com/th?id=OHR.CheetahLove_IT-IT8909260700_UHD.jpg
+[22:56:06] Picture infomations saved to  global/it-IT/README.md
+[22:56:06] Picture infomations saved to global/it-IT/history/2026/12/04_it-IT.md
+[22:56:06] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-04 23:56:06.378227+01:00
+[22:56:06] Successful get url: https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_UHD.jpg
+[22:56:06] Picture infomations saved to  global/es-ES/README.md
+[22:56:06] Picture infomations saved to global/es-ES/history/2026/12/04_es-ES.md
+[22:56:06] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-04 17:56:06.484541-05:00
+[22:56:06] Successful get url: https://www.bing.com/th?id=OHR.CheetahLove_FR-CA0085123942_UHD.jpg
+[22:56:06] Picture infomations saved to  global/fr-CA/README.md
+[22:56:06] Picture infomations saved to global/fr-CA/history/2026/12/05_fr-CA.md
+Program exit at 22:56:06

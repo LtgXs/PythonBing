@@ -11,9 +11,9 @@
 ||*Copyright: ボウマンズ・ビーチのマングローブ水路、サニベル島、フロリダ州、アメリカ (© Diana Robinson Photography/Getty Images)*
 ||
 |||
-|2026-12-04|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.CheetahLove_EN-IN8834942764_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CheetahLove_EN-IN8834942764_UHD.jpg)|
-||*Copyright: Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)*
+|2026-12-05|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-IN9001508760_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-IN9001508760_UHD.jpg)|
+||*Copyright: Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)*
 ||
 |||
 |2026-12-05|**Region: pt-BR**||
