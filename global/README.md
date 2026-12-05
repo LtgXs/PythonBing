@@ -11,9 +11,9 @@
 ||*Copyright: ドナウ川を見下ろす漁夫の砦、ブダペスト、ハンガリー (© ZoltanGabor/Getty Images)*
 ||
 |||
-|2026-12-05|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-IN9001508760_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-IN9001508760_UHD.jpg)|
-||*Copyright: Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)*
+|2026-12-06|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.BlueDanube_EN-IN9151016317_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlueDanube_EN-IN9151016317_UHD.jpg)|
+||*Copyright: Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)*
 ||
 |||
 |2026-12-06|**Region: pt-BR**||
