@@ -1,0 +1,60 @@
+
+Program started at 17:55:04
+Operating System Name: Linux
+Operating System Version: #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervm5g69j
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[17:55:05] Start geting CN Bing Wallpaper
+[17:55:05] Successful get url: https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg
+[17:55:05] Image saved to img/background.jpg
+[17:55:05] Info saved to README.md
+[17:55:05] Image saved to history/2026/12/06.md
+[17:55:05] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-05 12:55:05.398514-05:00
+[17:55:05] Successful get url: https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg
+[17:55:05] Picture infomations saved to  global/en-US/README.md
+[17:55:05] Picture infomations saved to global/en-US/history/2026/12/06_en-US.md
+[17:55:05] Start geting global Bing Wallpaper, region=ja-JP, local time is 2026-12-06 02:55:05.509312+09:00
+[17:55:05] Successful get url: https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_UHD.jpg
+[17:55:05] Picture infomations saved to  global/ja-JP/README.md
+[17:55:05] Picture infomations saved to global/ja-JP/history/2026/12/06_ja-JP.md
+[17:55:05] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-05 23:25:05.866806+05:30
+[17:55:05] Successful get url: https://www.bing.com/th?id=OHR.SanibelMangroves_EN-IN9001508760_UHD.jpg
+[17:55:05] Picture infomations saved to  global/en-IN/README.md
+[17:55:05] Picture infomations saved to global/en-IN/history/2026/12/05_en-IN.md
+[17:55:05] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-05 14:55:05.976724-03:00
+[17:55:06] Successful get url: https://www.bing.com/th?id=OHR.SanibelMangroves_PT-BR5211681438_UHD.jpg
+[17:55:06] Picture infomations saved to  global/pt-BR/README.md
+[17:55:06] Picture infomations saved to global/pt-BR/history/2026/12/06_pt-BR.md
+[17:55:06] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-05 18:55:06.083672+01:00
+[17:55:06] Successful get url: https://www.bing.com/th?id=OHR.SanibelMangroves_FR-FR5951256915_UHD.jpg
+[17:55:07] Picture infomations saved to  global/fr-FR/README.md
+[17:55:07] Picture infomations saved to global/fr-FR/history/2026/12/05_fr-FR.md
+[17:55:07] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-05 18:55:07.016483+01:00
+[17:55:07] Successful get url: https://www.bing.com/th?id=OHR.SanibelMangroves_DE-DE2071542938_UHD.jpg
+[17:55:07] Picture infomations saved to  global/de-DE/README.md
+[17:55:07] Picture infomations saved to global/de-DE/history/2026/12/05_de-DE.md
+[17:55:07] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-05 12:55:07.363424-05:00
+[17:55:07] Successful get url: https://www.bing.com/th?id=OHR.SanibelMangroves_EN-CA0289941743_UHD.jpg
+[17:55:07] Picture infomations saved to  global/en-CA/README.md
+[17:55:07] Picture infomations saved to global/en-CA/history/2026/12/06_en-CA.md
+[17:55:07] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-05 17:55:07.487657+00:00
+[17:55:07] Successful get url: https://www.bing.com/th?id=OHR.SanibelMangroves_EN-GB6051247615_UHD.jpg
+[17:55:07] Picture infomations saved to  global/en-GB/README.md
+[17:55:07] Picture infomations saved to global/en-GB/history/2026/12/06_en-GB.md
+[17:55:07] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-05 18:55:07.607178+01:00
+[17:55:07] Successful get url: https://www.bing.com/th?id=OHR.SanibelMangroves_IT-IT1241747655_UHD.jpg
+[17:55:07] Picture infomations saved to  global/it-IT/README.md
+[17:55:07] Picture infomations saved to global/it-IT/history/2026/12/05_it-IT.md
+[17:55:07] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-05 18:55:07.774206+01:00
+[17:55:07] Successful get url: https://www.bing.com/th?id=OHR.SanibelMangroves_ES-ES6056121075_UHD.jpg
+[17:55:07] Picture infomations saved to  global/es-ES/README.md
+[17:55:07] Picture infomations saved to global/es-ES/history/2026/12/05_es-ES.md
+[17:55:07] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-05 12:55:07.950136-05:00
+[17:55:07] Successful get url: https://www.bing.com/th?id=OHR.SanibelMangroves_FR-CA5756588311_UHD.jpg
+[17:55:08] Picture infomations saved to  global/fr-CA/README.md
+[17:55:08] Picture infomations saved to global/fr-CA/history/2026/12/06_fr-CA.md
+Program exit at 17:55:08

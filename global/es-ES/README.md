@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-04
-![](https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_UHD.jpg&w=1000)Download: [Hembra de guepardo y su cría, Samburu, Kenia (© Andy Rouse/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_UHD.jpg)
+Update: 2026-12-05
+![](https://www.bing.com/th?id=OHR.SanibelMangroves_ES-ES6056121075_UHD.jpg&w=1000)Download: [Canal de manglares de Bowman's Beach, Isla de Sanibel, Florida, EE. UU. (© Diana Robinson Photography/Getty Images)](https://www.bing.com/th?id=OHR.SanibelMangroves_ES-ES6056121075_UHD.jpg)
 
 Auto get programm by LtgX

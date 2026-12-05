@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-05
-![](https://www.bing.com/th?id=OHR.SanibelMangroves_JA-JP9170961291_UHD.jpg&w=1000)Download: [ボウマンズ・ビーチのマングローブ水路、サニベル島、フロリダ州、アメリカ (© Diana Robinson Photography/Getty Images)](https://www.bing.com/th?id=OHR.SanibelMangroves_JA-JP9170961291_UHD.jpg)
+Update: 2026-12-06
+![](https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_UHD.jpg&w=1000)Download: [ドナウ川を見下ろす漁夫の砦、ブダペスト、ハンガリー (© ZoltanGabor/Getty Images)](https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_UHD.jpg)
 
 Auto get programm by LtgX
