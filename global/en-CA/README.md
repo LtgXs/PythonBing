@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-06
-![](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-CA0289941743_UHD.jpg&w=1000)Download: [Bowman's Beach Mangrove Canal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-CA0289941743_UHD.jpg)
+Update: 2026-12-07
+![](https://www.bing.com/th?id=OHR.BlueDanube_EN-CA5882086385_UHD.jpg&w=1000)Download: [Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)](https://www.bing.com/th?id=OHR.BlueDanube_EN-CA5882086385_UHD.jpg)
 
 Auto get programm by LtgX

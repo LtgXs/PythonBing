@@ -1,0 +1,60 @@
+
+Program started at 17:49:36
+Operating System Name: Linux
+Operating System Version: #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervm5g69j
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[17:49:36] Start geting CN Bing Wallpaper
+[17:49:36] Successful get url: https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg
+[17:49:37] Image saved to img/background.jpg
+[17:49:37] Info saved to README.md
+[17:49:37] Image saved to history/2026/12/07.md
+[17:49:37] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-06 12:49:37.269936-05:00
+[17:49:37] Successful get url: https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg
+[17:49:37] Picture infomations saved to  global/en-US/README.md
+[17:49:37] Picture infomations saved to global/en-US/history/2026/12/07_en-US.md
+[17:49:37] Start geting global Bing Wallpaper, region=ja-JP, local time is 2026-12-07 02:49:37.395851+09:00
+[17:49:37] Successful get url: https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg
+[17:49:37] Picture infomations saved to  global/ja-JP/README.md
+[17:49:37] Picture infomations saved to global/ja-JP/history/2026/12/07_ja-JP.md
+[17:49:37] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-06 23:19:37.529114+05:30
+[17:49:37] Successful get url: https://www.bing.com/th?id=OHR.BlueDanube_EN-IN9151016317_UHD.jpg
+[17:49:37] Picture infomations saved to  global/en-IN/README.md
+[17:49:37] Picture infomations saved to global/en-IN/history/2026/12/06_en-IN.md
+[17:49:37] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-06 14:49:37.626267-03:00
+[17:49:37] Successful get url: https://www.bing.com/th?id=OHR.BlueDanube_PT-BR5392580478_UHD.jpg
+[17:49:37] Picture infomations saved to  global/pt-BR/README.md
+[17:49:37] Picture infomations saved to global/pt-BR/history/2026/12/07_pt-BR.md
+[17:49:37] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-06 18:49:37.836782+01:00
+[17:49:37] Successful get url: https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_UHD.jpg
+[17:49:37] Picture infomations saved to  global/fr-FR/README.md
+[17:49:37] Picture infomations saved to global/fr-FR/history/2026/12/06_fr-FR.md
+[17:49:37] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-06 18:49:37.970431+01:00
+[17:49:38] Successful get url: https://www.bing.com/th?id=OHR.BlueDanube_DE-DE4416388051_UHD.jpg
+[17:49:38] Picture infomations saved to  global/de-DE/README.md
+[17:49:38] Picture infomations saved to global/de-DE/history/2026/12/06_de-DE.md
+[17:49:38] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-06 12:49:38.207538-05:00
+[17:49:38] Successful get url: https://www.bing.com/th?id=OHR.BlueDanube_EN-CA5882086385_UHD.jpg
+[17:49:38] Picture infomations saved to  global/en-CA/README.md
+[17:49:38] Picture infomations saved to global/en-CA/history/2026/12/07_en-CA.md
+[17:49:38] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-06 17:49:38.349137+00:00
+[17:49:38] Successful get url: https://www.bing.com/th?id=OHR.BlueDanube_EN-GB6153173745_UHD.jpg
+[17:49:38] Picture infomations saved to  global/en-GB/README.md
+[17:49:38] Picture infomations saved to global/en-GB/history/2026/12/07_en-GB.md
+[17:49:38] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-06 18:49:38.514635+01:00
+[17:49:38] Successful get url: https://www.bing.com/th?id=OHR.BlueDanube_IT-IT2541102273_UHD.jpg
+[17:49:38] Picture infomations saved to  global/it-IT/README.md
+[17:49:38] Picture infomations saved to global/it-IT/history/2026/12/06_it-IT.md
+[17:49:38] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-06 18:49:38.611499+01:00
+[17:49:38] Successful get url: https://www.bing.com/th?id=OHR.BlueDanube_ES-ES8407881629_UHD.jpg
+[17:49:39] Picture infomations saved to  global/es-ES/README.md
+[17:49:39] Picture infomations saved to global/es-ES/history/2026/12/06_es-ES.md
+[17:49:39] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-06 12:49:39.181898-05:00
+[17:49:39] Successful get url: https://www.bing.com/th?id=OHR.BlueDanube_FR-CA0497229895_UHD.jpg
+[17:49:39] Picture infomations saved to  global/fr-CA/README.md
+[17:49:39] Picture infomations saved to global/fr-CA/history/2026/12/07_fr-CA.md
+Program exit at 17:49:39

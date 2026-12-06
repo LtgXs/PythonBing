@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-05
-![](https://www.bing.com/th?id=OHR.SanibelMangroves_FR-FR5951256915_UHD.jpg&w=1000)Download: [Mangroves sur l’île de Sanibel, Floride, États-Unis (© Diana Robinson Photography/Getty Images)](https://www.bing.com/th?id=OHR.SanibelMangroves_FR-FR5951256915_UHD.jpg)
+Update: 2026-12-06
+![](https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_UHD.jpg&w=1000)Download: [Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie (© ZoltanGabor/Getty Images)](https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_UHD.jpg)
 
 Auto get programm by LtgX

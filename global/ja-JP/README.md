@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-06
-![](https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_UHD.jpg&w=1000)Download: [ドナウ川を見下ろす漁夫の砦、ブダペスト、ハンガリー (© ZoltanGabor/Getty Images)](https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_UHD.jpg)
+Update: 2026-12-07
+![](https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg&w=1000)Download: [モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images)](https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg)
 
 Auto get programm by LtgX
