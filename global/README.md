@@ -11,9 +11,9 @@
 ||*Copyright: モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images)*
 ||
 |||
-|2026-12-06|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.BlueDanube_EN-IN9151016317_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlueDanube_EN-IN9151016317_UHD.jpg)|
-||*Copyright: Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)*
+|2026-12-07|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_UHD.jpg)|
+||*Copyright: Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)*
 ||
 |||
 |2026-12-07|**Region: pt-BR**||
