@@ -1,59 +1,59 @@
 ## Today's Bing Wallpaper
 |      |      |      |
 | :----: | :----: | :----: |
-|2026-12-07|**Region: en-US**||
-||![](https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg)|
-||*Copyright: Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)*
+|2026-12-08|**Region: en-US**||
+||![](https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg)|
+||*Copyright: American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)*
 ||
 |||
-|2026-12-07|**Region: ja-JP**||
-||![](https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg)|
-||*Copyright: モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images)*
+|2026-12-08|**Region: ja-JP**||
+||![](https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_UHD.jpg)|
+||*Copyright: オーロラの下に広がる雪の森、レヴィ、ラップランド地方、フィンランド (© Roberto Moiola/Getty Images)*
 ||
 |||
-|2026-12-07|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_UHD.jpg)|
+|2026-12-08|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.LaplandTree_EN-IN9575865841_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.LaplandTree_EN-IN9575865841_UHD.jpg)|
+||*Copyright: Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)*
+||
+|||
+|2026-12-08|**Region: pt-BR**||
+||![](https://www.bing.com/th?id=OHR.BNPsunrise_PT-BR1172546843_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BNPsunrise_PT-BR1172546843_UHD.jpg)|
+||*Copyright: Lago Moraine, Parque Nacional de Banff, Canadá (© sara_winter/Getty Images)*
+||
+|||
+|2026-12-07|**Region: fr-FR**||
+||![](https://www.bing.com/th?id=OHR.BNPsunrise_FR-FR6648118172_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BNPsunrise_FR-FR6648118172_UHD.jpg)|
+||*Copyright: Lac Moraine, Parc national de Banff, Canada (© sara_winter/Getty Images)*
+||
+|||
+|2026-12-07|**Region: de-DE**||
+||![](https://www.bing.com/th?id=OHR.BNPsunrise_DE-DE5003533892_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BNPsunrise_DE-DE5003533892_UHD.jpg)|
+||*Copyright: Moraine Lake, Banff-Nationalpark, Kanada (© sara_winter/Getty Images)*
+||
+|||
+|2026-12-08|**Region: en-CA**||
+||![](https://www.bing.com/th?id=OHR.BNPsunrise_EN-CA0511521920_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BNPsunrise_EN-CA0511521920_UHD.jpg)|
+||*Copyright: Moraine Lake, Banff National Park (© sara_winter/Getty Images)*
+||
+|||
+|2026-12-08|**Region: en-GB**||
+||![](https://www.bing.com/th?id=OHR.BNPsunrise_EN-GB4709270627_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BNPsunrise_EN-GB4709270627_UHD.jpg)|
 ||*Copyright: Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)*
 ||
 |||
-|2026-12-07|**Region: pt-BR**||
-||![](https://www.bing.com/th?id=OHR.BlueDanube_PT-BR5392580478_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlueDanube_PT-BR5392580478_UHD.jpg)|
-||*Copyright: Bastião dos Pescadores com vista para o rio Danúbio, Budapeste, Hungria (© ZoltanGabor/Getty Images)*
+|2026-12-07|**Region: it-IT**||
+||![](https://www.bing.com/th?id=OHR.BNPsunrise_IT-IT2933010710_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BNPsunrise_IT-IT2933010710_UHD.jpg)|
+||*Copyright: Lago Moraine, Parco Nazionale Banff, Canada (© sara_winter/Getty Images)*
 ||
 |||
-|2026-12-06|**Region: fr-FR**||
-||![](https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_UHD.jpg)|
-||*Copyright: Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie (© ZoltanGabor/Getty Images)*
+|2026-12-07|**Region: es-ES**||
+||![](https://www.bing.com/th?id=OHR.BNPsunrise_ES-ES8696159763_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BNPsunrise_ES-ES8696159763_UHD.jpg)|
+||*Copyright: Lago Moraine, Parque Nacional Banff, Canadá (© sara_winter/Getty Images)*
 ||
 |||
-|2026-12-06|**Region: de-DE**||
-||![](https://www.bing.com/th?id=OHR.BlueDanube_DE-DE4416388051_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlueDanube_DE-DE4416388051_UHD.jpg)|
-||*Copyright: Die Fischerbastei mit Blick auf die Donau, Budapest, Ungarn (© ZoltanGabor/Getty Images)*
-||
-|||
-|2026-12-07|**Region: en-CA**||
-||![](https://www.bing.com/th?id=OHR.BlueDanube_EN-CA5882086385_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlueDanube_EN-CA5882086385_UHD.jpg)|
-||*Copyright: Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)*
-||
-|||
-|2026-12-07|**Region: en-GB**||
-||![](https://www.bing.com/th?id=OHR.BlueDanube_EN-GB6153173745_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlueDanube_EN-GB6153173745_UHD.jpg)|
-||*Copyright: Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)*
-||
-|||
-|2026-12-06|**Region: it-IT**||
-||![](https://www.bing.com/th?id=OHR.BlueDanube_IT-IT2541102273_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlueDanube_IT-IT2541102273_UHD.jpg)|
-||*Copyright: Bastione dei Pescatori sul Danubio, Budapest, Ungheria (© ZoltanGabor/Getty Images)*
-||
-|||
-|2026-12-06|**Region: es-ES**||
-||![](https://www.bing.com/th?id=OHR.BlueDanube_ES-ES8407881629_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlueDanube_ES-ES8407881629_UHD.jpg)|
-||*Copyright: Bastión de los Pescadores con vistas al río Danubio, Budapest, Hungría (© ZoltanGabor/Getty Images)*
-||
-|||
-|2026-12-07|**Region: fr-CA**||
-||![](https://www.bing.com/th?id=OHR.BlueDanube_FR-CA0497229895_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlueDanube_FR-CA0497229895_UHD.jpg)|
-||*Copyright: Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie (© ZoltanGabor/Getty Images)*
+|2026-12-08|**Region: fr-CA**||
+||![](https://www.bing.com/th?id=OHR.BNPsunrise_FR-CA0662690993_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BNPsunrise_FR-CA0662690993_UHD.jpg)|
+||*Copyright: Lac Moraine, parc national Banff, Canada (© sara_winter/Getty Images)*
 ||
 |||
 

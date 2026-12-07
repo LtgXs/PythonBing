@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-07
-![](https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg&w=1000)Download: [モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images)](https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg)
+Update: 2026-12-08
+![](https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_UHD.jpg&w=1000)Download: [オーロラの下に広がる雪の森、レヴィ、ラップランド地方、フィンランド (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_UHD.jpg)
 
 Auto get programm by LtgX

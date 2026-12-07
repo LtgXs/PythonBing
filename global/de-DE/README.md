@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-06
-![](https://www.bing.com/th?id=OHR.BlueDanube_DE-DE4416388051_UHD.jpg&w=1000)Download: [Die Fischerbastei mit Blick auf die Donau, Budapest, Ungarn (© ZoltanGabor/Getty Images)](https://www.bing.com/th?id=OHR.BlueDanube_DE-DE4416388051_UHD.jpg)
+Update: 2026-12-07
+![](https://www.bing.com/th?id=OHR.BNPsunrise_DE-DE5003533892_UHD.jpg&w=1000)Download: [Moraine Lake, Banff-Nationalpark, Kanada (© sara_winter/Getty Images)](https://www.bing.com/th?id=OHR.BNPsunrise_DE-DE5003533892_UHD.jpg)
 
 Auto get programm by LtgX

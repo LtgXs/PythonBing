@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-06
-![](https://www.bing.com/th?id=OHR.BlueDanube_ES-ES8407881629_UHD.jpg&w=1000)Download: [Bastión de los Pescadores con vistas al río Danubio, Budapest, Hungría (© ZoltanGabor/Getty Images)](https://www.bing.com/th?id=OHR.BlueDanube_ES-ES8407881629_UHD.jpg)
+Update: 2026-12-07
+![](https://www.bing.com/th?id=OHR.BNPsunrise_ES-ES8696159763_UHD.jpg&w=1000)Download: [Lago Moraine, Parque Nacional Banff, Canadá (© sara_winter/Getty Images)](https://www.bing.com/th?id=OHR.BNPsunrise_ES-ES8696159763_UHD.jpg)
 
 Auto get programm by LtgX
