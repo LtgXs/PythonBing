@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-08
-![](https://www.bing.com/th?id=OHR.BNPsunrise_PT-BR1172546843_UHD.jpg&w=1000)Download: [Lago Moraine, Parque Nacional de Banff, Canadá (© sara_winter/Getty Images)](https://www.bing.com/th?id=OHR.BNPsunrise_PT-BR1172546843_UHD.jpg)
+Update: 2026-12-09
+![](https://www.bing.com/th?id=OHR.LaplandTree_PT-BR1548350422_UHD.jpg&w=1000)Download: [Floresta coberta de neve sob a aurora boreal, Levi, Lapônia, Finlândia (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_PT-BR1548350422_UHD.jpg)
 
 Auto get programm by LtgX

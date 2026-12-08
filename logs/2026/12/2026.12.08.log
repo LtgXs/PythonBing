@@ -1,0 +1,60 @@
+
+Program started at 04:44:47
+Operating System Name: Linux
+Operating System Version: #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervm5g69j
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[04:44:48] Start geting CN Bing Wallpaper
+[04:44:48] Successful get url: https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg
+[04:44:48] Image saved to img/background.jpg
+[04:44:48] Info saved to README.md
+[04:44:48] Image saved to history/2026/12/08.md
+[04:44:48] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-07 23:44:48.162345-05:00
+[04:44:48] Successful get url: https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg
+[04:44:48] Picture infomations saved to  global/en-US/README.md
+[04:44:48] Picture infomations saved to global/en-US/history/2026/12/08_en-US.md
+[04:44:48] Start geting global Bing Wallpaper, region=ja-JP, local time is 2026-12-08 13:44:48.277534+09:00
+[04:44:48] Successful get url: https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_UHD.jpg
+[04:44:48] Picture infomations saved to  global/ja-JP/README.md
+[04:44:48] Picture infomations saved to global/ja-JP/history/2026/12/08_ja-JP.md
+[04:44:48] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-08 10:14:48.377304+05:30
+[04:44:48] Successful get url: https://www.bing.com/th?id=OHR.LaplandTree_EN-IN9575865841_UHD.jpg
+[04:44:48] Picture infomations saved to  global/en-IN/README.md
+[04:44:48] Picture infomations saved to global/en-IN/history/2026/12/08_en-IN.md
+[04:44:48] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-08 01:44:48.477592-03:00
+[04:44:48] Successful get url: https://www.bing.com/th?id=OHR.LaplandTree_PT-BR1548350422_UHD.jpg
+[04:44:48] Picture infomations saved to  global/pt-BR/README.md
+[04:44:48] Picture infomations saved to global/pt-BR/history/2026/12/09_pt-BR.md
+[04:44:48] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-08 05:44:48.622414+01:00
+[04:44:48] Successful get url: https://www.bing.com/th?id=OHR.LaplandTree_FR-FR7446657806_UHD.jpg
+[04:44:48] Picture infomations saved to  global/fr-FR/README.md
+[04:44:48] Picture infomations saved to global/fr-FR/history/2026/12/08_fr-FR.md
+[04:44:48] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-08 05:44:48.745824+01:00
+[04:44:48] Successful get url: https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_UHD.jpg
+[04:44:48] Picture infomations saved to  global/de-DE/README.md
+[04:44:48] Picture infomations saved to global/de-DE/history/2026/12/08_de-DE.md
+[04:44:48] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-07 23:44:48.827048-05:00
+[04:44:48] Successful get url: https://www.bing.com/th?id=OHR.BNPsunrise_EN-CA0511521920_UHD.jpg
+[04:44:48] Picture infomations saved to  global/en-CA/README.md
+[04:44:48] Picture infomations saved to global/en-CA/history/2026/12/08_en-CA.md
+[04:44:48] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-08 04:44:48.932164+00:00
+[04:44:48] Successful get url: https://www.bing.com/th?id=OHR.LaplandTree_EN-GB5104604888_UHD.jpg
+[04:44:49] Picture infomations saved to  global/en-GB/README.md
+[04:44:49] Picture infomations saved to global/en-GB/history/2026/12/09_en-GB.md
+[04:44:49] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-08 05:44:49.020026+01:00
+[04:44:49] Successful get url: https://www.bing.com/th?id=OHR.LaplandTree_IT-IT4171627670_UHD.jpg
+[04:44:49] Picture infomations saved to  global/it-IT/README.md
+[04:44:49] Picture infomations saved to global/it-IT/history/2026/12/08_it-IT.md
+[04:44:49] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-08 05:44:49.117128+01:00
+[04:44:49] Successful get url: https://www.bing.com/th?id=OHR.LaplandTree_ES-ES9019504366_UHD.jpg
+[04:44:49] Picture infomations saved to  global/es-ES/README.md
+[04:44:49] Picture infomations saved to global/es-ES/history/2026/12/08_es-ES.md
+[04:44:49] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-07 23:44:49.231839-05:00
+[04:44:49] Successful get url: https://www.bing.com/th?id=OHR.BNPsunrise_FR-CA0662690993_UHD.jpg
+[04:44:49] Picture infomations saved to  global/fr-CA/README.md
+[04:44:49] Picture infomations saved to global/fr-CA/history/2026/12/08_fr-CA.md
+Program exit at 04:44:49

@@ -16,19 +16,19 @@
 ||*Copyright: Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)*
 ||
 |||
-|2026-12-08|**Region: pt-BR**||
-||![](https://www.bing.com/th?id=OHR.BNPsunrise_PT-BR1172546843_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BNPsunrise_PT-BR1172546843_UHD.jpg)|
-||*Copyright: Lago Moraine, Parque Nacional de Banff, Canadá (© sara_winter/Getty Images)*
+|2026-12-09|**Region: pt-BR**||
+||![](https://www.bing.com/th?id=OHR.LaplandTree_PT-BR1548350422_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.LaplandTree_PT-BR1548350422_UHD.jpg)|
+||*Copyright: Floresta coberta de neve sob a aurora boreal, Levi, Lapônia, Finlândia (© Roberto Moiola/Getty Images)*
 ||
 |||
-|2026-12-07|**Region: fr-FR**||
-||![](https://www.bing.com/th?id=OHR.BNPsunrise_FR-FR6648118172_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BNPsunrise_FR-FR6648118172_UHD.jpg)|
-||*Copyright: Lac Moraine, Parc national de Banff, Canada (© sara_winter/Getty Images)*
+|2026-12-08|**Region: fr-FR**||
+||![](https://www.bing.com/th?id=OHR.LaplandTree_FR-FR7446657806_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.LaplandTree_FR-FR7446657806_UHD.jpg)|
+||*Copyright: Forêt sous les aurores boréales, Levi, Laponie, Finlande  (© Roberto Moiola/Getty Images)*
 ||
 |||
-|2026-12-07|**Region: de-DE**||
-||![](https://www.bing.com/th?id=OHR.BNPsunrise_DE-DE5003533892_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BNPsunrise_DE-DE5003533892_UHD.jpg)|
-||*Copyright: Moraine Lake, Banff-Nationalpark, Kanada (© sara_winter/Getty Images)*
+|2026-12-08|**Region: de-DE**||
+||![](https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_UHD.jpg)|
+||*Copyright: Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland (© Roberto Moiola/Getty Images)*
 ||
 |||
 |2026-12-08|**Region: en-CA**||
@@ -36,19 +36,19 @@
 ||*Copyright: Moraine Lake, Banff National Park (© sara_winter/Getty Images)*
 ||
 |||
-|2026-12-08|**Region: en-GB**||
-||![](https://www.bing.com/th?id=OHR.BNPsunrise_EN-GB4709270627_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BNPsunrise_EN-GB4709270627_UHD.jpg)|
-||*Copyright: Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)*
+|2026-12-09|**Region: en-GB**||
+||![](https://www.bing.com/th?id=OHR.LaplandTree_EN-GB5104604888_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.LaplandTree_EN-GB5104604888_UHD.jpg)|
+||*Copyright: Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)*
 ||
 |||
-|2026-12-07|**Region: it-IT**||
-||![](https://www.bing.com/th?id=OHR.BNPsunrise_IT-IT2933010710_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BNPsunrise_IT-IT2933010710_UHD.jpg)|
-||*Copyright: Lago Moraine, Parco Nazionale Banff, Canada (© sara_winter/Getty Images)*
+|2026-12-08|**Region: it-IT**||
+||![](https://www.bing.com/th?id=OHR.LaplandTree_IT-IT4171627670_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.LaplandTree_IT-IT4171627670_UHD.jpg)|
+||*Copyright: Aurora boreale, foresta innevata a Levi, Lapponia, Finlandia (© Roberto Moiola/Getty Images)*
 ||
 |||
-|2026-12-07|**Region: es-ES**||
-||![](https://www.bing.com/th?id=OHR.BNPsunrise_ES-ES8696159763_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BNPsunrise_ES-ES8696159763_UHD.jpg)|
-||*Copyright: Lago Moraine, Parque Nacional Banff, Canadá (© sara_winter/Getty Images)*
+|2026-12-08|**Region: es-ES**||
+||![](https://www.bing.com/th?id=OHR.LaplandTree_ES-ES9019504366_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.LaplandTree_ES-ES9019504366_UHD.jpg)|
+||*Copyright: Bosque cubierto de nieve bajo la aurora boreal, Levi, Laponia, Finlandia (© Roberto Moiola/Getty Images)*
 ||
 |||
 |2026-12-08|**Region: fr-CA**||
