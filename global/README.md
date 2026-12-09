@@ -21,14 +21,14 @@
 ||*Copyright: Floresta coberta de neve sob a aurora boreal, Levi, Lapônia, Finlândia (© Roberto Moiola/Getty Images)*
 ||
 |||
-|2026-12-08|**Region: fr-FR**||
-||![](https://www.bing.com/th?id=OHR.LaplandTree_FR-FR7446657806_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.LaplandTree_FR-FR7446657806_UHD.jpg)|
-||*Copyright: Forêt sous les aurores boréales, Levi, Laponie, Finlande  (© Roberto Moiola/Getty Images)*
+|2026-12-09|**Region: fr-FR**||
+||![](https://www.bing.com/th?id=OHR.TempleApollo_FR-FR8010902694_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TempleApollo_FR-FR8010902694_UHD.jpg)|
+||*Copyright: Temple d'Apollon à Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)*
 ||
 |||
-|2026-12-08|**Region: de-DE**||
-||![](https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_UHD.jpg)|
-||*Copyright: Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland (© Roberto Moiola/Getty Images)*
+|2026-12-09|**Region: de-DE**||
+||![](https://www.bing.com/th?id=OHR.TempleApollo_DE-DE5931597426_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TempleApollo_DE-DE5931597426_UHD.jpg)|
+||*Copyright: Apollon-Tempel in Side, Antalya, Türkei (© ozgurdonmaz/Getty Images)*
 ||
 |||
 |2026-12-09|**Region: en-CA**||
@@ -36,19 +36,19 @@
 ||*Copyright: Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)*
 ||
 |||
-|2026-12-09|**Region: en-GB**||
-||![](https://www.bing.com/th?id=OHR.LaplandTree_EN-GB5104604888_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.LaplandTree_EN-GB5104604888_UHD.jpg)|
-||*Copyright: Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)*
+|2026-12-10|**Region: en-GB**||
+||![](https://www.bing.com/th?id=OHR.TempleApollo_EN-GB0738233131_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TempleApollo_EN-GB0738233131_UHD.jpg)|
+||*Copyright: Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)*
 ||
 |||
-|2026-12-08|**Region: it-IT**||
-||![](https://www.bing.com/th?id=OHR.LaplandTree_IT-IT4171627670_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.LaplandTree_IT-IT4171627670_UHD.jpg)|
-||*Copyright: Aurora boreale, foresta innevata a Levi, Lapponia, Finlandia (© Roberto Moiola/Getty Images)*
+|2026-12-09|**Region: it-IT**||
+||![](https://www.bing.com/th?id=OHR.TempleApollo_IT-IT5531349211_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TempleApollo_IT-IT5531349211_UHD.jpg)|
+||*Copyright: Tempio di Apollo a Side, Antalya, Turchia (© ozgurdonmaz/Getty Images)*
 ||
 |||
-|2026-12-08|**Region: es-ES**||
-||![](https://www.bing.com/th?id=OHR.LaplandTree_ES-ES9019504366_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.LaplandTree_ES-ES9019504366_UHD.jpg)|
-||*Copyright: Bosque cubierto de nieve bajo la aurora boreal, Levi, Laponia, Finlandia (© Roberto Moiola/Getty Images)*
+|2026-12-09|**Region: es-ES**||
+||![](https://www.bing.com/th?id=OHR.TempleApollo_ES-ES9355754058_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TempleApollo_ES-ES9355754058_UHD.jpg)|
+||*Copyright: Templo de Apolo en Side, Antalya, Turquía (© ozgurdonmaz/Getty Images)*
 ||
 |||
 |2026-12-09|**Region: fr-CA**||

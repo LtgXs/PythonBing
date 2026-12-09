@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-08
-![](https://www.bing.com/th?id=OHR.LaplandTree_ES-ES9019504366_UHD.jpg&w=1000)Download: [Bosque cubierto de nieve bajo la aurora boreal, Levi, Laponia, Finlandia (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_ES-ES9019504366_UHD.jpg)
+Update: 2026-12-09
+![](https://www.bing.com/th?id=OHR.TempleApollo_ES-ES9355754058_UHD.jpg&w=1000)Download: [Templo de Apolo en Side, Antalya, Turquía (© ozgurdonmaz/Getty Images)](https://www.bing.com/th?id=OHR.TempleApollo_ES-ES9355754058_UHD.jpg)
 
 Auto get programm by LtgX
