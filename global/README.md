@@ -16,9 +16,9 @@
 ||*Copyright: Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)*
 ||
 |||
-|2026-12-10|**Region: pt-BR**||
-||![](https://www.bing.com/th?id=OHR.TempleApollo_PT-BR1729064860_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TempleApollo_PT-BR1729064860_UHD.jpg)|
-||*Copyright: Templo de Apolo em Side, Antália, Turquia (© ozgurdonmaz/Getty Images)*
+|2026-12-11|**Region: pt-BR**||
+||![](https://www.bing.com/th?id=OHR.CheshireDeer_PT-BR7829555728_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CheshireDeer_PT-BR7829555728_UHD.jpg)|
+||*Copyright: Gamo ao amanhecer, Cheshire, Inglaterra (© Ben Hall/Nature Picture Library)*
 ||
 |||
 |2026-12-10|**Region: fr-FR**||
@@ -31,9 +31,9 @@
 ||*Copyright: Damhirsch im Morgengrauen, Cheshire, England (© Ben Hall/Nature Picture Library)*
 ||
 |||
-|2026-12-10|**Region: en-CA**||
-||![](https://www.bing.com/th?id=OHR.TempleApollo_EN-CA6572201079_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TempleApollo_EN-CA6572201079_UHD.jpg)|
-||*Copyright: Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)*
+|2026-12-11|**Region: en-CA**||
+||![](https://www.bing.com/th?id=OHR.CheshireDeer_EN-CA9994677172_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CheshireDeer_EN-CA9994677172_UHD.jpg)|
+||*Copyright: Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)*
 ||
 |||
 |2026-12-11|**Region: en-GB**||
@@ -51,9 +51,9 @@
 ||*Copyright: Gamo al amanecer, Cheshire, Inglaterra (© Ben Hall/Nature Picture Library)*
 ||
 |||
-|2026-12-10|**Region: fr-CA**||
-||![](https://www.bing.com/th?id=OHR.TempleApollo_FR-CA1099308589_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TempleApollo_FR-CA1099308589_UHD.jpg)|
-||*Copyright: Temple d’Apollon à Sidé, Antalya, Türkiye (© ozgurdonmaz/Getty Images)*
+|2026-12-11|**Region: fr-CA**||
+||![](https://www.bing.com/th?id=OHR.CheshireDeer_FR-CA0243527710_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CheshireDeer_FR-CA0243527710_UHD.jpg)|
+||*Copyright: Daims à l’aube, Cheshire, Angleterre (© Ben Hall/Nature Picture Library)*
 ||
 |||
 
