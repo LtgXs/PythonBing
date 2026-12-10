@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-09
-![](https://www.bing.com/th?id=OHR.TempleApollo_FR-FR8010902694_UHD.jpg&w=1000)Download: [Temple d'Apollon à Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://www.bing.com/th?id=OHR.TempleApollo_FR-FR8010902694_UHD.jpg)
+Update: 2026-12-10
+![](https://www.bing.com/th?id=OHR.CheshireDeer_FR-FR4942487795_UHD.jpg&w=1000)Download: [Daim à l’aube, Cheshire, Angleterre (© Ben Hall/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheshireDeer_FR-FR4942487795_UHD.jpg)
 
 Auto get programm by LtgX

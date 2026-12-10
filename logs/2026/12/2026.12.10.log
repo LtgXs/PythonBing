@@ -1,0 +1,60 @@
+
+Program started at 00:00:29
+Operating System Name: Linux
+Operating System Version: #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervm5g69j
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[00:00:29] Start geting CN Bing Wallpaper
+[00:00:29] Successful get url: https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg
+[00:00:29] Image saved to img/background.jpg
+[00:00:29] Info saved to README.md
+[00:00:29] Image saved to history/2026/12/10.md
+[00:00:29] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-09 19:00:29.463437-05:00
+[00:00:29] Successful get url: https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg
+[00:00:29] Picture infomations saved to  global/en-US/README.md
+[00:00:29] Picture infomations saved to global/en-US/history/2026/12/10_en-US.md
+[00:00:29] Start geting global Bing Wallpaper, region=ja-JP, local time is 2026-12-10 09:00:29.618442+09:00
+[00:00:29] Successful get url: https://www.bing.com/th?id=OHR.CheshireDeer_JA-JP8082534450_UHD.jpg
+[00:00:29] Picture infomations saved to  global/ja-JP/README.md
+[00:00:29] Picture infomations saved to global/ja-JP/history/2026/12/10_ja-JP.md
+[00:00:29] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-10 05:30:29.954384+05:30
+[00:00:29] Successful get url: https://www.bing.com/th?id=OHR.CheshireDeer_EN-IN0057116297_UHD.jpg
+[00:00:30] Picture infomations saved to  global/en-IN/README.md
+[00:00:30] Picture infomations saved to global/en-IN/history/2026/12/10_en-IN.md
+[00:00:30] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-09 21:00:30.078006-03:00
+[00:00:30] Successful get url: https://www.bing.com/th?id=OHR.TempleApollo_PT-BR1729064860_UHD.jpg
+[00:00:30] Picture infomations saved to  global/pt-BR/README.md
+[00:00:30] Picture infomations saved to global/pt-BR/history/2026/12/10_pt-BR.md
+[00:00:30] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-10 01:00:30.173628+01:00
+[00:00:30] Successful get url: https://www.bing.com/th?id=OHR.CheshireDeer_FR-FR4942487795_UHD.jpg
+[00:00:30] Picture infomations saved to  global/fr-FR/README.md
+[00:00:30] Picture infomations saved to global/fr-FR/history/2026/12/10_fr-FR.md
+[00:00:30] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-10 01:00:30.274357+01:00
+[00:00:30] Successful get url: https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_UHD.jpg
+[00:00:30] Picture infomations saved to  global/de-DE/README.md
+[00:00:30] Picture infomations saved to global/de-DE/history/2026/12/10_de-DE.md
+[00:00:30] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-09 19:00:30.424627-05:00
+[00:00:30] Successful get url: https://www.bing.com/th?id=OHR.TempleApollo_EN-CA6572201079_UHD.jpg
+[00:00:30] Picture infomations saved to  global/en-CA/README.md
+[00:00:30] Picture infomations saved to global/en-CA/history/2026/12/10_en-CA.md
+[00:00:30] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-10 00:00:30.567249+00:00
+[00:00:30] Successful get url: https://www.bing.com/th?id=OHR.CheshireDeer_EN-GB5784541522_UHD.jpg
+[00:00:30] Picture infomations saved to  global/en-GB/README.md
+[00:00:30] Picture infomations saved to global/en-GB/history/2026/12/11_en-GB.md
+[00:00:30] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-10 01:00:30.723486+01:00
+[00:00:30] Successful get url: https://www.bing.com/th?id=OHR.CheshireDeer_IT-IT7145243759_UHD.jpg
+[00:00:31] Picture infomations saved to  global/it-IT/README.md
+[00:00:31] Picture infomations saved to global/it-IT/history/2026/12/10_it-IT.md
+[00:00:31] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-10 01:00:31.123035+01:00
+[00:00:31] Successful get url: https://www.bing.com/th?id=OHR.CheshireDeer_ES-ES4653536997_UHD.jpg
+[00:00:31] Picture infomations saved to  global/es-ES/README.md
+[00:00:31] Picture infomations saved to global/es-ES/history/2026/12/10_es-ES.md
+[00:00:31] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-09 19:00:31.253627-05:00
+[00:00:31] Successful get url: https://www.bing.com/th?id=OHR.TempleApollo_FR-CA1099308589_UHD.jpg
+[00:00:31] Picture infomations saved to  global/fr-CA/README.md
+[00:00:31] Picture infomations saved to global/fr-CA/history/2026/12/10_fr-CA.md
+Program exit at 00:00:31
