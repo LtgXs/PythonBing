@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-11
-![](https://www.bing.com/th?id=OHR.CheshireDeer_FR-CA0243527710_UHD.jpg&w=1000)Download: [Daims à l’aube, Cheshire, Angleterre (© Ben Hall/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheshireDeer_FR-CA0243527710_UHD.jpg)
+Update: 2026-12-12
+![](https://www.bing.com/th?id=OHR.ChoptaTrek_FR-CA6286941543_UHD.jpg&w=1000)Download: [Vue panoramique des sommets de l’Himalaya depuis Chopta, Uttarakhand, Inde (© anand purohit/Getty Images)](https://www.bing.com/th?id=OHR.ChoptaTrek_FR-CA6286941543_UHD.jpg)
 
 Auto get programm by LtgX

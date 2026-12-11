@@ -58,3 +58,63 @@ Python Interpreter Name: CPython
 [02:32:48] Picture infomations saved to  global/fr-CA/README.md
 [02:32:48] Picture infomations saved to global/fr-CA/history/2026/12/11_fr-CA.md
 Program exit at 02:32:48
+
+Program started at 07:52:46
+Operating System Name: Linux
+Operating System Version: #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervm5g69j
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[07:52:46] Start geting CN Bing Wallpaper
+[07:52:46] Successful get url: https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg
+[07:52:46] Image saved to img/background.jpg
+[07:52:46] Info saved to README.md
+[07:52:46] Image saved to history/2026/12/11.md
+[07:52:46] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-11 02:52:46.770788-05:00
+[07:52:46] Successful get url: https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg
+[07:52:46] Picture infomations saved to  global/en-US/README.md
+[07:52:46] Picture infomations saved to global/en-US/history/2026/12/11_en-US.md
+[07:52:46] Start geting global Bing Wallpaper, region=ja-JP, local time is 2026-12-11 16:52:46.931246+09:00
+[07:52:46] Successful get url: https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_UHD.jpg
+[07:52:47] Picture infomations saved to  global/ja-JP/README.md
+[07:52:47] Picture infomations saved to global/ja-JP/history/2026/12/11_ja-JP.md
+[07:52:47] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-11 13:22:47.068437+05:30
+[07:52:47] Successful get url: https://www.bing.com/th?id=OHR.ChoptaTrek_EN-IN9978785543_UHD.jpg
+[07:52:47] Picture infomations saved to  global/en-IN/README.md
+[07:52:47] Picture infomations saved to global/en-IN/history/2026/12/11_en-IN.md
+[07:52:47] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-11 04:52:47.253029-03:00
+[07:52:47] Successful get url: https://www.bing.com/th?id=OHR.ChoptaTrek_PT-BR5670615488_UHD.jpg
+[07:52:47] Picture infomations saved to  global/pt-BR/README.md
+[07:52:47] Picture infomations saved to global/pt-BR/history/2026/12/12_pt-BR.md
+[07:52:47] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-11 08:52:47.391703+01:00
+[07:52:47] Successful get url: https://www.bing.com/th?id=OHR.ChoptaTrek_FR-FR3841166146_UHD.jpg
+[07:52:47] Picture infomations saved to  global/fr-FR/README.md
+[07:52:47] Picture infomations saved to global/fr-FR/history/2026/12/11_fr-FR.md
+[07:52:47] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-11 08:52:47.557948+01:00
+[07:52:47] Successful get url: https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_UHD.jpg
+[07:52:47] Picture infomations saved to  global/de-DE/README.md
+[07:52:47] Picture infomations saved to global/de-DE/history/2026/12/11_de-DE.md
+[07:52:47] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-11 02:52:47.682567-05:00
+[07:52:47] Successful get url: https://www.bing.com/th?id=OHR.ChoptaTrek_EN-CA2992250070_UHD.jpg
+[07:52:47] Picture infomations saved to  global/en-CA/README.md
+[07:52:47] Picture infomations saved to global/en-CA/history/2026/12/12_en-CA.md
+[07:52:47] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-11 07:52:47.836805+00:00
+[07:52:47] Successful get url: https://www.bing.com/th?id=OHR.ChoptaTrek_EN-GB2533391902_UHD.jpg
+[07:52:48] Picture infomations saved to  global/en-GB/README.md
+[07:52:48] Picture infomations saved to global/en-GB/history/2026/12/12_en-GB.md
+[07:52:48] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-11 08:52:48.000880+01:00
+[07:52:48] Successful get url: https://www.bing.com/th?id=OHR.ChoptaTrek_IT-IT6064668741_UHD.jpg
+[07:52:48] Picture infomations saved to  global/it-IT/README.md
+[07:52:48] Picture infomations saved to global/it-IT/history/2026/12/11_it-IT.md
+[07:52:48] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-11 08:52:48.127659+01:00
+[07:52:48] Successful get url: https://www.bing.com/th?id=OHR.ChoptaTrek_ES-ES7532553846_UHD.jpg
+[07:52:48] Picture infomations saved to  global/es-ES/README.md
+[07:52:48] Picture infomations saved to global/es-ES/history/2026/12/11_es-ES.md
+[07:52:48] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-11 02:52:48.257708-05:00
+[07:52:48] Successful get url: https://www.bing.com/th?id=OHR.ChoptaTrek_FR-CA6286941543_UHD.jpg
+[07:52:48] Picture infomations saved to  global/fr-CA/README.md
+[07:52:48] Picture infomations saved to global/fr-CA/history/2026/12/12_fr-CA.md
+Program exit at 07:52:48
