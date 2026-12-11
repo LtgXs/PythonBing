@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-10
-![](https://www.bing.com/th?id=OHR.CheshireDeer_IT-IT7145243759_UHD.jpg&w=1000)Download: [Un daino all’alba, Cheshire, Inghilterra (© Ben Hall/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheshireDeer_IT-IT7145243759_UHD.jpg)
+Update: 2026-12-11
+![](https://www.bing.com/th?id=OHR.ChoptaTrek_IT-IT6064668741_UHD.jpg&w=1000)Download: [Vette dell’Himalaya viste da Chopta, Uttarakhand, India (© anand purohit/Getty Images)](https://www.bing.com/th?id=OHR.ChoptaTrek_IT-IT6064668741_UHD.jpg)
 
 Auto get programm by LtgX

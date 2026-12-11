@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-10
-![](https://www.bing.com/th?id=OHR.CheshireDeer_JA-JP8082534450_UHD.jpg&w=1000)Download: [夜明けのダマジカ、チェシャー州、イングランド (© Ben Hall/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheshireDeer_JA-JP8082534450_UHD.jpg)
+Update: 2026-12-11
+![](https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_UHD.jpg&w=1000)Download: [チョプタから望むヒマラヤの峰々のパノラマ、ウッタラーカンド州、インド (© anand purohit/Getty Images)](https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_UHD.jpg)
 
 Auto get programm by LtgX
