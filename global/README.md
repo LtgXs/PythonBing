@@ -1,19 +1,19 @@
 ## Today's Bing Wallpaper
 |      |      |      |
 | :----: | :----: | :----: |
-|2026-12-11|**Region: en-US**||
-||![](https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg)|
-||*Copyright: Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)*
+|2026-12-12|**Region: en-US**||
+||![](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg)|
+||*Copyright: Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)*
 ||
 |||
-|2026-12-11|**Region: ja-JP**||
-||![](https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_UHD.jpg)|
-||*Copyright: チョプタから望むヒマラヤの峰々のパノラマ、ウッタラーカンド州、インド (© anand purohit/Getty Images)*
+|2026-12-12|**Region: ja-JP**||
+||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg)|
+||*Copyright: ポインセチア (© egiadone/Getty Images)*
 ||
 |||
-|2026-12-11|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-IN9978785543_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-IN9978785543_UHD.jpg)|
-||*Copyright: Panoramic view of Himalayan peaks from Chopta, Uttarakhand (© anand purohit/Getty Images)*
+|2026-12-12|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-IN8015772201_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-IN8015772201_UHD.jpg)|
+||*Copyright: Poinsettia plant (© egiadone/Getty Images)*
 ||
 |||
 |2026-12-12|**Region: pt-BR**||
@@ -21,14 +21,14 @@
 ||*Copyright: Vista panorâmica dos picos do Himalaia a partir de Chopta, Uttarakhand, Índia (© anand purohit/Getty Images)*
 ||
 |||
-|2026-12-11|**Region: fr-FR**||
-||![](https://www.bing.com/th?id=OHR.ChoptaTrek_FR-FR3841166146_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.ChoptaTrek_FR-FR3841166146_UHD.jpg)|
-||*Copyright: Sommets himalayens depuis Chopta, Uttarakhand, Inde (© anand purohit/Getty Images)*
+|2026-12-12|**Region: fr-FR**||
+||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_UHD.jpg)|
+||*Copyright: Poinsettia, l’étoile de Noël (© egiadone/Getty Images)*
 ||
 |||
-|2026-12-11|**Region: de-DE**||
-||![](https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_UHD.jpg)|
-||*Copyright: Panoramablick auf die Gipfel des Himalaya von Chopta, Uttarakhand, Indien (© Anand Purohit/Getty Images)*
+|2026-12-12|**Region: de-DE**||
+||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg)|
+||*Copyright: Weihnachtsstern (© egiadone/Getty Images)*
 ||
 |||
 |2026-12-12|**Region: en-CA**||
@@ -36,19 +36,19 @@
 ||*Copyright: Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)*
 ||
 |||
-|2026-12-12|**Region: en-GB**||
-||![](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-GB2533391902_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-GB2533391902_UHD.jpg)|
-||*Copyright: Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)*
+|2026-12-13|**Region: en-GB**||
+||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987_UHD.jpg)|
+||*Copyright: Poinsettia plant (© egiadone/Getty Images)*
 ||
 |||
-|2026-12-11|**Region: it-IT**||
-||![](https://www.bing.com/th?id=OHR.ChoptaTrek_IT-IT6064668741_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.ChoptaTrek_IT-IT6064668741_UHD.jpg)|
-||*Copyright: Vette dell’Himalaya viste da Chopta, Uttarakhand, India (© anand purohit/Getty Images)*
+|2026-12-12|**Region: it-IT**||
+||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_UHD.jpg)|
+||*Copyright: Stella di Natale (© egiadone/Getty Images)*
 ||
 |||
-|2026-12-11|**Region: es-ES**||
-||![](https://www.bing.com/th?id=OHR.ChoptaTrek_ES-ES7532553846_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.ChoptaTrek_ES-ES7532553846_UHD.jpg)|
-||*Copyright: Vista panorámica de los picos del Himalaya desde Chopta, Uttarakhand, India (© anand purohit/Getty Images)*
+|2026-12-12|**Region: es-ES**||
+||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ES-ES7682509625_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ES-ES7682509625_UHD.jpg)|
+||*Copyright: Flor de Pascua (© egiadone/Getty Images)*
 ||
 |||
 |2026-12-12|**Region: fr-CA**||

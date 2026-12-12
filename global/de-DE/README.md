@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-11
-![](https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_UHD.jpg&w=1000)Download: [Panoramablick auf die Gipfel des Himalaya von Chopta, Uttarakhand, Indien (© Anand Purohit/Getty Images)](https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_UHD.jpg)
+Update: 2026-12-12
+![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg&w=1000)Download: [Weihnachtsstern (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg)
 
 Auto get programm by LtgX
