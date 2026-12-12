@@ -16,9 +16,9 @@
 ||*Copyright: Poinsettia plant (© egiadone/Getty Images)*
 ||
 |||
-|2026-12-12|**Region: pt-BR**||
-||![](https://www.bing.com/th?id=OHR.ChoptaTrek_PT-BR5670615488_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.ChoptaTrek_PT-BR5670615488_UHD.jpg)|
-||*Copyright: Vista panorâmica dos picos do Himalaia a partir de Chopta, Uttarakhand, Índia (© anand purohit/Getty Images)*
+|2026-12-13|**Region: pt-BR**||
+||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_PT-BR1678533442_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_PT-BR1678533442_UHD.jpg)|
+||*Copyright: Planta poinsétia (© egiadone/Getty Images)*
 ||
 |||
 |2026-12-12|**Region: fr-FR**||
@@ -31,9 +31,9 @@
 ||*Copyright: Weihnachtsstern (© egiadone/Getty Images)*
 ||
 |||
-|2026-12-12|**Region: en-CA**||
-||![](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-CA2992250070_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-CA2992250070_UHD.jpg)|
-||*Copyright: Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)*
+|2026-12-13|**Region: en-CA**||
+||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-CA3231349347_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-CA3231349347_UHD.jpg)|
+||*Copyright: Poinsettia plant (© egiadone/Getty Images)*
 ||
 |||
 |2026-12-13|**Region: en-GB**||
@@ -51,9 +51,9 @@
 ||*Copyright: Flor de Pascua (© egiadone/Getty Images)*
 ||
 |||
-|2026-12-12|**Region: fr-CA**||
-||![](https://www.bing.com/th?id=OHR.ChoptaTrek_FR-CA6286941543_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.ChoptaTrek_FR-CA6286941543_UHD.jpg)|
-||*Copyright: Vue panoramique des sommets de l’Himalaya depuis Chopta, Uttarakhand, Inde (© anand purohit/Getty Images)*
+|2026-12-13|**Region: fr-CA**||
+||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-CA6447056355_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-CA6447056355_UHD.jpg)|
+||*Copyright: Poinsettia (© egiadone/Getty Images)*
 ||
 |||
 
