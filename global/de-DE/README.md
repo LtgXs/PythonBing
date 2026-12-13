@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-12
-![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg&w=1000)Download: [Weihnachtsstern (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg)
+Update: 2026-12-13
+![](https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg&w=1000)Download: [Islandpferde bei Sonnenuntergang (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg)
 
 Auto get programm by LtgX

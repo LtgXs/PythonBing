@@ -1,19 +1,19 @@
 ## Today's Bing Wallpaper
 |      |      |      |
 | :----: | :----: | :----: |
-|2026-12-12|**Region: en-US**||
-||![](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg)|
-||*Copyright: Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)*
-||
-|||
-|2026-12-12|**Region: ja-JP**||
-||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg)|
-||*Copyright: ポインセチア (© egiadone/Getty Images)*
-||
-|||
-|2026-12-12|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-IN8015772201_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-IN8015772201_UHD.jpg)|
+|2026-12-13|**Region: en-US**||
+||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg)|
 ||*Copyright: Poinsettia plant (© egiadone/Getty Images)*
+||
+|||
+|2026-12-13|**Region: ja-JP**||
+||![](https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_UHD.jpg)|
+||*Copyright: 夕暮れのアイスランドホース (© Jude Limage/Getty Images)*
+||
+|||
+|2026-12-13|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.FourGait_EN-IN8318467270_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_EN-IN8318467270_UHD.jpg)|
+||*Copyright: Icelandic horses at sunset (© Jude Limage/Getty Images)*
 ||
 |||
 |2026-12-13|**Region: pt-BR**||
@@ -21,14 +21,14 @@
 ||*Copyright: Planta poinsétia (© egiadone/Getty Images)*
 ||
 |||
-|2026-12-12|**Region: fr-FR**||
-||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_UHD.jpg)|
-||*Copyright: Poinsettia, l’étoile de Noël (© egiadone/Getty Images)*
+|2026-12-13|**Region: fr-FR**||
+||![](https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg)|
+||*Copyright: Chevaux islandais au coucher de soleil (© Jude Limage/Getty Images)*
 ||
 |||
-|2026-12-12|**Region: de-DE**||
-||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg)|
-||*Copyright: Weihnachtsstern (© egiadone/Getty Images)*
+|2026-12-13|**Region: de-DE**||
+||![](https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg)|
+||*Copyright: Islandpferde bei Sonnenuntergang (© Jude Limage/Getty Images)*
 ||
 |||
 |2026-12-13|**Region: en-CA**||
@@ -36,19 +36,19 @@
 ||*Copyright: Poinsettia plant (© egiadone/Getty Images)*
 ||
 |||
-|2026-12-13|**Region: en-GB**||
-||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987_UHD.jpg)|
-||*Copyright: Poinsettia plant (© egiadone/Getty Images)*
+|2026-12-14|**Region: en-GB**||
+||![](https://www.bing.com/th?id=OHR.FourGait_EN-GB6155029168_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_EN-GB6155029168_UHD.jpg)|
+||*Copyright: Icelandic horses at sunset (© Jude Limage/Getty Images)*
 ||
 |||
-|2026-12-12|**Region: it-IT**||
-||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_UHD.jpg)|
-||*Copyright: Stella di Natale (© egiadone/Getty Images)*
+|2026-12-13|**Region: it-IT**||
+||![](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_UHD.jpg)|
+||*Copyright: Cavalli islandesi al tramonto (© Jude Limage/Getty Images)*
 ||
 |||
-|2026-12-12|**Region: es-ES**||
-||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ES-ES7682509625_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ES-ES7682509625_UHD.jpg)|
-||*Copyright: Flor de Pascua (© egiadone/Getty Images)*
+|2026-12-13|**Region: es-ES**||
+||![](https://www.bing.com/th?id=OHR.FourGait_ES-ES8116217034_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_ES-ES8116217034_UHD.jpg)|
+||*Copyright: Caballos islandeses al atardecer (© Jude Limage/Getty Images)*
 ||
 |||
 |2026-12-13|**Region: fr-CA**||

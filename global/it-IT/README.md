@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-12
-![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_UHD.jpg&w=1000)Download: [Stella di Natale (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_UHD.jpg)
+Update: 2026-12-13
+![](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_UHD.jpg&w=1000)Download: [Cavalli islandesi al tramonto (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_UHD.jpg)
 
 Auto get programm by LtgX
