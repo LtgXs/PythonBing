@@ -16,9 +16,9 @@
 ||*Copyright: Icelandic horses at sunset (© Jude Limage/Getty Images)*
 ||
 |||
-|2026-12-13|**Region: pt-BR**||
-||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_PT-BR1678533442_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_PT-BR1678533442_UHD.jpg)|
-||*Copyright: Planta poinsétia (© egiadone/Getty Images)*
+|2026-12-14|**Region: pt-BR**||
+||![](https://www.bing.com/th?id=OHR.FourGait_PT-BR7127236673_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_PT-BR7127236673_UHD.jpg)|
+||*Copyright: Cavalos islandeses ao pôr do sol (© Jude Limage/Getty Images)*
 ||
 |||
 |2026-12-13|**Region: fr-FR**||
@@ -31,9 +31,9 @@
 ||*Copyright: Islandpferde bei Sonnenuntergang (© Jude Limage/Getty Images)*
 ||
 |||
-|2026-12-13|**Region: en-CA**||
-||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-CA3231349347_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-CA3231349347_UHD.jpg)|
-||*Copyright: Poinsettia plant (© egiadone/Getty Images)*
+|2026-12-14|**Region: en-CA**||
+||![](https://www.bing.com/th?id=OHR.FourGait_EN-CA3451376310_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_EN-CA3451376310_UHD.jpg)|
+||*Copyright: Icelandic horses at sunset (© Jude Limage/Getty Images)*
 ||
 |||
 |2026-12-14|**Region: en-GB**||
@@ -51,9 +51,9 @@
 ||*Copyright: Caballos islandeses al atardecer (© Jude Limage/Getty Images)*
 ||
 |||
-|2026-12-13|**Region: fr-CA**||
-||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-CA6447056355_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-CA6447056355_UHD.jpg)|
-||*Copyright: Poinsettia (© egiadone/Getty Images)*
+|2026-12-14|**Region: fr-CA**||
+||![](https://www.bing.com/th?id=OHR.FourGait_FR-CA6640327592_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_FR-CA6640327592_UHD.jpg)|
+||*Copyright: Chevaux islandais au coucher du soleil (© Jude Limage/Getty Images)*
 ||
 |||
 
