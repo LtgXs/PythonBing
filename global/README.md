@@ -1,19 +1,19 @@
 ## Today's Bing Wallpaper
 |      |      |      |
 | :----: | :----: | :----: |
-|2026-12-13|**Region: en-US**||
-||![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg)|
-||*Copyright: Poinsettia plant (© egiadone/Getty Images)*
-||
-|||
-|2026-12-13|**Region: ja-JP**||
-||![](https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_UHD.jpg)|
-||*Copyright: 夕暮れのアイスランドホース (© Jude Limage/Getty Images)*
-||
-|||
-|2026-12-13|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.FourGait_EN-IN8318467270_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_EN-IN8318467270_UHD.jpg)|
+|2026-12-14|**Region: en-US**||
+||![](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg)|
 ||*Copyright: Icelandic horses at sunset (© Jude Limage/Getty Images)*
+||
+|||
+|2026-12-14|**Region: ja-JP**||
+||![](https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913_UHD.jpg)|
+||*Copyright: 吹雪の中、ハンノキの枝にとまるベニヒワ、ニューヨーク (© Marie Read/Minden Pictures)*
+||
+|||
+|2026-12-14|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-IN4344715345_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-IN4344715345_UHD.jpg)|
+||*Copyright: Common redpoll perched in alder during a snowstorm in New York, USA (© Marie Read/Minden Pictures)*
 ||
 |||
 |2026-12-14|**Region: pt-BR**||
@@ -21,14 +21,14 @@
 ||*Copyright: Cavalos islandeses ao pôr do sol (© Jude Limage/Getty Images)*
 ||
 |||
-|2026-12-13|**Region: fr-FR**||
-||![](https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg)|
-||*Copyright: Chevaux islandais au coucher de soleil (© Jude Limage/Getty Images)*
+|2026-12-14|**Region: fr-FR**||
+||![](https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_UHD.jpg)|
+||*Copyright: Sizerin flammé lors d’une tempête de neige à New York, États-Unis (© Marie Read/Minden Pictures)*
 ||
 |||
-|2026-12-13|**Region: de-DE**||
-||![](https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg)|
-||*Copyright: Islandpferde bei Sonnenuntergang (© Jude Limage/Getty Images)*
+|2026-12-14|**Region: de-DE**||
+||![](https://www.bing.com/th?id=OHR.CarduelisFlammea_DE-DE7388054400_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CarduelisFlammea_DE-DE7388054400_UHD.jpg)|
+||*Copyright: Ein Birkenzeisig auf einem Erlenzweig während eines Schneesturms in New York, USA (© Marie Read/Minden Pictures)*
 ||
 |||
 |2026-12-14|**Region: en-CA**||
@@ -36,19 +36,19 @@
 ||*Copyright: Icelandic horses at sunset (© Jude Limage/Getty Images)*
 ||
 |||
-|2026-12-14|**Region: en-GB**||
-||![](https://www.bing.com/th?id=OHR.FourGait_EN-GB6155029168_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_EN-GB6155029168_UHD.jpg)|
-||*Copyright: Icelandic horses at sunset (© Jude Limage/Getty Images)*
+|2026-12-15|**Region: en-GB**||
+||![](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-GB5914540584_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-GB5914540584_UHD.jpg)|
+||*Copyright: Common redpoll perched in alder during a snowstorm in New York, USA (© Marie Read/Minden Pictures)*
 ||
 |||
-|2026-12-13|**Region: it-IT**||
-||![](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_UHD.jpg)|
-||*Copyright: Cavalli islandesi al tramonto (© Jude Limage/Getty Images)*
+|2026-12-14|**Region: it-IT**||
+||![](https://www.bing.com/th?id=OHR.CarduelisFlammea_IT-IT1306677020_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CarduelisFlammea_IT-IT1306677020_UHD.jpg)|
+||*Copyright: Organetto posato su un ontano durante una tempesta di neve, New York, USA (© Marie Read/Minden Pictures)*
 ||
 |||
-|2026-12-13|**Region: es-ES**||
-||![](https://www.bing.com/th?id=OHR.FourGait_ES-ES8116217034_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_ES-ES8116217034_UHD.jpg)|
-||*Copyright: Caballos islandeses al atardecer (© Jude Limage/Getty Images)*
+|2026-12-14|**Region: es-ES**||
+||![](https://www.bing.com/th?id=OHR.CarduelisFlammea_ES-ES6067399187_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CarduelisFlammea_ES-ES6067399187_UHD.jpg)|
+||*Copyright: Pardillo sizerín posado en un aliso durante una nevada en Nueva York, EE. UU. (© Marie Read/Minden Pictures)*
 ||
 |||
 |2026-12-14|**Region: fr-CA**||

@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-13
-![](https://www.bing.com/th?id=OHR.FourGait_ES-ES8116217034_UHD.jpg&w=1000)Download: [Caballos islandeses al atardecer (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_ES-ES8116217034_UHD.jpg)
+Update: 2026-12-14
+![](https://www.bing.com/th?id=OHR.CarduelisFlammea_ES-ES6067399187_UHD.jpg&w=1000)Download: [Pardillo sizerín posado en un aliso durante una nevada en Nueva York, EE. UU. (© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_ES-ES6067399187_UHD.jpg)
 
 Auto get programm by LtgX

@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-13
-![](https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg&w=1000)Download: [Chevaux islandais au coucher de soleil (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg)
+Update: 2026-12-14
+![](https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_UHD.jpg&w=1000)Download: [Sizerin flammé lors d’une tempête de neige à New York, États-Unis (© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_UHD.jpg)
 
 Auto get programm by LtgX

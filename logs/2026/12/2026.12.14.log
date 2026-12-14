@@ -1,0 +1,60 @@
+
+Program started at 00:48:01
+Operating System Name: Linux
+Operating System Version: #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervm5g69j
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[00:48:01] Start geting CN Bing Wallpaper
+[00:48:01] Successful get url: https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg
+[00:48:01] Image saved to img/background.jpg
+[00:48:01] Info saved to README.md
+[00:48:01] Image saved to history/2026/12/14.md
+[00:48:01] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-13 19:48:01.398129-05:00
+[00:48:01] Successful get url: https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg
+[00:48:01] Picture infomations saved to  global/en-US/README.md
+[00:48:01] Picture infomations saved to global/en-US/history/2026/12/14_en-US.md
+[00:48:01] Start geting global Bing Wallpaper, region=ja-JP, local time is 2026-12-14 09:48:01.570335+09:00
+[00:48:01] Successful get url: https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913_UHD.jpg
+[00:48:01] Picture infomations saved to  global/ja-JP/README.md
+[00:48:01] Picture infomations saved to global/ja-JP/history/2026/12/14_ja-JP.md
+[00:48:01] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-14 06:18:01.808659+05:30
+[00:48:01] Successful get url: https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-IN4344715345_UHD.jpg
+[00:48:02] Picture infomations saved to  global/en-IN/README.md
+[00:48:02] Picture infomations saved to global/en-IN/history/2026/12/14_en-IN.md
+[00:48:02] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-13 21:48:02.232824-03:00
+[00:48:02] Successful get url: https://www.bing.com/th?id=OHR.FourGait_PT-BR7127236673_UHD.jpg
+[00:48:02] Picture infomations saved to  global/pt-BR/README.md
+[00:48:02] Picture infomations saved to global/pt-BR/history/2026/12/14_pt-BR.md
+[00:48:02] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-14 01:48:02.453556+01:00
+[00:48:02] Successful get url: https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_UHD.jpg
+[00:48:02] Picture infomations saved to  global/fr-FR/README.md
+[00:48:02] Picture infomations saved to global/fr-FR/history/2026/12/14_fr-FR.md
+[00:48:02] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-14 01:48:02.580681+01:00
+[00:48:02] Successful get url: https://www.bing.com/th?id=OHR.CarduelisFlammea_DE-DE7388054400_UHD.jpg
+[00:48:02] Picture infomations saved to  global/de-DE/README.md
+[00:48:02] Picture infomations saved to global/de-DE/history/2026/12/14_de-DE.md
+[00:48:02] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-13 19:48:02.908041-05:00
+[00:48:02] Successful get url: https://www.bing.com/th?id=OHR.FourGait_EN-CA3451376310_UHD.jpg
+[00:48:03] Picture infomations saved to  global/en-CA/README.md
+[00:48:03] Picture infomations saved to global/en-CA/history/2026/12/14_en-CA.md
+[00:48:03] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-14 00:48:03.074798+00:00
+[00:48:03] Successful get url: https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-GB5914540584_UHD.jpg
+[00:48:03] Picture infomations saved to  global/en-GB/README.md
+[00:48:03] Picture infomations saved to global/en-GB/history/2026/12/15_en-GB.md
+[00:48:03] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-14 01:48:03.526901+01:00
+[00:48:03] Successful get url: https://www.bing.com/th?id=OHR.CarduelisFlammea_IT-IT1306677020_UHD.jpg
+[00:48:04] Picture infomations saved to  global/it-IT/README.md
+[00:48:04] Picture infomations saved to global/it-IT/history/2026/12/14_it-IT.md
+[00:48:04] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-14 01:48:04.281678+01:00
+[00:48:04] Successful get url: https://www.bing.com/th?id=OHR.CarduelisFlammea_ES-ES6067399187_UHD.jpg
+[00:48:04] Picture infomations saved to  global/es-ES/README.md
+[00:48:04] Picture infomations saved to global/es-ES/history/2026/12/14_es-ES.md
+[00:48:04] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-13 19:48:04.495751-05:00
+[00:48:04] Successful get url: https://www.bing.com/th?id=OHR.FourGait_FR-CA6640327592_UHD.jpg
+[00:48:04] Picture infomations saved to  global/fr-CA/README.md
+[00:48:04] Picture infomations saved to global/fr-CA/history/2026/12/14_fr-CA.md
+Program exit at 00:48:04
