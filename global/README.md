@@ -16,9 +16,9 @@
 ||*Copyright: Common redpoll perched in alder during a snowstorm in New York, USA (© Marie Read/Minden Pictures)*
 ||
 |||
-|2026-12-14|**Region: pt-BR**||
-||![](https://www.bing.com/th?id=OHR.FourGait_PT-BR7127236673_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_PT-BR7127236673_UHD.jpg)|
-||*Copyright: Cavalos islandeses ao pôr do sol (© Jude Limage/Getty Images)*
+|2026-12-15|**Region: pt-BR**||
+||![](https://www.bing.com/th?id=OHR.CarduelisFlammea_PT-BR1970292711_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CarduelisFlammea_PT-BR1970292711_UHD.jpg)|
+||*Copyright: Um pintarroxo-de-queixo-preto pousado em um amieiro durante uma tempestade de neve em Nova York, EUA (© Marie Read/Minden Pictures)*
 ||
 |||
 |2026-12-14|**Region: fr-FR**||
@@ -31,9 +31,9 @@
 ||*Copyright: Ein Birkenzeisig auf einem Erlenzweig während eines Schneesturms in New York, USA (© Marie Read/Minden Pictures)*
 ||
 |||
-|2026-12-14|**Region: en-CA**||
-||![](https://www.bing.com/th?id=OHR.FourGait_EN-CA3451376310_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_EN-CA3451376310_UHD.jpg)|
-||*Copyright: Icelandic horses at sunset (© Jude Limage/Getty Images)*
+|2026-12-15|**Region: en-CA**||
+||![](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-CA3616305370_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-CA3616305370_UHD.jpg)|
+||*Copyright: Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)*
 ||
 |||
 |2026-12-15|**Region: en-GB**||
@@ -51,9 +51,9 @@
 ||*Copyright: Pardillo sizerín posado en un aliso durante una nevada en Nueva York, EE. UU. (© Marie Read/Minden Pictures)*
 ||
 |||
-|2026-12-14|**Region: fr-CA**||
-||![](https://www.bing.com/th?id=OHR.FourGait_FR-CA6640327592_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.FourGait_FR-CA6640327592_UHD.jpg)|
-||*Copyright: Chevaux islandais au coucher du soleil (© Jude Limage/Getty Images)*
+|2026-12-15|**Region: fr-CA**||
+||![](https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-CA6853780943_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-CA6853780943_UHD.jpg)|
+||*Copyright: Sizerin flammé perché dans un aulne sous une tempête de neige, New York, États-Unis (© Marie Read/Minden Pictures)*
 ||
 |||
 
