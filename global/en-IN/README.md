@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-14
-![](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-IN4344715345_UHD.jpg&w=1000)Download: [Common redpoll perched in alder during a snowstorm in New York, USA (© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-IN4344715345_UHD.jpg)
+Update: 2026-12-15
+![](https://www.bing.com/th?id=OHR.BlackForest_EN-IN8872695919_UHD.jpg&w=1000)Download: [Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)](https://www.bing.com/th?id=OHR.BlackForest_EN-IN8872695919_UHD.jpg)
 
 Auto get programm by LtgX

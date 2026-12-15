@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-14
-![](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&w=1000)Download: [Icelandic horses at sunset (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg)
+Update: 2026-12-15
+![](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&w=1000)Download: [Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg)
 
 Auto get programm by LtgX

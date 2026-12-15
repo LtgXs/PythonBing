@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-15
-![](https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-CA6853780943_UHD.jpg&w=1000)Download: [Sizerin flammé perché dans un aulne sous une tempête de neige, New York, États-Unis (© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-CA6853780943_UHD.jpg)
+Update: 2026-12-16
+![](https://www.bing.com/th?id=OHR.BlackForest_FR-CA7047805904_UHD.jpg&w=1000)Download: [Marché de Noël dans les gorges de Ravenna, en Forêt-Noire, Allemagne (© Arnulf Hettrich/Getty Images)](https://www.bing.com/th?id=OHR.BlackForest_FR-CA7047805904_UHD.jpg)
 
 Auto get programm by LtgX

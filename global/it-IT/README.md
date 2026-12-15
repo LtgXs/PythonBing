@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-14
-![](https://www.bing.com/th?id=OHR.CarduelisFlammea_IT-IT1306677020_UHD.jpg&w=1000)Download: [Organetto posato su un ontano durante una tempesta di neve, New York, USA (© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_IT-IT1306677020_UHD.jpg)
+Update: 2026-12-15
+![](https://www.bing.com/th?id=OHR.BlackForest_IT-IT2541860578_UHD.jpg&w=1000)Download: [Mercatino di Natale nella Gola di Ravenna, Foresta Nera, Germania (© Arnulf Hettrich/Getty Images)](https://www.bing.com/th?id=OHR.BlackForest_IT-IT2541860578_UHD.jpg)
 
 Auto get programm by LtgX
