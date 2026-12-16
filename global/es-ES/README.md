@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-15
-![](https://www.bing.com/th?id=OHR.BlackForest_ES-ES8216739910_UHD.jpg&w=1000)Download: [Mercadillo navideño en el desfiladero de Ravenna, Selva Negra, Alemania (© Arnulf Hettrich/Getty Images)](https://www.bing.com/th?id=OHR.BlackForest_ES-ES8216739910_UHD.jpg)
+Update: 2026-12-16
+![](https://www.bing.com/th?id=OHR.Pokljuka_ES-ES2631550060_UHD.jpg&w=1000)Download: [Bosque de píceas y montañas al amanecer, Pokljuka, Eslovenia (© 24K-Production/Alamy)](https://www.bing.com/th?id=OHR.Pokljuka_ES-ES2631550060_UHD.jpg)
 
 Auto get programm by LtgX

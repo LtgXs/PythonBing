@@ -6,29 +6,29 @@
 ||*Copyright: Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)*
 ||
 |||
-|2026-12-15|**Region: ja-JP**||
-||![](https://www.bing.com/th?id=OHR.BlackForest_JA-JP5336373925_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlackForest_JA-JP5336373925_UHD.jpg)|
-||*Copyright: ラヴェンナ渓谷のクリスマスマーケット、シュヴァルツヴァルト、ドイツ (© Arnulf Hettrich/Getty Images)*
+|2026-12-16|**Region: ja-JP**||
+||![](https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_UHD.jpg)|
+||*Copyright: 朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア (© 24K-Production/Alamy)*
 ||
 |||
-|2026-12-15|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.BlackForest_EN-IN8872695919_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlackForest_EN-IN8872695919_UHD.jpg)|
-||*Copyright: Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)*
+|2026-12-16|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.Pokljuka_EN-IN0523738690_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_EN-IN0523738690_UHD.jpg)|
+||*Copyright: Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)*
 ||
 |||
-|2026-12-16|**Region: pt-BR**||
-||![](https://www.bing.com/th?id=OHR.BlackForest_PT-BR3412846218_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlackForest_PT-BR3412846218_UHD.jpg)|
-||*Copyright: Mercado de Natal no desfiladeiro de Ravenna, Floresta Negra, Alemanha (© Arnulf Hettrich/Getty Images)*
+|2026-12-17|**Region: pt-BR**||
+||![](https://www.bing.com/th?id=OHR.Pokljuka_PT-BR2740772995_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_PT-BR2740772995_UHD.jpg)|
+||*Copyright: Floresta de abetos e montanhas ao nascer do sol, Pokljuka, Eslovênia (© 24K-Production/Alamy)*
 ||
 |||
-|2026-12-15|**Region: fr-FR**||
-||![](https://www.bing.com/th?id=OHR.BlackForest_FR-FR3926410664_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlackForest_FR-FR3926410664_UHD.jpg)|
-||*Copyright: Marché de Noël dans les gorges de Ravenna, Forêt-Noire, Allemagne (© Arnulf Hettrich/Getty Images)*
+|2026-12-16|**Region: fr-FR**||
+||![](https://www.bing.com/th?id=OHR.Pokljuka_FR-FR7265785805_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_FR-FR7265785805_UHD.jpg)|
+||*Copyright: Forêt d'épicéas au lever du soleil, Pokljuka, Slovénie (© 24K-Production/Alamy)*
 ||
 |||
-|2026-12-15|**Region: de-DE**||
-||![](https://www.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_UHD.jpg)|
-||*Copyright: Weihnachtsmarkt in der Ravennaschlucht, Schwarzwald, Deutschland (© Arnulf Hettrich/Getty Images)*
+|2026-12-16|**Region: de-DE**||
+||![](https://www.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_UHD.jpg)|
+||*Copyright: Fichtenwald und Berge bei Sonnenaufgang, Pokljuka, Slowenien (© 24K-Production/Alamy)*
 ||
 |||
 |2026-12-16|**Region: en-CA**||
@@ -36,19 +36,19 @@
 ||*Copyright: Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)*
 ||
 |||
-|2026-12-16|**Region: en-GB**||
-||![](https://www.bing.com/th?id=OHR.BlackForest_EN-GB4434009711_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlackForest_EN-GB4434009711_UHD.jpg)|
-||*Copyright: Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)*
+|2026-12-17|**Region: en-GB**||
+||![](https://www.bing.com/th?id=OHR.Pokljuka_EN-GB4286241229_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_EN-GB4286241229_UHD.jpg)|
+||*Copyright: Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)*
 ||
 |||
-|2026-12-15|**Region: it-IT**||
-||![](https://www.bing.com/th?id=OHR.BlackForest_IT-IT2541860578_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlackForest_IT-IT2541860578_UHD.jpg)|
-||*Copyright: Mercatino di Natale nella Gola di Ravenna, Foresta Nera, Germania (© Arnulf Hettrich/Getty Images)*
+|2026-12-16|**Region: it-IT**||
+||![](https://www.bing.com/th?id=OHR.Pokljuka_IT-IT8423751821_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_IT-IT8423751821_UHD.jpg)|
+||*Copyright: Foresta di abeti rossi e montagne all'alba, Pokljuka, Slovenia (© 24K-Production/Alamy)*
 ||
 |||
-|2026-12-15|**Region: es-ES**||
-||![](https://www.bing.com/th?id=OHR.BlackForest_ES-ES8216739910_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlackForest_ES-ES8216739910_UHD.jpg)|
-||*Copyright: Mercadillo navideño en el desfiladero de Ravenna, Selva Negra, Alemania (© Arnulf Hettrich/Getty Images)*
+|2026-12-16|**Region: es-ES**||
+||![](https://www.bing.com/th?id=OHR.Pokljuka_ES-ES2631550060_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_ES-ES2631550060_UHD.jpg)|
+||*Copyright: Bosque de píceas y montañas al amanecer, Pokljuka, Eslovenia (© 24K-Production/Alamy)*
 ||
 |||
 |2026-12-16|**Region: fr-CA**||

@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-15
-![](https://www.bing.com/th?id=OHR.BlackForest_FR-FR3926410664_UHD.jpg&w=1000)Download: [Marché de Noël dans les gorges de Ravenna, Forêt-Noire, Allemagne (© Arnulf Hettrich/Getty Images)](https://www.bing.com/th?id=OHR.BlackForest_FR-FR3926410664_UHD.jpg)
+Update: 2026-12-16
+![](https://www.bing.com/th?id=OHR.Pokljuka_FR-FR7265785805_UHD.jpg&w=1000)Download: [Forêt d'épicéas au lever du soleil, Pokljuka, Slovénie (© 24K-Production/Alamy)](https://www.bing.com/th?id=OHR.Pokljuka_FR-FR7265785805_UHD.jpg)
 
 Auto get programm by LtgX

@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-15
-![](https://www.bing.com/th?id=OHR.BlackForest_JA-JP5336373925_UHD.jpg&w=1000)Download: [ラヴェンナ渓谷のクリスマスマーケット、シュヴァルツヴァルト、ドイツ (© Arnulf Hettrich/Getty Images)](https://www.bing.com/th?id=OHR.BlackForest_JA-JP5336373925_UHD.jpg)
+Update: 2026-12-16
+![](https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_UHD.jpg&w=1000)Download: [朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア (© 24K-Production/Alamy)](https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_UHD.jpg)
 
 Auto get programm by LtgX
