@@ -118,3 +118,63 @@ Python Interpreter Name: CPython
 [07:35:08] Picture infomations saved to  global/fr-CA/README.md
 [07:35:08] Picture infomations saved to global/fr-CA/history/2026/12/17_fr-CA.md
 Program exit at 07:35:08
+
+Program started at 19:25:04
+Operating System Name: Linux
+Operating System Version: #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervm5g69j
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[19:25:04] Start geting CN Bing Wallpaper
+[19:25:04] Successful get url: https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg
+[19:25:05] Image saved to img/background.jpg
+[19:25:05] Info saved to README.md
+[19:25:05] Image saved to history/2026/12/17.md
+[19:25:05] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-16 14:25:05.299604-05:00
+[19:25:05] Successful get url: https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg
+[19:25:05] Picture infomations saved to  global/en-US/README.md
+[19:25:05] Picture infomations saved to global/en-US/history/2026/12/17_en-US.md
+[19:25:05] Start geting global Bing Wallpaper, region=ja-JP, local time is 2026-12-17 04:25:05.558777+09:00
+[19:25:05] Successful get url: https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_UHD.jpg
+[19:25:05] Picture infomations saved to  global/ja-JP/README.md
+[19:25:05] Picture infomations saved to global/ja-JP/history/2026/12/17_ja-JP.md
+[19:25:05] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-17 00:55:05.868842+05:30
+[19:25:05] Successful get url: https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-IN1116536654_UHD.jpg
+[19:25:06] Picture infomations saved to  global/en-IN/README.md
+[19:25:06] Picture infomations saved to global/en-IN/history/2026/12/17_en-IN.md
+[19:25:06] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-16 16:25:06.702398-03:00
+[19:25:06] Successful get url: https://www.bing.com/th?id=OHR.Pokljuka_PT-BR2740772995_UHD.jpg
+[19:25:06] Picture infomations saved to  global/pt-BR/README.md
+[19:25:06] Picture infomations saved to global/pt-BR/history/2026/12/17_pt-BR.md
+[19:25:06] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-16 20:25:06.980201+01:00
+[19:25:07] Successful get url: https://www.bing.com/th?id=OHR.Pokljuka_FR-FR7265785805_UHD.jpg
+[19:25:07] Picture infomations saved to  global/fr-FR/README.md
+[19:25:07] Picture infomations saved to global/fr-FR/history/2026/12/16_fr-FR.md
+[19:25:07] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-16 20:25:07.345799+01:00
+[19:25:07] Successful get url: https://www.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_UHD.jpg
+[19:25:07] Picture infomations saved to  global/de-DE/README.md
+[19:25:07] Picture infomations saved to global/de-DE/history/2026/12/16_de-DE.md
+[19:25:07] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-16 14:25:07.621258-05:00
+[19:25:07] Successful get url: https://www.bing.com/th?id=OHR.Pokljuka_EN-CA7289460482_UHD.jpg
+[19:25:07] Picture infomations saved to  global/en-CA/README.md
+[19:25:07] Picture infomations saved to global/en-CA/history/2026/12/17_en-CA.md
+[19:25:07] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-16 19:25:07.871208+00:00
+[19:25:07] Successful get url: https://www.bing.com/th?id=OHR.Pokljuka_EN-GB4286241229_UHD.jpg
+[19:25:08] Picture infomations saved to  global/en-GB/README.md
+[19:25:08] Picture infomations saved to global/en-GB/history/2026/12/17_en-GB.md
+[19:25:08] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-16 20:25:08.212393+01:00
+[19:25:08] Successful get url: https://www.bing.com/th?id=OHR.Pokljuka_IT-IT8423751821_UHD.jpg
+[19:25:09] Picture infomations saved to  global/it-IT/README.md
+[19:25:09] Picture infomations saved to global/it-IT/history/2026/12/16_it-IT.md
+[19:25:09] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-16 20:25:09.050009+01:00
+[19:25:09] Successful get url: https://www.bing.com/th?id=OHR.Pokljuka_ES-ES2631550060_UHD.jpg
+[19:25:09] Picture infomations saved to  global/es-ES/README.md
+[19:25:09] Picture infomations saved to global/es-ES/history/2026/12/16_es-ES.md
+[19:25:09] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-16 14:25:09.447831-05:00
+[19:25:09] Successful get url: https://www.bing.com/th?id=OHR.Pokljuka_FR-CA8040336460_UHD.jpg
+[19:25:09] Picture infomations saved to  global/fr-CA/README.md
+[19:25:09] Picture infomations saved to global/fr-CA/history/2026/12/17_fr-CA.md
+Program exit at 19:25:09

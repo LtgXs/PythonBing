@@ -1,19 +1,19 @@
 ## Today's Bing Wallpaper
 |      |      |      |
 | :----: | :----: | :----: |
-|2026-12-16|**Region: en-US**||
-||![](https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg)|
-||*Copyright: Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)*
-||
-|||
-|2026-12-16|**Region: ja-JP**||
-||![](https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_UHD.jpg)|
-||*Copyright: 朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア (© 24K-Production/Alamy)*
-||
-|||
-|2026-12-16|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.Pokljuka_EN-IN0523738690_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_EN-IN0523738690_UHD.jpg)|
+|2026-12-17|**Region: en-US**||
+||![](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg)|
 ||*Copyright: Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)*
+||
+|||
+|2026-12-17|**Region: ja-JP**||
+||![](https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_UHD.jpg)|
+||*Copyright: 第一只見川橋梁、福島県、日本 (© iStock/Getty Images Plus)*
+||
+|||
+|2026-12-17|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-IN1116536654_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-IN1116536654_UHD.jpg)|
+||*Copyright: First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)*
 ||
 |||
 |2026-12-17|**Region: pt-BR**||
