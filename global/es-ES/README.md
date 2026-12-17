@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-16
-![](https://www.bing.com/th?id=OHR.Pokljuka_ES-ES2631550060_UHD.jpg&w=1000)Download: [Bosque de píceas y montañas al amanecer, Pokljuka, Eslovenia (© 24K-Production/Alamy)](https://www.bing.com/th?id=OHR.Pokljuka_ES-ES2631550060_UHD.jpg)
+Update: 2026-12-17
+![](https://www.bing.com/th?id=OHR.TadamiLineTrain_ES-ES1966404185_UHD.jpg&w=1000)Download: [Primer puente sobre el río Tadami, prefectura de Fukushima, Japón (© iStock/Getty Images Plus)](https://www.bing.com/th?id=OHR.TadamiLineTrain_ES-ES1966404185_UHD.jpg)
 
 Auto get programm by LtgX

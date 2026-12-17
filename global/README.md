@@ -1,14 +1,14 @@
 ## Today's Bing Wallpaper
 |      |      |      |
 | :----: | :----: | :----: |
-|2026-12-17|**Region: en-US**||
-||![](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg)|
-||*Copyright: Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)*
+|2026-12-18|**Region: en-US**||
+||![](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg)|
+||*Copyright: First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)*
 ||
 |||
-|2026-12-17|**Region: ja-JP**||
-||![](https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_UHD.jpg)|
-||*Copyright: 第一只見川橋梁、福島県、日本 (© iStock/Getty Images Plus)*
+|2026-12-18|**Region: ja-JP**||
+||![](https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_UHD.jpg)|
+||*Copyright: ポルトヴェーネレ、ラ・スペツィア、イタリア (© Sean Pavone/Getty Images)*
 ||
 |||
 |2026-12-17|**Region: en-IN**||
@@ -16,44 +16,44 @@
 ||*Copyright: First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)*
 ||
 |||
-|2026-12-17|**Region: pt-BR**||
-||![](https://www.bing.com/th?id=OHR.Pokljuka_PT-BR2740772995_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_PT-BR2740772995_UHD.jpg)|
-||*Copyright: Floresta de abetos e montanhas ao nascer do sol, Pokljuka, Eslovênia (© 24K-Production/Alamy)*
+|2026-12-18|**Region: pt-BR**||
+||![](https://www.bing.com/th?id=OHR.TadamiLineTrain_PT-BR3274788329_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TadamiLineTrain_PT-BR3274788329_UHD.jpg)|
+||*Copyright: Primeira Ponte sobre o Rio Tadami, província de Fukushima, Japão (© iStock/Getty Images Plus)*
 ||
 |||
-|2026-12-16|**Region: fr-FR**||
-||![](https://www.bing.com/th?id=OHR.Pokljuka_FR-FR7265785805_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_FR-FR7265785805_UHD.jpg)|
-||*Copyright: Forêt d'épicéas au lever du soleil, Pokljuka, Slovénie (© 24K-Production/Alamy)*
+|2026-12-17|**Region: fr-FR**||
+||![](https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-FR8637847420_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-FR8637847420_UHD.jpg)|
+||*Copyright: Train de Tadami traversant le pont n˚1, Japon (© iStock/Getty Images Plus)*
 ||
 |||
-|2026-12-16|**Region: de-DE**||
-||![](https://www.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_UHD.jpg)|
-||*Copyright: Fichtenwald und Berge bei Sonnenaufgang, Pokljuka, Slowenien (© 24K-Production/Alamy)*
+|2026-12-17|**Region: de-DE**||
+||![](https://www.bing.com/th?id=OHR.TadamiLineTrain_DE-DE3355004954_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TadamiLineTrain_DE-DE3355004954_UHD.jpg)|
+||*Copyright: Erste Tadami-Brücke, Präfektur Fukushima, Japan (© iStock/Getty Images Plus)*
 ||
 |||
-|2026-12-17|**Region: en-CA**||
-||![](https://www.bing.com/th?id=OHR.Pokljuka_EN-CA7289460482_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_EN-CA7289460482_UHD.jpg)|
-||*Copyright: Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)*
+|2026-12-18|**Region: en-CA**||
+||![](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-CA7571627233_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-CA7571627233_UHD.jpg)|
+||*Copyright: First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)*
 ||
 |||
-|2026-12-17|**Region: en-GB**||
-||![](https://www.bing.com/th?id=OHR.Pokljuka_EN-GB4286241229_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_EN-GB4286241229_UHD.jpg)|
-||*Copyright: Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)*
+|2026-12-18|**Region: en-GB**||
+||![](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-GB9947420568_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-GB9947420568_UHD.jpg)|
+||*Copyright: First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)*
 ||
 |||
-|2026-12-16|**Region: it-IT**||
-||![](https://www.bing.com/th?id=OHR.Pokljuka_IT-IT8423751821_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_IT-IT8423751821_UHD.jpg)|
-||*Copyright: Foresta di abeti rossi e montagne all'alba, Pokljuka, Slovenia (© 24K-Production/Alamy)*
+|2026-12-17|**Region: it-IT**||
+||![](https://www.bing.com/th?id=OHR.TadamiLineTrain_IT-IT8752766741_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TadamiLineTrain_IT-IT8752766741_UHD.jpg)|
+||*Copyright: Primo ponte sul fiume Tadami, prefettura di Fukushima, Giappone (© iStock/Getty Images Plus)*
 ||
 |||
-|2026-12-16|**Region: es-ES**||
-||![](https://www.bing.com/th?id=OHR.Pokljuka_ES-ES2631550060_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_ES-ES2631550060_UHD.jpg)|
-||*Copyright: Bosque de píceas y montañas al amanecer, Pokljuka, Eslovenia (© 24K-Production/Alamy)*
+|2026-12-17|**Region: es-ES**||
+||![](https://www.bing.com/th?id=OHR.TadamiLineTrain_ES-ES1966404185_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TadamiLineTrain_ES-ES1966404185_UHD.jpg)|
+||*Copyright: Primer puente sobre el río Tadami, prefectura de Fukushima, Japón (© iStock/Getty Images Plus)*
 ||
 |||
-|2026-12-17|**Region: fr-CA**||
-||![](https://www.bing.com/th?id=OHR.Pokljuka_FR-CA8040336460_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Pokljuka_FR-CA8040336460_UHD.jpg)|
-||*Copyright: Forêt d'épicéas et montagnes au lever du soleil, Pokljuka, Slovénie (© 24K-Production/Alamy)*
+|2026-12-18|**Region: fr-CA**||
+||![](https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-CA8302573255_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-CA8302573255_UHD.jpg)|
+||*Copyright: Premier pont sur la rivière Tadami, préfecture de Fukushima, Japon (© iStock/Getty Images Plus)*
 ||
 |||
 

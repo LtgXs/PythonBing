@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-17
-![](https://www.bing.com/th?id=OHR.Pokljuka_FR-CA8040336460_UHD.jpg&w=1000)Download: [Forêt d'épicéas et montagnes au lever du soleil, Pokljuka, Slovénie (© 24K-Production/Alamy)](https://www.bing.com/th?id=OHR.Pokljuka_FR-CA8040336460_UHD.jpg)
+Update: 2026-12-18
+![](https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-CA8302573255_UHD.jpg&w=1000)Download: [Premier pont sur la rivière Tadami, préfecture de Fukushima, Japon (© iStock/Getty Images Plus)](https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-CA8302573255_UHD.jpg)
 
 Auto get programm by LtgX

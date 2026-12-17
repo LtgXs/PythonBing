@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-17
-![](https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_UHD.jpg&w=1000)Download: [第一只見川橋梁、福島県、日本 (© iStock/Getty Images Plus)](https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_UHD.jpg)
+Update: 2026-12-18
+![](https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_UHD.jpg&w=1000)Download: [ポルトヴェーネレ、ラ・スペツィア、イタリア (© Sean Pavone/Getty Images)](https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_UHD.jpg)
 
 Auto get programm by LtgX
