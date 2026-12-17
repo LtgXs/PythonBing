@@ -11,9 +11,9 @@
 ||*Copyright: ポルトヴェーネレ、ラ・スペツィア、イタリア (© Sean Pavone/Getty Images)*
 ||
 |||
-|2026-12-17|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-IN1116536654_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-IN1116536654_UHD.jpg)|
-||*Copyright: First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)*
+|2026-12-18|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.PortoVenere_EN-IN1826301450_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PortoVenere_EN-IN1826301450_UHD.jpg)|
+||*Copyright: Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)*
 ||
 |||
 |2026-12-18|**Region: pt-BR**||
