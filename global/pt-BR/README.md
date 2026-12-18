@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-18
-![](https://www.bing.com/th?id=OHR.TadamiLineTrain_PT-BR3274788329_UHD.jpg&w=1000)Download: [Primeira Ponte sobre o Rio Tadami, província de Fukushima, Japão (© iStock/Getty Images Plus)](https://www.bing.com/th?id=OHR.TadamiLineTrain_PT-BR3274788329_UHD.jpg)
+Update: 2026-12-19
+![](https://www.bing.com/th?id=OHR.PortoVenere_PT-BR9003412312_UHD.jpg&w=1000)Download: [Porto Venere, La Spezia, Itália (© Sean Pavone/Getty Images)](https://www.bing.com/th?id=OHR.PortoVenere_PT-BR9003412312_UHD.jpg)
 
 Auto get programm by LtgX

@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-18
-![](https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_UHD.jpg&w=1000)Download: [ポルトヴェーネレ、ラ・スペツィア、イタリア (© Sean Pavone/Getty Images)](https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_UHD.jpg)
+Update: 2026-12-19
+![](https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_UHD.jpg&w=1000)Download: [木に登る2頭のパンダ、四川省、中国 (© Juan Carlos Munoz/Minden)](https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_UHD.jpg)
 
 Auto get programm by LtgX
