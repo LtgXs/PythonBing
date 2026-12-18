@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-18
-![](https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg&w=1000)Download: [韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)](https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg)
+Update: 2026-12-19
+![](https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg&w=1000)Download: [两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)](https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg)
 
 Auto get programm by LtgX

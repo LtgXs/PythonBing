@@ -11,9 +11,9 @@
 ||*Copyright: 木に登る2頭のパンダ、四川省、中国 (© Juan Carlos Munoz/Minden)*
 ||
 |||
-|2026-12-18|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.PortoVenere_EN-IN1826301450_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PortoVenere_EN-IN1826301450_UHD.jpg)|
-||*Copyright: Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)*
+|2026-12-19|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.Ailuropoda_EN-IN2138001279_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_EN-IN2138001279_UHD.jpg)|
+||*Copyright: Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)*
 ||
 |||
 |2026-12-19|**Region: pt-BR**||

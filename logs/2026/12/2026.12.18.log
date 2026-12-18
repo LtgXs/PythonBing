@@ -58,3 +58,63 @@ Python Interpreter Name: CPython
 [15:43:41] Picture infomations saved to  global/fr-CA/README.md
 [15:43:41] Picture infomations saved to global/fr-CA/history/2026/12/19_fr-CA.md
 Program exit at 15:43:41
+
+Program started at 20:15:28
+Operating System Name: Linux
+Operating System Version: #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervmee2he
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[20:15:28] Start geting CN Bing Wallpaper
+[20:15:28] Successful get url: https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg
+[20:15:29] Image saved to img/background.jpg
+[20:15:29] Info saved to README.md
+[20:15:29] Image saved to history/2026/12/19.md
+[20:15:29] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-18 15:15:29.205056-05:00
+[20:15:29] Successful get url: https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg
+[20:15:29] Picture infomations saved to  global/en-US/README.md
+[20:15:29] Picture infomations saved to global/en-US/history/2026/12/19_en-US.md
+[20:15:29] Start geting global Bing Wallpaper, region=ja-JP, local time is 2026-12-19 05:15:29.427504+09:00
+[20:15:29] Successful get url: https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_UHD.jpg
+[20:15:29] Picture infomations saved to  global/ja-JP/README.md
+[20:15:29] Picture infomations saved to global/ja-JP/history/2026/12/19_ja-JP.md
+[20:15:29] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-19 01:45:29.794395+05:30
+[20:15:29] Successful get url: https://www.bing.com/th?id=OHR.Ailuropoda_EN-IN2138001279_UHD.jpg
+[20:15:29] Picture infomations saved to  global/en-IN/README.md
+[20:15:29] Picture infomations saved to global/en-IN/history/2026/12/19_en-IN.md
+[20:15:29] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-18 17:15:29.997687-03:00
+[20:15:30] Successful get url: https://www.bing.com/th?id=OHR.PortoVenere_PT-BR9003412312_UHD.jpg
+[20:15:30] Picture infomations saved to  global/pt-BR/README.md
+[20:15:30] Picture infomations saved to global/pt-BR/history/2026/12/19_pt-BR.md
+[20:15:30] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-18 21:15:30.277201+01:00
+[20:15:30] Successful get url: https://www.bing.com/th?id=OHR.PortoVenere_FR-FR2895931220_UHD.jpg
+[20:15:30] Picture infomations saved to  global/fr-FR/README.md
+[20:15:30] Picture infomations saved to global/fr-FR/history/2026/12/18_fr-FR.md
+[20:15:30] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-18 21:15:30.454577+01:00
+[20:15:30] Successful get url: https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_UHD.jpg
+[20:15:30] Picture infomations saved to  global/de-DE/README.md
+[20:15:30] Picture infomations saved to global/de-DE/history/2026/12/18_de-DE.md
+[20:15:30] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-18 15:15:30.577662-05:00
+[20:15:30] Successful get url: https://www.bing.com/th?id=OHR.PortoVenere_EN-CA4367846440_UHD.jpg
+[20:15:30] Picture infomations saved to  global/en-CA/README.md
+[20:15:30] Picture infomations saved to global/en-CA/history/2026/12/19_en-CA.md
+[20:15:30] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-18 20:15:30.709281+00:00
+[20:15:30] Successful get url: https://www.bing.com/th?id=OHR.PortoVenere_EN-GB4163386040_UHD.jpg
+[20:15:30] Picture infomations saved to  global/en-GB/README.md
+[20:15:30] Picture infomations saved to global/en-GB/history/2026/12/19_en-GB.md
+[20:15:30] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-18 21:15:30.933708+01:00
+[20:15:30] Successful get url: https://www.bing.com/th?id=OHR.PortoVenere_IT-IT5722217521_UHD.jpg
+[20:15:31] Picture infomations saved to  global/it-IT/README.md
+[20:15:31] Picture infomations saved to global/it-IT/history/2026/12/18_it-IT.md
+[20:15:31] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-18 21:15:31.105171+01:00
+[20:15:31] Successful get url: https://www.bing.com/th?id=OHR.PortoVenere_ES-ES8556483537_UHD.jpg
+[20:15:31] Picture infomations saved to  global/es-ES/README.md
+[20:15:31] Picture infomations saved to global/es-ES/history/2026/12/18_es-ES.md
+[20:15:31] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-18 15:15:31.327238-05:00
+[20:15:31] Successful get url: https://www.bing.com/th?id=OHR.PortoVenere_FR-CA7879118905_UHD.jpg
+[20:15:31] Picture infomations saved to  global/fr-CA/README.md
+[20:15:31] Picture infomations saved to global/fr-CA/history/2026/12/19_fr-CA.md
+Program exit at 20:15:31
