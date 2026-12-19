@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-18
-![](https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_UHD.jpg&w=1000)Download: [Porto Venere, La Spezia, Italien (© Sean Pavone/Getty Images)](https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_UHD.jpg)
+Update: 2026-12-19
+![](https://www.bing.com/th?id=OHR.Ailuropoda_DE-DE7217319589_UHD.jpg&w=1000)Download: [Zwei Riesenpandas auf einem Baum, Sichuan, China (© Juan Carlos Munoz/Minden)](https://www.bing.com/th?id=OHR.Ailuropoda_DE-DE7217319589_UHD.jpg)
 
 Auto get programm by LtgX

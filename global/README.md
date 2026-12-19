@@ -1,9 +1,9 @@
 ## Today's Bing Wallpaper
 |      |      |      |
 | :----: | :----: | :----: |
-|2026-12-19|**Region: en-US**||
-||![](https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg)|
-||*Copyright: Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)*
+|2026-12-20|**Region: en-US**||
+||![](https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg)|
+||*Copyright: Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)*
 ||
 |||
 |2026-12-19|**Region: ja-JP**||
@@ -16,44 +16,44 @@
 ||*Copyright: Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)*
 ||
 |||
-|2026-12-19|**Region: pt-BR**||
-||![](https://www.bing.com/th?id=OHR.PortoVenere_PT-BR9003412312_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PortoVenere_PT-BR9003412312_UHD.jpg)|
-||*Copyright: Porto Venere, La Spezia, Itália (© Sean Pavone/Getty Images)*
+|2026-12-20|**Region: pt-BR**||
+||![](https://www.bing.com/th?id=OHR.Ailuropoda_PT-BR9193645394_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_PT-BR9193645394_UHD.jpg)|
+||*Copyright: Dois pandas-gigantes subindo em uma árvore, Sichuan, China (© Juan Carlos Munoz/Minden)*
 ||
 |||
-|2026-12-18|**Region: fr-FR**||
-||![](https://www.bing.com/th?id=OHR.PortoVenere_FR-FR2895931220_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PortoVenere_FR-FR2895931220_UHD.jpg)|
-||*Copyright: Porto Venere, La Spezia, Italie (© Sean Pavone/Getty Images)*
+|2026-12-19|**Region: fr-FR**||
+||![](https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_UHD.jpg)|
+||*Copyright: Deux pandas géants acrobates, Sichuan, Chine (© Juan Carlos Munoz/Minden)*
 ||
 |||
-|2026-12-18|**Region: de-DE**||
-||![](https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_UHD.jpg)|
-||*Copyright: Porto Venere, La Spezia, Italien (© Sean Pavone/Getty Images)*
+|2026-12-19|**Region: de-DE**||
+||![](https://www.bing.com/th?id=OHR.Ailuropoda_DE-DE7217319589_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_DE-DE7217319589_UHD.jpg)|
+||*Copyright: Zwei Riesenpandas auf einem Baum, Sichuan, China (© Juan Carlos Munoz/Minden)*
 ||
 |||
-|2026-12-19|**Region: en-CA**||
-||![](https://www.bing.com/th?id=OHR.PortoVenere_EN-CA4367846440_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PortoVenere_EN-CA4367846440_UHD.jpg)|
-||*Copyright: Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)*
+|2026-12-20|**Region: en-CA**||
+||![](https://www.bing.com/th?id=OHR.Ailuropoda_EN-CA4552764510_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_EN-CA4552764510_UHD.jpg)|
+||*Copyright: Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)*
 ||
 |||
-|2026-12-19|**Region: en-GB**||
-||![](https://www.bing.com/th?id=OHR.PortoVenere_EN-GB4163386040_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PortoVenere_EN-GB4163386040_UHD.jpg)|
-||*Copyright: Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)*
+|2026-12-20|**Region: en-GB**||
+||![](https://www.bing.com/th?id=OHR.Ailuropoda_EN-GB1188226248_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_EN-GB1188226248_UHD.jpg)|
+||*Copyright: Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)*
 ||
 |||
-|2026-12-18|**Region: it-IT**||
-||![](https://www.bing.com/th?id=OHR.PortoVenere_IT-IT5722217521_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PortoVenere_IT-IT5722217521_UHD.jpg)|
-||*Copyright: Porto Venere, La Spezia, Italia (© Sean Pavone/Getty Images)*
+|2026-12-19|**Region: it-IT**||
+||![](https://www.bing.com/th?id=OHR.Ailuropoda_IT-IT2555328599_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_IT-IT2555328599_UHD.jpg)|
+||*Copyright: Due panda giganti arrampicati su un albero, Sichuan, Cina (© Juan Carlos Munoz/Minden)*
 ||
 |||
-|2026-12-18|**Region: es-ES**||
-||![](https://www.bing.com/th?id=OHR.PortoVenere_ES-ES8556483537_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PortoVenere_ES-ES8556483537_UHD.jpg)|
-||*Copyright: Porto Venere, La Spezia, Italia (© Sean Pavone/Getty Images)*
+|2026-12-19|**Region: es-ES**||
+||![](https://www.bing.com/th?id=OHR.Ailuropoda_ES-ES8648031847_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_ES-ES8648031847_UHD.jpg)|
+||*Copyright: Dos pandas gigantes trepando a un árbol, Sichuan, China (© Juan Carlos Munoz/Minden)*
 ||
 |||
-|2026-12-19|**Region: fr-CA**||
-||![](https://www.bing.com/th?id=OHR.PortoVenere_FR-CA7879118905_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.PortoVenere_FR-CA7879118905_UHD.jpg)|
-||*Copyright: Porto Venere, La Spezia, Italie (© Sean Pavone/Getty Images)*
+|2026-12-20|**Region: fr-CA**||
+||![](https://www.bing.com/th?id=OHR.Ailuropoda_FR-CA8126392444_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_FR-CA8126392444_UHD.jpg)|
+||*Copyright: Deux pandas géants grimpant à un arbre, Sichuan, Chine (© Juan Carlos Munoz/Minden)*
 ||
 |||
 
