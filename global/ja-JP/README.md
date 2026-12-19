@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-19
-![](https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_UHD.jpg&w=1000)Download: [木に登る2頭のパンダ、四川省、中国 (© Juan Carlos Munoz/Minden)](https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_UHD.jpg)
+Update: 2026-12-20
+![](https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_UHD.jpg&w=1000)Download: [ノルウェーのハムノイ上空に広がるオーロラ (© Piotr Krzeslak/Shutterstock)](https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_UHD.jpg)
 
 Auto get programm by LtgX

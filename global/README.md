@@ -6,14 +6,14 @@
 ||*Copyright: Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)*
 ||
 |||
-|2026-12-19|**Region: ja-JP**||
-||![](https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_UHD.jpg)|
-||*Copyright: 木に登る2頭のパンダ、四川省、中国 (© Juan Carlos Munoz/Minden)*
+|2026-12-20|**Region: ja-JP**||
+||![](https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_UHD.jpg)|
+||*Copyright: ノルウェーのハムノイ上空に広がるオーロラ (© Piotr Krzeslak/Shutterstock)*
 ||
 |||
-|2026-12-19|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.Ailuropoda_EN-IN2138001279_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_EN-IN2138001279_UHD.jpg)|
-||*Copyright: Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)*
+|2026-12-20|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.Hamnoy_EN-IN3504419447_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Hamnoy_EN-IN3504419447_UHD.jpg)|
+||*Copyright: Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)*
 ||
 |||
 |2026-12-20|**Region: pt-BR**||
