@@ -58,3 +58,63 @@ Python Interpreter Name: CPython
 [15:12:40] Picture infomations saved to  global/fr-CA/README.md
 [15:12:40] Picture infomations saved to global/fr-CA/history/2026/12/21_fr-CA.md
 Program exit at 15:12:40
+
+Program started at 19:43:05
+Operating System Name: Linux
+Operating System Version: #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervmee2he
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[19:43:05] Start geting CN Bing Wallpaper
+[19:43:05] Successful get url: https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg
+[19:43:05] Image saved to img/background.jpg
+[19:43:05] Info saved to README.md
+[19:43:05] Image saved to history/2026/12/21.md
+[19:43:05] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-20 14:43:05.985321-05:00
+[19:43:06] Successful get url: https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg
+[19:43:06] Picture infomations saved to  global/en-US/README.md
+[19:43:06] Picture infomations saved to global/en-US/history/2026/12/21_en-US.md
+[19:43:06] Start geting global Bing Wallpaper, region=ja-JP, local time is 2026-12-21 04:43:06.114765+09:00
+[19:43:06] Successful get url: https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_UHD.jpg
+[19:43:06] Picture infomations saved to  global/ja-JP/README.md
+[19:43:06] Picture infomations saved to global/ja-JP/history/2026/12/21_ja-JP.md
+[19:43:06] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-21 01:13:06.251415+05:30
+[19:43:06] Successful get url: https://www.bing.com/th?id=OHR.KunmingSolstice_EN-IN3836668185_UHD.jpg
+[19:43:06] Picture infomations saved to  global/en-IN/README.md
+[19:43:06] Picture infomations saved to global/en-IN/history/2026/12/21_en-IN.md
+[19:43:06] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-20 16:43:06.401432-03:00
+[19:43:06] Successful get url: https://www.bing.com/th?id=OHR.Hamnoy_PT-BR3310405207_UHD.jpg
+[19:43:06] Picture infomations saved to  global/pt-BR/README.md
+[19:43:06] Picture infomations saved to global/pt-BR/history/2026/12/21_pt-BR.md
+[19:43:06] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-20 20:43:06.510736+01:00
+[19:43:06] Successful get url: https://www.bing.com/th?id=OHR.Hamnoy_FR-FR3502044720_UHD.jpg
+[19:43:06] Picture infomations saved to  global/fr-FR/README.md
+[19:43:06] Picture infomations saved to global/fr-FR/history/2026/12/20_fr-FR.md
+[19:43:06] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-20 20:43:06.659584+01:00
+[19:43:06] Successful get url: https://www.bing.com/th?id=OHR.Hamnoy_DE-DE8041102588_UHD.jpg
+[19:43:06] Picture infomations saved to  global/de-DE/README.md
+[19:43:06] Picture infomations saved to global/de-DE/history/2026/12/20_de-DE.md
+[19:43:06] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-20 14:43:06.755457-05:00
+[19:43:06] Successful get url: https://www.bing.com/th?id=OHR.Hamnoy_EN-CA3155196649_UHD.jpg
+[19:43:06] Picture infomations saved to  global/en-CA/README.md
+[19:43:06] Picture infomations saved to global/en-CA/history/2026/12/21_en-CA.md
+[19:43:06] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-20 19:43:06.849364+00:00
+[19:43:06] Successful get url: https://www.bing.com/th?id=OHR.Hamnoy_EN-GB4018996810_UHD.jpg
+[19:43:06] Picture infomations saved to  global/en-GB/README.md
+[19:43:06] Picture infomations saved to global/en-GB/history/2026/12/21_en-GB.md
+[19:43:06] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-20 20:43:06.952887+01:00
+[19:43:07] Successful get url: https://www.bing.com/th?id=OHR.Hamnoy_IT-IT5137714193_UHD.jpg
+[19:43:07] Picture infomations saved to  global/it-IT/README.md
+[19:43:07] Picture infomations saved to global/it-IT/history/2026/12/20_it-IT.md
+[19:43:07] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-20 20:43:07.107744+01:00
+[19:43:07] Successful get url: https://www.bing.com/th?id=OHR.Hamnoy_ES-ES8739364935_UHD.jpg
+[19:43:07] Picture infomations saved to  global/es-ES/README.md
+[19:43:07] Picture infomations saved to global/es-ES/history/2026/12/20_es-ES.md
+[19:43:07] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-20 14:43:07.205082-05:00
+[19:43:07] Successful get url: https://www.bing.com/th?id=OHR.Hamnoy_FR-CA8297940074_UHD.jpg
+[19:43:07] Picture infomations saved to  global/fr-CA/README.md
+[19:43:07] Picture infomations saved to global/fr-CA/history/2026/12/21_fr-CA.md
+Program exit at 19:43:07

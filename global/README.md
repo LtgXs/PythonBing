@@ -11,9 +11,9 @@
 ||*Copyright: 北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images)*
 ||
 |||
-|2026-12-20|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.Hamnoy_EN-IN3504419447_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Hamnoy_EN-IN3504419447_UHD.jpg)|
-||*Copyright: Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)*
+|2026-12-21|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-IN3836668185_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-IN3836668185_UHD.jpg)|
+||*Copyright: The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)*
 ||
 |||
 |2026-12-21|**Region: pt-BR**||
