@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-19
-![](https://www.bing.com/th?id=OHR.Ailuropoda_DE-DE7217319589_UHD.jpg&w=1000)Download: [Zwei Riesenpandas auf einem Baum, Sichuan, China (© Juan Carlos Munoz/Minden)](https://www.bing.com/th?id=OHR.Ailuropoda_DE-DE7217319589_UHD.jpg)
+Update: 2026-12-20
+![](https://www.bing.com/th?id=OHR.Hamnoy_DE-DE8041102588_UHD.jpg&w=1000)Download: [Nordlichter über Hamnøy in Norwegen (© Piotr Krzeslak/Shutterstock)](https://www.bing.com/th?id=OHR.Hamnoy_DE-DE8041102588_UHD.jpg)
 
 Auto get programm by LtgX

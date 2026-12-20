@@ -1,14 +1,14 @@
 ## Today's Bing Wallpaper
 |      |      |      |
 | :----: | :----: | :----: |
-|2026-12-20|**Region: en-US**||
-||![](https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg)|
-||*Copyright: Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)*
+|2026-12-21|**Region: en-US**||
+||![](https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg)|
+||*Copyright: Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)*
 ||
 |||
-|2026-12-20|**Region: ja-JP**||
-||![](https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_UHD.jpg)|
-||*Copyright: ノルウェーのハムノイ上空に広がるオーロラ (© Piotr Krzeslak/Shutterstock)*
+|2026-12-21|**Region: ja-JP**||
+||![](https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_UHD.jpg)|
+||*Copyright: 北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images)*
 ||
 |||
 |2026-12-20|**Region: en-IN**||
@@ -16,44 +16,44 @@
 ||*Copyright: Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)*
 ||
 |||
-|2026-12-20|**Region: pt-BR**||
-||![](https://www.bing.com/th?id=OHR.Ailuropoda_PT-BR9193645394_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_PT-BR9193645394_UHD.jpg)|
-||*Copyright: Dois pandas-gigantes subindo em uma árvore, Sichuan, China (© Juan Carlos Munoz/Minden)*
+|2026-12-21|**Region: pt-BR**||
+||![](https://www.bing.com/th?id=OHR.Hamnoy_PT-BR3310405207_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Hamnoy_PT-BR3310405207_UHD.jpg)|
+||*Copyright: Aurora boreal sobre Hamnøy, na Noruega (© Piotr Krzeslak/Shutterstock)*
 ||
 |||
-|2026-12-19|**Region: fr-FR**||
-||![](https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_UHD.jpg)|
-||*Copyright: Deux pandas géants acrobates, Sichuan, Chine (© Juan Carlos Munoz/Minden)*
+|2026-12-20|**Region: fr-FR**||
+||![](https://www.bing.com/th?id=OHR.Hamnoy_FR-FR3502044720_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Hamnoy_FR-FR3502044720_UHD.jpg)|
+||*Copyright: Aurores boréales au-dessus de Hamnøy, Norvège (© Piotr Krzeslak/Shutterstock)*
 ||
 |||
-|2026-12-19|**Region: de-DE**||
-||![](https://www.bing.com/th?id=OHR.Ailuropoda_DE-DE7217319589_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_DE-DE7217319589_UHD.jpg)|
-||*Copyright: Zwei Riesenpandas auf einem Baum, Sichuan, China (© Juan Carlos Munoz/Minden)*
+|2026-12-20|**Region: de-DE**||
+||![](https://www.bing.com/th?id=OHR.Hamnoy_DE-DE8041102588_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Hamnoy_DE-DE8041102588_UHD.jpg)|
+||*Copyright: Nordlichter über Hamnøy in Norwegen (© Piotr Krzeslak/Shutterstock)*
 ||
 |||
-|2026-12-20|**Region: en-CA**||
-||![](https://www.bing.com/th?id=OHR.Ailuropoda_EN-CA4552764510_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_EN-CA4552764510_UHD.jpg)|
-||*Copyright: Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)*
+|2026-12-21|**Region: en-CA**||
+||![](https://www.bing.com/th?id=OHR.Hamnoy_EN-CA3155196649_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Hamnoy_EN-CA3155196649_UHD.jpg)|
+||*Copyright: Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)*
 ||
 |||
-|2026-12-20|**Region: en-GB**||
-||![](https://www.bing.com/th?id=OHR.Ailuropoda_EN-GB1188226248_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_EN-GB1188226248_UHD.jpg)|
-||*Copyright: Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)*
+|2026-12-21|**Region: en-GB**||
+||![](https://www.bing.com/th?id=OHR.Hamnoy_EN-GB4018996810_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Hamnoy_EN-GB4018996810_UHD.jpg)|
+||*Copyright: Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)*
 ||
 |||
-|2026-12-19|**Region: it-IT**||
-||![](https://www.bing.com/th?id=OHR.Ailuropoda_IT-IT2555328599_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_IT-IT2555328599_UHD.jpg)|
-||*Copyright: Due panda giganti arrampicati su un albero, Sichuan, Cina (© Juan Carlos Munoz/Minden)*
+|2026-12-20|**Region: it-IT**||
+||![](https://www.bing.com/th?id=OHR.Hamnoy_IT-IT5137714193_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Hamnoy_IT-IT5137714193_UHD.jpg)|
+||*Copyright: Aurora boreale su Hamnøy, Norvegia (© Piotr Krzeslak/Shutterstock)*
 ||
 |||
-|2026-12-19|**Region: es-ES**||
-||![](https://www.bing.com/th?id=OHR.Ailuropoda_ES-ES8648031847_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_ES-ES8648031847_UHD.jpg)|
-||*Copyright: Dos pandas gigantes trepando a un árbol, Sichuan, China (© Juan Carlos Munoz/Minden)*
+|2026-12-20|**Region: es-ES**||
+||![](https://www.bing.com/th?id=OHR.Hamnoy_ES-ES8739364935_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Hamnoy_ES-ES8739364935_UHD.jpg)|
+||*Copyright: Aurora boreal sobre Hamnøy, en Noruega (© Piotr Krzeslak/Shutterstock)*
 ||
 |||
-|2026-12-20|**Region: fr-CA**||
-||![](https://www.bing.com/th?id=OHR.Ailuropoda_FR-CA8126392444_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Ailuropoda_FR-CA8126392444_UHD.jpg)|
-||*Copyright: Deux pandas géants grimpant à un arbre, Sichuan, Chine (© Juan Carlos Munoz/Minden)*
+|2026-12-21|**Region: fr-CA**||
+||![](https://www.bing.com/th?id=OHR.Hamnoy_FR-CA8297940074_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.Hamnoy_FR-CA8297940074_UHD.jpg)|
+||*Copyright: Aurores boréales au-dessus de Hamnøy, Norvège (© Piotr Krzeslak/Shutterstock)*
 ||
 |||
 

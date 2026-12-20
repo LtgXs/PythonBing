@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-19
-![](https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_UHD.jpg&w=1000)Download: [Deux pandas géants acrobates, Sichuan, Chine (© Juan Carlos Munoz/Minden)](https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_UHD.jpg)
+Update: 2026-12-20
+![](https://www.bing.com/th?id=OHR.Hamnoy_FR-FR3502044720_UHD.jpg&w=1000)Download: [Aurores boréales au-dessus de Hamnøy, Norvège (© Piotr Krzeslak/Shutterstock)](https://www.bing.com/th?id=OHR.Hamnoy_FR-FR3502044720_UHD.jpg)
 
 Auto get programm by LtgX
