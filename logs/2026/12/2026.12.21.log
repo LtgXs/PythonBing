@@ -58,3 +58,63 @@ Python Interpreter Name: CPython
 [18:53:03] Picture infomations saved to  global/fr-CA/README.md
 [18:53:03] Picture infomations saved to global/fr-CA/history/2026/12/22_fr-CA.md
 Program exit at 18:53:03
+
+Program started at 22:47:56
+Operating System Name: Linux
+Operating System Version: #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervmee2he
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[22:47:56] Start geting CN Bing Wallpaper
+[22:47:56] Successful get url: https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg
+[22:47:56] Image saved to img/background.jpg
+[22:47:56] Info saved to README.md
+[22:47:56] Image saved to history/2026/12/22.md
+[22:47:56] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-21 17:47:56.512017-05:00
+[22:47:56] Successful get url: https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg
+[22:47:56] Picture infomations saved to  global/en-US/README.md
+[22:47:56] Picture infomations saved to global/en-US/history/2026/12/22_en-US.md
+[22:47:56] Start geting global Bing Wallpaper, region=ja-JP, local time is 2026-12-22 07:47:56.673867+09:00
+[22:47:56] Successful get url: https://www.bing.com/th?id=OHR.HolidayNeddick_JA-JP6725330333_UHD.jpg
+[22:47:56] Picture infomations saved to  global/ja-JP/README.md
+[22:47:56] Picture infomations saved to global/ja-JP/history/2026/12/22_ja-JP.md
+[22:47:56] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-22 04:17:56.793925+05:30
+[22:47:56] Successful get url: https://www.bing.com/th?id=OHR.HolidayNeddick_EN-IN4063465818_UHD.jpg
+[22:47:56] Picture infomations saved to  global/en-IN/README.md
+[22:47:56] Picture infomations saved to global/en-IN/history/2026/12/22_en-IN.md
+[22:47:56] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-21 19:47:56.932939-03:00
+[22:47:56] Successful get url: https://www.bing.com/th?id=OHR.Campeche_PT-BR4864958412_UHD.jpg
+[22:47:57] Picture infomations saved to  global/pt-BR/README.md
+[22:47:57] Picture infomations saved to global/pt-BR/history/2026/12/22_pt-BR.md
+[22:47:57] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-21 23:47:57.083328+01:00
+[22:47:57] Successful get url: https://www.bing.com/th?id=OHR.KunmingSolstice_FR-FR8827147750_UHD.jpg
+[22:47:57] Picture infomations saved to  global/fr-FR/README.md
+[22:47:57] Picture infomations saved to global/fr-FR/history/2026/12/21_fr-FR.md
+[22:47:57] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-21 23:47:57.201100+01:00
+[22:47:57] Successful get url: https://www.bing.com/th?id=OHR.KunmingSolstice_DE-DE8836702387_UHD.jpg
+[22:47:57] Picture infomations saved to  global/de-DE/README.md
+[22:47:57] Picture infomations saved to global/de-DE/history/2026/12/21_de-DE.md
+[22:47:57] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-21 17:47:57.354411-05:00
+[22:47:57] Successful get url: https://www.bing.com/th?id=OHR.KunmingSolstice_EN-CA4958077309_UHD.jpg
+[22:47:57] Picture infomations saved to  global/en-CA/README.md
+[22:47:57] Picture infomations saved to global/en-CA/history/2026/12/22_en-CA.md
+[22:47:57] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-21 22:47:57.464762+00:00
+[22:47:57] Successful get url: https://www.bing.com/th?id=OHR.KunmingSolstice_EN-GB2331509568_UHD.jpg
+[22:47:57] Picture infomations saved to  global/en-GB/README.md
+[22:47:57] Picture infomations saved to global/en-GB/history/2026/12/22_en-GB.md
+[22:47:57] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-21 23:47:57.655709+01:00
+[22:47:57] Successful get url: https://www.bing.com/th?id=OHR.KunmingSolstice_IT-IT5904753780_UHD.jpg
+[22:47:57] Picture infomations saved to  global/it-IT/README.md
+[22:47:57] Picture infomations saved to global/it-IT/history/2026/12/21_it-IT.md
+[22:47:57] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-21 23:47:57.883219+01:00
+[22:47:57] Successful get url: https://www.bing.com/th?id=OHR.KunmingSolstice_ES-ES8835328013_UHD.jpg
+[22:47:58] Picture infomations saved to  global/es-ES/README.md
+[22:47:58] Picture infomations saved to global/es-ES/history/2026/12/21_es-ES.md
+[22:47:58] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-21 17:47:58.058586-05:00
+[22:47:58] Successful get url: https://www.bing.com/th?id=OHR.KunmingSolstice_FR-CA8481470018_UHD.jpg
+[22:47:58] Picture infomations saved to  global/fr-CA/README.md
+[22:47:58] Picture infomations saved to global/fr-CA/history/2026/12/22_fr-CA.md
+Program exit at 22:47:58
