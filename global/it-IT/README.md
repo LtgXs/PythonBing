@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-20
-![](https://www.bing.com/th?id=OHR.Hamnoy_IT-IT5137714193_UHD.jpg&w=1000)Download: [Aurora boreale su Hamnøy, Norvegia (© Piotr Krzeslak/Shutterstock)](https://www.bing.com/th?id=OHR.Hamnoy_IT-IT5137714193_UHD.jpg)
+Update: 2026-12-21
+![](https://www.bing.com/th?id=OHR.KunmingSolstice_IT-IT5904753780_UHD.jpg&w=1000)Download: [Ponte dei Diciassette Archi, lago Kunming, Palazzo d’Estate di Pechino, Cina (© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_IT-IT5904753780_UHD.jpg)
 
 Auto get programm by LtgX

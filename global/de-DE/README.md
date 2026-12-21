@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-20
-![](https://www.bing.com/th?id=OHR.Hamnoy_DE-DE8041102588_UHD.jpg&w=1000)Download: [Nordlichter über Hamnøy in Norwegen (© Piotr Krzeslak/Shutterstock)](https://www.bing.com/th?id=OHR.Hamnoy_DE-DE8041102588_UHD.jpg)
+Update: 2026-12-21
+![](https://www.bing.com/th?id=OHR.KunmingSolstice_DE-DE8836702387_UHD.jpg&w=1000)Download: [Die Siebzehn-Bogen-Brücke über den Kunming-See im Sommerpalast von Peking, China (© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_DE-DE8836702387_UHD.jpg)
 
 Auto get programm by LtgX

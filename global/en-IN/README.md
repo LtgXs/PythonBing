@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-21
-![](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-IN3836668185_UHD.jpg&w=1000)Download: [The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-IN3836668185_UHD.jpg)
+Update: 2026-12-22
+![](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-IN4063465818_UHD.jpg&w=1000)Download: [Holiday lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images)](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-IN4063465818_UHD.jpg)
 
 Auto get programm by LtgX

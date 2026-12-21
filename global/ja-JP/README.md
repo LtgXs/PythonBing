@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-21
-![](https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_UHD.jpg&w=1000)Download: [北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_UHD.jpg)
+Update: 2026-12-22
+![](https://www.bing.com/th?id=OHR.HolidayNeddick_JA-JP6725330333_UHD.jpg&w=1000)Download: [: クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ (© DenisTangneyJr/Getty Images)](https://www.bing.com/th?id=OHR.HolidayNeddick_JA-JP6725330333_UHD.jpg)
 
 Auto get programm by LtgX

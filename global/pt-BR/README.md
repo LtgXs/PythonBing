@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-21
-![](https://www.bing.com/th?id=OHR.Hamnoy_PT-BR3310405207_UHD.jpg&w=1000)Download: [Aurora boreal sobre Hamnøy, na Noruega (© Piotr Krzeslak/Shutterstock)](https://www.bing.com/th?id=OHR.Hamnoy_PT-BR3310405207_UHD.jpg)
+Update: 2026-12-22
+![](https://www.bing.com/th?id=OHR.Campeche_PT-BR4864958412_UHD.jpg&w=1000)Download: [Florianópolis, Praia do Campeche, Brasil (© MaRabelo/Getty Images)](https://www.bing.com/th?id=OHR.Campeche_PT-BR4864958412_UHD.jpg)
 
 Auto get programm by LtgX
