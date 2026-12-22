@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-21
-![](https://www.bing.com/th?id=OHR.KunmingSolstice_FR-FR8827147750_UHD.jpg&w=1000)Download: [Le pont aux Dix-sept arches, Palais d’été de Beijing, Chine  (© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_FR-FR8827147750_UHD.jpg)
+Update: 2026-12-22
+![](https://www.bing.com/th?id=OHR.HolidayNeddick_FR-FR2982974277_UHD.jpg&w=1000)Download: [Phare de Cape Neddick illuminé, York, Maine, États-Unis (© DenisTangneyJr/Getty Images)](https://www.bing.com/th?id=OHR.HolidayNeddick_FR-FR2982974277_UHD.jpg)
 
 Auto get programm by LtgX

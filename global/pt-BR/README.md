@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-22
-![](https://www.bing.com/th?id=OHR.Campeche_PT-BR4864958412_UHD.jpg&w=1000)Download: [Florianópolis, Praia do Campeche, Brasil (© MaRabelo/Getty Images)](https://www.bing.com/th?id=OHR.Campeche_PT-BR4864958412_UHD.jpg)
+Update: 2026-12-23
+![](https://www.bing.com/th?id=OHR.HolidayNeddick_PT-BR7462659970_UHD.jpg&w=1000)Download: [Luzes festivas no farol Cape Neddick, em York, Maine, EUA (© DenisTangneyJr/Getty Images)](https://www.bing.com/th?id=OHR.HolidayNeddick_PT-BR7462659970_UHD.jpg)
 
 Auto get programm by LtgX
