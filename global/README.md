@@ -11,9 +11,9 @@
 ||*Copyright: エディンバラのレストラン「ザ・ドーム」、スコットランド (© Chris Mitchell Photography/Getty Images)*
 ||
 |||
-|2026-12-22|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-IN4063465818_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-IN4063465818_UHD.jpg)|
-||*Copyright: Holiday lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images)*
+|2026-12-23|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-IN4327068037_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-IN4327068037_UHD.jpg)|
+||*Copyright: The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)*
 ||
 |||
 |2026-12-23|**Region: pt-BR**||

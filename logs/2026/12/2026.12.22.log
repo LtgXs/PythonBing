@@ -58,3 +58,63 @@ Python Interpreter Name: CPython
 [16:41:01] Picture infomations saved to  global/fr-CA/README.md
 [16:41:01] Picture infomations saved to global/fr-CA/history/2026/12/23_fr-CA.md
 Program exit at 16:41:01
+
+Program started at 21:11:59
+Operating System Name: Linux
+Operating System Version: #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervmee2he
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[21:11:59] Start geting CN Bing Wallpaper
+[21:11:59] Successful get url: https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg
+[21:11:59] Image saved to img/background.jpg
+[21:11:59] Info saved to README.md
+[21:11:59] Image saved to history/2026/12/23.md
+[21:11:59] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-22 16:11:59.901125-05:00
+[21:11:59] Successful get url: https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg
+[21:12:00] Picture infomations saved to  global/en-US/README.md
+[21:12:00] Picture infomations saved to global/en-US/history/2026/12/23_en-US.md
+[21:12:00] Start geting global Bing Wallpaper, region=ja-JP, local time is 2026-12-23 06:12:00.037597+09:00
+[21:12:00] Successful get url: https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_UHD.jpg
+[21:12:00] Picture infomations saved to  global/ja-JP/README.md
+[21:12:00] Picture infomations saved to global/ja-JP/history/2026/12/23_ja-JP.md
+[21:12:00] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-23 02:42:00.274249+05:30
+[21:12:00] Successful get url: https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-IN4327068037_UHD.jpg
+[21:12:00] Picture infomations saved to  global/en-IN/README.md
+[21:12:00] Picture infomations saved to global/en-IN/history/2026/12/23_en-IN.md
+[21:12:00] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-22 18:12:00.400352-03:00
+[21:12:00] Successful get url: https://www.bing.com/th?id=OHR.HolidayNeddick_PT-BR7462659970_UHD.jpg
+[21:12:00] Picture infomations saved to  global/pt-BR/README.md
+[21:12:00] Picture infomations saved to global/pt-BR/history/2026/12/23_pt-BR.md
+[21:12:00] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-22 22:12:00.589075+01:00
+[21:12:00] Successful get url: https://www.bing.com/th?id=OHR.HolidayNeddick_FR-FR2982974277_UHD.jpg
+[21:12:00] Picture infomations saved to  global/fr-FR/README.md
+[21:12:00] Picture infomations saved to global/fr-FR/history/2026/12/22_fr-FR.md
+[21:12:00] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-22 22:12:00.905214+01:00
+[21:12:00] Successful get url: https://www.bing.com/th?id=OHR.HolidayNeddick_DE-DE9346584589_UHD.jpg
+[21:12:01] Picture infomations saved to  global/de-DE/README.md
+[21:12:01] Picture infomations saved to global/de-DE/history/2026/12/22_de-DE.md
+[21:12:01] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-22 16:12:01.245101-05:00
+[21:12:01] Successful get url: https://www.bing.com/th?id=OHR.HolidayNeddick_EN-CA5142157903_UHD.jpg
+[21:12:01] Picture infomations saved to  global/en-CA/README.md
+[21:12:01] Picture infomations saved to global/en-CA/history/2026/12/23_en-CA.md
+[21:12:01] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-22 21:12:01.642243+00:00
+[21:12:01] Successful get url: https://www.bing.com/th?id=OHR.HolidayNeddick_EN-GB3925885170_UHD.jpg
+[21:12:01] Picture infomations saved to  global/en-GB/README.md
+[21:12:01] Picture infomations saved to global/en-GB/history/2026/12/23_en-GB.md
+[21:12:01] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-22 22:12:01.818900+01:00
+[21:12:01] Successful get url: https://www.bing.com/th?id=OHR.HolidayNeddick_IT-IT6472449638_UHD.jpg
+[21:12:02] Picture infomations saved to  global/it-IT/README.md
+[21:12:02] Picture infomations saved to global/it-IT/history/2026/12/22_it-IT.md
+[21:12:02] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-22 22:12:02.210909+01:00
+[21:12:02] Successful get url: https://www.bing.com/th?id=OHR.HolidayNeddick_ES-ES8923613307_UHD.jpg
+[21:12:02] Picture infomations saved to  global/es-ES/README.md
+[21:12:02] Picture infomations saved to global/es-ES/history/2026/12/22_es-ES.md
+[21:12:02] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-22 16:12:02.411879-05:00
+[21:12:02] Successful get url: https://www.bing.com/th?id=OHR.HolidayNeddick_FR-CA8955420489_UHD.jpg
+[21:12:02] Picture infomations saved to  global/fr-CA/README.md
+[21:12:02] Picture infomations saved to global/fr-CA/history/2026/12/23_fr-CA.md
+Program exit at 21:12:02
