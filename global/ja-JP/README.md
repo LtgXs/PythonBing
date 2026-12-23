@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-23
-![](https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_UHD.jpg&w=1000)Download: [エディンバラのレストラン「ザ・ドーム」、スコットランド (© Chris Mitchell Photography/Getty Images)](https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_UHD.jpg)
+Update: 2026-12-24
+![](https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_UHD.jpg&w=1000)Download: [ザルツブルクのクリスマスマーケットに並ぶスノードーム、オーストリア (© George Pachantouris/Getty Images)](https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_UHD.jpg)
 
 Auto get programm by LtgX

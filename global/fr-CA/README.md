@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-23
-![](https://www.bing.com/th?id=OHR.HolidayNeddick_FR-CA8955420489_UHD.jpg&w=1000)Download: [Illuminations de Noël au phare de Cape Neddick, Maine, États-Unis (© DenisTangneyJr/Getty Images)](https://www.bing.com/th?id=OHR.HolidayNeddick_FR-CA8955420489_UHD.jpg)
+Update: 2026-12-24
+![](https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-CA9210174376_UHD.jpg&w=1000)Download: [Le Dome, Édimbourg, Écosse (© Chris Mitchell Photography/Getty Images)](https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-CA9210174376_UHD.jpg)
 
 Auto get programm by LtgX
