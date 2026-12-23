@@ -11,9 +11,9 @@
 ||*Copyright: ザルツブルクのクリスマスマーケットに並ぶスノードーム、オーストリア (© George Pachantouris/Getty Images)*
 ||
 |||
-|2026-12-23|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-IN4327068037_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-IN4327068037_UHD.jpg)|
-||*Copyright: The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)*
+|2026-12-24|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.SantaStockings_EN-IN4694279533_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.SantaStockings_EN-IN4694279533_UHD.jpg)|
+||*Copyright: Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)*
 ||
 |||
 |2026-12-24|**Region: pt-BR**||
