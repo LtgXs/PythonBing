@@ -58,3 +58,63 @@ Python Interpreter Name: CPython
 [16:25:55] Picture infomations saved to  global/fr-CA/README.md
 [16:25:55] Picture infomations saved to global/fr-CA/history/2026/12/25_fr-CA.md
 Program exit at 16:25:55
+
+Program started at 20:57:59
+Operating System Name: Linux
+Operating System Version: #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervmee2he
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[20:57:59] Start geting CN Bing Wallpaper
+[20:57:59] Successful get url: https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg
+[20:57:59] Image saved to img/background.jpg
+[20:57:59] Info saved to README.md
+[20:57:59] Image saved to history/2026/12/25.md
+[20:57:59] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-24 15:57:59.440687-05:00
+[20:57:59] Successful get url: https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg
+[20:57:59] Picture infomations saved to  global/en-US/README.md
+[20:57:59] Picture infomations saved to global/en-US/history/2026/12/25_en-US.md
+[20:57:59] Start geting global Bing Wallpaper, region=ja-JP, local time is 2026-12-25 05:57:59.525029+09:00
+[20:57:59] Successful get url: https://www.bing.com/th?id=OHR.LittleReindeer_JA-JP1667260639_UHD.jpg
+[20:57:59] Picture infomations saved to  global/ja-JP/README.md
+[20:57:59] Picture infomations saved to global/ja-JP/history/2026/12/25_ja-JP.md
+[20:57:59] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-25 02:27:59.643149+05:30
+[20:57:59] Successful get url: https://www.bing.com/th?id=OHR.LittleReindeer_EN-IN9005523269_UHD.jpg
+[20:57:59] Picture infomations saved to  global/en-IN/README.md
+[20:57:59] Picture infomations saved to global/en-IN/history/2026/12/25_en-IN.md
+[20:57:59] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-24 17:57:59.819491-03:00
+[20:57:59] Successful get url: https://www.bing.com/th?id=OHR.SantaStockings_PT-BR6414774662_UHD.jpg
+[20:57:59] Picture infomations saved to  global/pt-BR/README.md
+[20:57:59] Picture infomations saved to global/pt-BR/history/2026/12/25_pt-BR.md
+[20:57:59] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-24 21:57:59.934935+01:00
+[20:57:59] Successful get url: https://www.bing.com/th?id=OHR.SantaStockings_FR-FR7903278032_UHD.jpg
+[20:58:00] Picture infomations saved to  global/fr-FR/README.md
+[20:58:00] Picture infomations saved to global/fr-FR/history/2026/12/24_fr-FR.md
+[20:58:00] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-24 21:58:00.072916+01:00
+[20:58:00] Successful get url: https://www.bing.com/th?id=OHR.SantaStockings_DE-DE3974923242_UHD.jpg
+[20:58:00] Picture infomations saved to  global/de-DE/README.md
+[20:58:00] Picture infomations saved to global/de-DE/history/2026/12/24_de-DE.md
+[20:58:00] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-24 15:58:00.273315-05:00
+[20:58:00] Successful get url: https://www.bing.com/th?id=OHR.SantaStockings_EN-CA3313528274_UHD.jpg
+[20:58:00] Picture infomations saved to  global/en-CA/README.md
+[20:58:00] Picture infomations saved to global/en-CA/history/2026/12/25_en-CA.md
+[20:58:00] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-24 20:58:00.398781+00:00
+[20:58:00] Successful get url: https://www.bing.com/th?id=OHR.SantaStockings_EN-GB3689320023_UHD.jpg
+[20:58:00] Picture infomations saved to  global/en-GB/README.md
+[20:58:00] Picture infomations saved to global/en-GB/history/2026/12/25_en-GB.md
+[20:58:00] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-24 21:58:00.522805+01:00
+[20:58:00] Successful get url: https://www.bing.com/th?id=OHR.SantaStockings_IT-IT5704234745_UHD.jpg
+[20:58:00] Picture infomations saved to  global/it-IT/README.md
+[20:58:00] Picture infomations saved to global/it-IT/history/2026/12/24_it-IT.md
+[20:58:00] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-24 21:58:00.599350+01:00
+[20:58:00] Successful get url: https://www.bing.com/th?id=OHR.SantaStockings_ES-ES9105881802_UHD.jpg
+[20:58:00] Picture infomations saved to  global/es-ES/README.md
+[20:58:00] Picture infomations saved to global/es-ES/history/2026/12/24_es-ES.md
+[20:58:00] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-24 15:58:00.684045-05:00
+[20:58:00] Successful get url: https://www.bing.com/th?id=OHR.SantaStockings_FR-CA9426984647_UHD.jpg
+[20:58:00] Picture infomations saved to  global/fr-CA/README.md
+[20:58:00] Picture infomations saved to global/fr-CA/history/2026/12/25_fr-CA.md
+Program exit at 20:58:00
