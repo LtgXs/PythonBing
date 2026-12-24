@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-23
-![](https://www.bing.com/th?id=OHR.EdinburghHoliday_DE-DE0359548156_UHD.jpg&w=1000)Download: [Das Restaurant „The Dome“ in Edinburgh, Schottland (© Chris Mitchell Photography/Getty Images)](https://www.bing.com/th?id=OHR.EdinburghHoliday_DE-DE0359548156_UHD.jpg)
+Update: 2026-12-24
+![](https://www.bing.com/th?id=OHR.SantaStockings_DE-DE3974923242_UHD.jpg&w=1000)Download: [Schneekugeln auf einem Weihnachtsmarkt in Salzburg, Österreich (© George Pachantouris/Getty Images)](https://www.bing.com/th?id=OHR.SantaStockings_DE-DE3974923242_UHD.jpg)
 
 Auto get programm by LtgX

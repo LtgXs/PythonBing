@@ -1,14 +1,14 @@
 ## Today's Bing Wallpaper
 |      |      |      |
 | :----: | :----: | :----: |
-|2026-12-24|**Region: en-US**||
-||![](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg)|
-||*Copyright: The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)*
+|2026-12-25|**Region: en-US**||
+||![](https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg)|
+||*Copyright: Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)*
 ||
 |||
-|2026-12-24|**Region: ja-JP**||
-||![](https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_UHD.jpg)|
-||*Copyright: ザルツブルクのクリスマスマーケットに並ぶスノードーム、オーストリア (© George Pachantouris/Getty Images)*
+|2026-12-25|**Region: ja-JP**||
+||![](https://www.bing.com/th?id=OHR.LittleReindeer_JA-JP1667260639_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.LittleReindeer_JA-JP1667260639_UHD.jpg)|
+||*Copyright: 冬のトナカイ、ラップランド地方、フィンランド (© Oliver Borchert/Shutterstock)*
 ||
 |||
 |2026-12-24|**Region: en-IN**||
@@ -16,44 +16,44 @@
 ||*Copyright: Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)*
 ||
 |||
-|2026-12-24|**Region: pt-BR**||
-||![](https://www.bing.com/th?id=OHR.EdinburghHoliday_PT-BR4757871351_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.EdinburghHoliday_PT-BR4757871351_UHD.jpg)|
-||*Copyright: Restaurante The Dome, em Edimburgo, Escócia (© Chris Mitchell Photography/Getty Images)*
+|2026-12-25|**Region: pt-BR**||
+||![](https://www.bing.com/th?id=OHR.SantaStockings_PT-BR6414774662_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.SantaStockings_PT-BR6414774662_UHD.jpg)|
+||*Copyright: Globos de neve em um mercado de Natal em Salzburgo, Áustria (© George Pachantouris/Getty Images)*
 ||
 |||
-|2026-12-23|**Region: fr-FR**||
-||![](https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-FR6918707150_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-FR6918707150_UHD.jpg)|
-||*Copyright: Restaurant The Dome à Édimbourg, Écosse (© Chris Mitchell Photography/Getty Images)*
+|2026-12-24|**Region: fr-FR**||
+||![](https://www.bing.com/th?id=OHR.SantaStockings_FR-FR7903278032_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.SantaStockings_FR-FR7903278032_UHD.jpg)|
+||*Copyright: Boules à neige sur un marché de Noël à Salzbourg, Autriche (© George Pachantouris/Getty Images)*
 ||
 |||
-|2026-12-23|**Region: de-DE**||
-||![](https://www.bing.com/th?id=OHR.EdinburghHoliday_DE-DE0359548156_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.EdinburghHoliday_DE-DE0359548156_UHD.jpg)|
-||*Copyright: Das Restaurant „The Dome“ in Edinburgh, Schottland (© Chris Mitchell Photography/Getty Images)*
+|2026-12-24|**Region: de-DE**||
+||![](https://www.bing.com/th?id=OHR.SantaStockings_DE-DE3974923242_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.SantaStockings_DE-DE3974923242_UHD.jpg)|
+||*Copyright: Schneekugeln auf einem Weihnachtsmarkt in Salzburg, Österreich (© George Pachantouris/Getty Images)*
 ||
 |||
-|2026-12-24|**Region: en-CA**||
-||![](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-CA5313966107_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-CA5313966107_UHD.jpg)|
-||*Copyright: The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)*
+|2026-12-25|**Region: en-CA**||
+||![](https://www.bing.com/th?id=OHR.SantaStockings_EN-CA3313528274_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.SantaStockings_EN-CA3313528274_UHD.jpg)|
+||*Copyright: Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)*
 ||
 |||
-|2026-12-24|**Region: en-GB**||
-||![](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-GB3777281512_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-GB3777281512_UHD.jpg)|
-||*Copyright: The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)*
+|2026-12-25|**Region: en-GB**||
+||![](https://www.bing.com/th?id=OHR.SantaStockings_EN-GB3689320023_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.SantaStockings_EN-GB3689320023_UHD.jpg)|
+||*Copyright: Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)*
 ||
 |||
-|2026-12-23|**Region: it-IT**||
-||![](https://www.bing.com/th?id=OHR.EdinburghHoliday_IT-IT4576199087_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.EdinburghHoliday_IT-IT4576199087_UHD.jpg)|
-||*Copyright: Il ristorante The Dome a Edimburgo, Scozia (© Chris Mitchell Photography/Getty Images)*
+|2026-12-24|**Region: it-IT**||
+||![](https://www.bing.com/th?id=OHR.SantaStockings_IT-IT5704234745_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.SantaStockings_IT-IT5704234745_UHD.jpg)|
+||*Copyright: Sfere di neve in un mercatino di Natale, Salisburgo, Austria (© George Pachantouris/Getty Images)*
 ||
 |||
-|2026-12-23|**Region: es-ES**||
-||![](https://www.bing.com/th?id=OHR.EdinburghHoliday_ES-ES9018297415_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.EdinburghHoliday_ES-ES9018297415_UHD.jpg)|
-||*Copyright: Restaurante The Dome, en Edimburgo, Escocia (© Chris Mitchell Photography/Getty Images)*
+|2026-12-24|**Region: es-ES**||
+||![](https://www.bing.com/th?id=OHR.SantaStockings_ES-ES9105881802_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.SantaStockings_ES-ES9105881802_UHD.jpg)|
+||*Copyright: Bolas de nieve en un mercadillo navideño de Salzburgo, Austria (© George Pachantouris/Getty Images)*
 ||
 |||
-|2026-12-24|**Region: fr-CA**||
-||![](https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-CA9210174376_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-CA9210174376_UHD.jpg)|
-||*Copyright: Le Dome, Édimbourg, Écosse (© Chris Mitchell Photography/Getty Images)*
+|2026-12-25|**Region: fr-CA**||
+||![](https://www.bing.com/th?id=OHR.SantaStockings_FR-CA9426984647_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.SantaStockings_FR-CA9426984647_UHD.jpg)|
+||*Copyright: Boules à neige dans un marché de Noël à Salzbourg, Autriche (© George Pachantouris/Getty Images)*
 ||
 |||
 

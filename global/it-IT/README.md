@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-23
-![](https://www.bing.com/th?id=OHR.EdinburghHoliday_IT-IT4576199087_UHD.jpg&w=1000)Download: [Il ristorante The Dome a Edimburgo, Scozia (© Chris Mitchell Photography/Getty Images)](https://www.bing.com/th?id=OHR.EdinburghHoliday_IT-IT4576199087_UHD.jpg)
+Update: 2026-12-24
+![](https://www.bing.com/th?id=OHR.SantaStockings_IT-IT5704234745_UHD.jpg&w=1000)Download: [Sfere di neve in un mercatino di Natale, Salisburgo, Austria (© George Pachantouris/Getty Images)](https://www.bing.com/th?id=OHR.SantaStockings_IT-IT5704234745_UHD.jpg)
 
 Auto get programm by LtgX

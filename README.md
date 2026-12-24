@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-24
-![](https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg&w=1000)Download: [圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)](https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg)
+Update: 2026-12-25
+![](https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg&w=1000)Download: [冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)](https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg)
 
 Auto get programm by LtgX
