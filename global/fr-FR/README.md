@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-24
-![](https://www.bing.com/th?id=OHR.SantaStockings_FR-FR7903278032_UHD.jpg&w=1000)Download: [Boules à neige sur un marché de Noël à Salzbourg, Autriche (© George Pachantouris/Getty Images)](https://www.bing.com/th?id=OHR.SantaStockings_FR-FR7903278032_UHD.jpg)
+Update: 2026-12-25
+![](https://www.bing.com/th?id=OHR.LittleReindeer_FR-FR8976128323_UHD.jpg&w=1000)Download: [Rennes en Laponie, Finlande (© Oliver Borchert/Shutterstock)](https://www.bing.com/th?id=OHR.LittleReindeer_FR-FR8976128323_UHD.jpg)
 
 Auto get programm by LtgX

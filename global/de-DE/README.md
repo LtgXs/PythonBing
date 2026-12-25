@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-24
-![](https://www.bing.com/th?id=OHR.SantaStockings_DE-DE3974923242_UHD.jpg&w=1000)Download: [Schneekugeln auf einem Weihnachtsmarkt in Salzburg, Österreich (© George Pachantouris/Getty Images)](https://www.bing.com/th?id=OHR.SantaStockings_DE-DE3974923242_UHD.jpg)
+Update: 2026-12-25
+![](https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_UHD.jpg&w=1000)Download: [Rentiere im Winter, Lappland, Finnland (© Oliver Borchert/Shutterstock)](https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_UHD.jpg)
 
 Auto get programm by LtgX
