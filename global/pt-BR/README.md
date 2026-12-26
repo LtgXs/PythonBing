@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-26
-![](https://www.bing.com/th?id=OHR.LittleReindeer_PT-BR4546883431_UHD.jpg&w=1000)Download: [Rena no inverno, Lapônia, Finlândia (© Oliver Borchert/Shutterstock)](https://www.bing.com/th?id=OHR.LittleReindeer_PT-BR4546883431_UHD.jpg)
+Update: 2026-12-27
+![](https://www.bing.com/th?id=OHR.DerbyshireSnow_PT-BR9872156755_UHD.jpg&w=1000)Download: [Parque Nacional Peak District, Derbyshire, Inglaterra (© Pete Rowbottom/Getty Images)](https://www.bing.com/th?id=OHR.DerbyshireSnow_PT-BR9872156755_UHD.jpg)
 
 Auto get programm by LtgX

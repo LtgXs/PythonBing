@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-25
-![](https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_UHD.jpg&w=1000)Download: [Rentiere im Winter, Lappland, Finnland (© Oliver Borchert/Shutterstock)](https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_UHD.jpg)
+Update: 2026-12-26
+![](https://www.bing.com/th?id=OHR.DerbyshireSnow_DE-DE0035073771_UHD.jpg&w=1000)Download: [Peak-District-Nationalpark, Derbyshire, England (© Pete Rowbottom/Getty Images)](https://www.bing.com/th?id=OHR.DerbyshireSnow_DE-DE0035073771_UHD.jpg)
 
 Auto get programm by LtgX
