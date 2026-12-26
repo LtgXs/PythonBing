@@ -11,9 +11,9 @@
 ||*Copyright: イルリサット上空に広がるオーロラ、グリーンランド (© nevereverro/Getty Images)*
 ||
 |||
-|2026-12-26|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-IN5024579757_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-IN5024579757_UHD.jpg)|
-||*Copyright: Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)*
+|2026-12-27|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-IN9711236545_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-IN9711236545_UHD.jpg)|
+||*Copyright: Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)*
 ||
 |||
 |2026-12-27|**Region: pt-BR**||
