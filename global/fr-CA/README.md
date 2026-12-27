@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-27
-![](https://www.bing.com/th?id=OHR.DerbyshireSnow_FR-CA3936689553_UHD.jpg&w=1000)Download: [Parc national du Peak District, Derbyshire, Angleterre (© Pete Rowbottom/Getty Images)](https://www.bing.com/th?id=OHR.DerbyshireSnow_FR-CA3936689553_UHD.jpg)
+Update: 2026-12-28
+![](https://www.bing.com/th?id=OHR.GreenlandAurora_FR-CA4131798941_UHD.jpg&w=1000)Download: [Aurore boréale au-dessus d’Ilulissat, Groenland (© nevereverro/Getty Images)](https://www.bing.com/th?id=OHR.GreenlandAurora_FR-CA4131798941_UHD.jpg)
 
 Auto get programm by LtgX
