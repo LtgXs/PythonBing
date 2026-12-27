@@ -11,9 +11,9 @@
 ||*Copyright: サース・バフー寺院、グワーリヤル城、マディヤ・プラデーシュ州、インド (© ImagesofIndia/Shutterstock)*
 ||
 |||
-|2026-12-27|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-IN9711236545_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-IN9711236545_UHD.jpg)|
-||*Copyright: Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)*
+|2026-12-28|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-IN4887273314_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-IN4887273314_UHD.jpg)|
+||*Copyright: Sas Bahu Temple, Gwalior Fort, Madhya Pradesh (© ImagesofIndia/Shutterstock)*
 ||
 |||
 |2026-12-28|**Region: pt-BR**||
