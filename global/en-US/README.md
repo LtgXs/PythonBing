@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-28
-![](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg&w=1000)Download: [Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg)
+Update: 2026-12-29
+![](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&w=1000)Download: [Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg)
 
 Auto get programm by LtgX
