@@ -118,3 +118,63 @@ Python Interpreter Name: CPython
 [17:11:07] Picture infomations saved to  global/fr-CA/README.md
 [17:11:07] Picture infomations saved to global/fr-CA/history/2026/12/30_fr-CA.md
 Program exit at 17:11:07
+
+Program started at 21:58:32
+Operating System Name: Linux
+Operating System Version: #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervmee2he
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[21:58:32] Start geting CN Bing Wallpaper
+[21:58:32] Successful get url: https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg
+[21:58:32] Image saved to img/background.jpg
+[21:58:32] Info saved to README.md
+[21:58:32] Image saved to history/2026/12/30.md
+[21:58:32] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-29 16:58:32.944708-05:00
+[21:58:33] Successful get url: https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg
+[21:58:33] Picture infomations saved to  global/en-US/README.md
+[21:58:33] Picture infomations saved to global/en-US/history/2026/12/30_en-US.md
+[21:58:33] Start geting global Bing Wallpaper, region=ja-JP, local time is 2026-12-30 06:58:33.114721+09:00
+[21:58:33] Successful get url: https://www.bing.com/th?id=OHR.CastleCalascio_JA-JP4189662700_UHD.jpg
+[21:58:33] Picture infomations saved to  global/ja-JP/README.md
+[21:58:33] Picture infomations saved to global/ja-JP/history/2026/12/30_ja-JP.md
+[21:58:33] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-30 03:28:33.314343+05:30
+[21:58:33] Successful get url: https://www.bing.com/th?id=OHR.CastleCalascio_EN-IN1989606499_UHD.jpg
+[21:58:33] Picture infomations saved to  global/en-IN/README.md
+[21:58:33] Picture infomations saved to global/en-IN/history/2026/12/30_en-IN.md
+[21:58:33] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-29 18:58:33.546674-03:00
+[21:58:33] Successful get url: https://www.bing.com/th?id=OHR.BoholHills_PT-BR4784058325_UHD.jpg
+[21:58:33] Picture infomations saved to  global/pt-BR/README.md
+[21:58:33] Picture infomations saved to global/pt-BR/history/2026/12/30_pt-BR.md
+[21:58:33] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-29 22:58:33.677914+01:00
+[21:58:33] Successful get url: https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_UHD.jpg
+[21:58:33] Picture infomations saved to  global/fr-FR/README.md
+[21:58:33] Picture infomations saved to global/fr-FR/history/2026/12/29_fr-FR.md
+[21:58:33] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-29 22:58:33.867825+01:00
+[21:58:33] Successful get url: https://www.bing.com/th?id=OHR.BoholHills_DE-DE8844680409_UHD.jpg
+[21:58:34] Picture infomations saved to  global/de-DE/README.md
+[21:58:34] Picture infomations saved to global/de-DE/history/2026/12/29_de-DE.md
+[21:58:34] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-29 16:58:34.263520-05:00
+[21:58:34] Successful get url: https://www.bing.com/th?id=OHR.BoholHills_EN-CA1915602047_UHD.jpg
+[21:58:34] Picture infomations saved to  global/en-CA/README.md
+[21:58:34] Picture infomations saved to global/en-CA/history/2026/12/30_en-CA.md
+[21:58:34] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-29 21:58:34.468352+00:00
+[21:58:34] Successful get url: https://www.bing.com/th?id=OHR.BoholHills_EN-GB4248363253_UHD.jpg
+[21:58:34] Picture infomations saved to  global/en-GB/README.md
+[21:58:34] Picture infomations saved to global/en-GB/history/2026/12/30_en-GB.md
+[21:58:34] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-29 22:58:34.688439+01:00
+[21:58:34] Successful get url: https://www.bing.com/th?id=OHR.BoholHills_IT-IT3768711478_UHD.jpg
+[21:58:35] Picture infomations saved to  global/it-IT/README.md
+[21:58:35] Picture infomations saved to global/it-IT/history/2026/12/29_it-IT.md
+[21:58:35] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-29 22:58:35.049859+01:00
+[21:58:35] Successful get url: https://www.bing.com/th?id=OHR.BoholHills_ES-ES1439708923_UHD.jpg
+[21:58:35] Picture infomations saved to  global/es-ES/README.md
+[21:58:35] Picture infomations saved to global/es-ES/history/2026/12/29_es-ES.md
+[21:58:35] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-29 16:58:35.295442-05:00
+[21:58:35] Successful get url: https://www.bing.com/th?id=OHR.BoholHills_FR-CA4501201264_UHD.jpg
+[21:58:35] Picture infomations saved to  global/fr-CA/README.md
+[21:58:35] Picture infomations saved to global/fr-CA/history/2026/12/30_fr-CA.md
+Program exit at 21:58:35
