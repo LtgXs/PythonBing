@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-29
-![](https://www.bing.com/th?id=OHR.GwaliorTemple_PT-BR1907512131_UHD.jpg&w=1000)Download: [Templo Sas Bahu, Forte de Gwalior, Madhya Pradesh, Índia (© ImagesofIndia/Shutterstock)](https://www.bing.com/th?id=OHR.GwaliorTemple_PT-BR1907512131_UHD.jpg)
+Update: 2026-12-30
+![](https://www.bing.com/th?id=OHR.BoholHills_PT-BR4784058325_UHD.jpg&w=1000)Download: [Colinas de Chocolate em Bohol, Filipinas (© Maciej Rutkowski/Getty Images)](https://www.bing.com/th?id=OHR.BoholHills_PT-BR4784058325_UHD.jpg)
 
 Auto get programm by LtgX
