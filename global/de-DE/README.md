@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-28
-![](https://www.bing.com/th?id=OHR.GwaliorTemple_DE-DE9630445365_UHD.jpg&w=1000)Download: [Sas-Bahu-Tempel, Festung von Gwalior, Madhya Pradesh, Indien (© ImagesofIndia/Shutterstock)](https://www.bing.com/th?id=OHR.GwaliorTemple_DE-DE9630445365_UHD.jpg)
+Update: 2026-12-29
+![](https://www.bing.com/th?id=OHR.BoholHills_DE-DE8844680409_UHD.jpg&w=1000)Download: [Die Chocolate Hills auf Bohol, Philippinen (© Maciej Rutkowski/Getty Images)](https://www.bing.com/th?id=OHR.BoholHills_DE-DE8844680409_UHD.jpg)
 
 Auto get programm by LtgX
