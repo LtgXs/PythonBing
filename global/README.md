@@ -11,9 +11,9 @@
 ||*Copyright: 大晦日の深夜0時を迎えたビッグ・ベン、ロンドン、イングランド (© oversnap/Getty Images)*
 ||
 |||
-|2026-12-30|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.CastleCalascio_EN-IN1989606499_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.CastleCalascio_EN-IN1989606499_UHD.jpg)|
-||*Copyright: Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)*
+|2026-12-31|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.LondonNYE_EN-IN2867585790_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.LondonNYE_EN-IN2867585790_UHD.jpg)|
+||*Copyright: Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)*
 ||
 |||
 |2026-12-31|**Region: pt-BR**||
