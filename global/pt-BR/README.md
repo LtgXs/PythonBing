@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-30
-![](https://www.bing.com/th?id=OHR.BoholHills_PT-BR4784058325_UHD.jpg&w=1000)Download: [Colinas de Chocolate em Bohol, Filipinas (© Maciej Rutkowski/Getty Images)](https://www.bing.com/th?id=OHR.BoholHills_PT-BR4784058325_UHD.jpg)
+Update: 2026-12-31
+![](https://www.bing.com/th?id=OHR.CastleCalascio_PT-BR2344044828_UHD.jpg&w=1000)Download: [Castelo de Rocca Calascio, Abruzzo, Itália (© Robert Harding/Adobe Stock)](https://www.bing.com/th?id=OHR.CastleCalascio_PT-BR2344044828_UHD.jpg)
 
 Auto get programm by LtgX
