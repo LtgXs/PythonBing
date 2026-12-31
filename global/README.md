@@ -11,9 +11,9 @@
 ||*Copyright: 木の上で休むライオンたち、セレンゲティ国立公園、タンザニア (© Photoservice/Getty Images Plus)*
 ||
 |||
-|2026-12-31|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.LondonNYE_EN-IN2867585790_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.LondonNYE_EN-IN2867585790_UHD.jpg)|
-||*Copyright: Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)*
+|2027-01-01|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.TreeLions_EN-IN0702760887_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TreeLions_EN-IN0702760887_UHD.jpg)|
+||*Copyright: Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)*
 ||
 |||
 |2027-01-01|**Region: pt-BR**||
