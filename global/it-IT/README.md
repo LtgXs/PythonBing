@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-30
-![](https://www.bing.com/th?id=OHR.CastleCalascio_IT-IT3995748763_UHD.jpg&w=1000)Download: [Castello di Rocca Calascio, Abruzzo, Italia (© Robert Harding/Adobe Stock)](https://www.bing.com/th?id=OHR.CastleCalascio_IT-IT3995748763_UHD.jpg)
+Update: 2026-12-31
+![](https://www.bing.com/th?id=OHR.CapodannoTorino_IT-IT1367942406_UHD.jpg&w=1000)Download: [Fuochi d’artificio a Capodanno, Torino (© MartiBstock/ShutterStock)](https://www.bing.com/th?id=OHR.CapodannoTorino_IT-IT1367942406_UHD.jpg)
 
 Auto get programm by LtgX

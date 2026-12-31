@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-30
-![](https://www.bing.com/th?id=OHR.CastleCalascio_FR-FR2052296980_UHD.jpg&w=1000)Download: [Rocca Calascio, les Abruzzes, Italie (© Robert Harding/Adobe Stock)](https://www.bing.com/th?id=OHR.CastleCalascio_FR-FR2052296980_UHD.jpg)
+Update: 2026-12-31
+![](https://www.bing.com/th?id=OHR.LondonNYE_FR-FR8145249590_UHD.jpg&w=1000)Download: [Big Ben le soir du réveillon, Londres, Angleterre (© oversnap/Getty Images)](https://www.bing.com/th?id=OHR.LondonNYE_FR-FR8145249590_UHD.jpg)
 
 Auto get programm by LtgX

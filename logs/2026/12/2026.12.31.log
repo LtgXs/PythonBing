@@ -1,0 +1,60 @@
+
+Program started at 17:07:25
+Operating System Name: Linux
+Operating System Version: #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervmtxfie
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[17:07:25] Start geting CN Bing Wallpaper
+[17:07:25] Successful get url: https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg
+[17:07:26] Image saved to img/background.jpg
+[17:07:26] Info saved to README.md
+[17:07:26] Image saved to history/2027/01/01.md
+[17:07:26] Start geting global Bing Wallpaper, region=en-US, local time is 2026-12-31 12:07:26.012321-05:00
+[17:07:26] Successful get url: https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg
+[17:07:26] Picture infomations saved to  global/en-US/README.md
+[17:07:26] Picture infomations saved to global/en-US/history/2027/01/01_en-US.md
+[17:07:26] Start geting global Bing Wallpaper, region=ja-JP, local time is 2027-01-01 02:07:26.176339+09:00
+[17:07:26] Successful get url: https://www.bing.com/th?id=OHR.TreeLions_JA-JP8070279782_UHD.jpg
+[17:07:26] Picture infomations saved to  global/ja-JP/README.md
+[17:07:26] Picture infomations saved to global/ja-JP/history/2027/01/01_ja-JP.md
+[17:07:26] Start geting global Bing Wallpaper, region=en-IN, local time is 2026-12-31 22:37:26.403255+05:30
+[17:07:26] Successful get url: https://www.bing.com/th?id=OHR.LondonNYE_EN-IN2867585790_UHD.jpg
+[17:07:26] Picture infomations saved to  global/en-IN/README.md
+[17:07:26] Picture infomations saved to global/en-IN/history/2026/12/31_en-IN.md
+[17:07:26] Start geting global Bing Wallpaper, region=pt-BR, local time is 2026-12-31 14:07:26.598028-03:00
+[17:07:26] Successful get url: https://www.bing.com/th?id=OHR.LondonNYE_PT-BR2636715556_UHD.jpg
+[17:07:26] Picture infomations saved to  global/pt-BR/README.md
+[17:07:26] Picture infomations saved to global/pt-BR/history/2027/01/01_pt-BR.md
+[17:07:26] Start geting global Bing Wallpaper, region=fr-FR, local time is 2026-12-31 18:07:26.686812+01:00
+[17:07:26] Successful get url: https://www.bing.com/th?id=OHR.LondonNYE_FR-FR8145249590_UHD.jpg
+[17:07:26] Picture infomations saved to  global/fr-FR/README.md
+[17:07:26] Picture infomations saved to global/fr-FR/history/2026/12/31_fr-FR.md
+[17:07:26] Start geting global Bing Wallpaper, region=de-DE, local time is 2026-12-31 18:07:26.812884+01:00
+[17:07:26] Successful get url: https://www.bing.com/th?id=OHR.LondonNYE_DE-DE7304061780_UHD.jpg
+[17:07:27] Picture infomations saved to  global/de-DE/README.md
+[17:07:27] Picture infomations saved to global/de-DE/history/2026/12/31_de-DE.md
+[17:07:27] Start geting global Bing Wallpaper, region=en-CA, local time is 2026-12-31 12:07:27.067769-05:00
+[17:07:27] Successful get url: https://www.bing.com/th?id=OHR.LondonNYE_EN-CA2253844049_UHD.jpg
+[17:07:27] Picture infomations saved to  global/en-CA/README.md
+[17:07:27] Picture infomations saved to global/en-CA/history/2027/01/01_en-CA.md
+[17:07:27] Start geting global Bing Wallpaper, region=en-GB, local time is 2026-12-31 17:07:27.205812+00:00
+[17:07:27] Successful get url: https://www.bing.com/th?id=OHR.LondonNYE_EN-GB4428693194_UHD.jpg
+[17:07:27] Picture infomations saved to  global/en-GB/README.md
+[17:07:27] Picture infomations saved to global/en-GB/history/2027/01/01_en-GB.md
+[17:07:27] Start geting global Bing Wallpaper, region=it-IT, local time is 2026-12-31 18:07:27.340931+01:00
+[17:07:27] Successful get url: https://www.bing.com/th?id=OHR.CapodannoTorino_IT-IT1367942406_UHD.jpg
+[17:07:27] Picture infomations saved to  global/it-IT/README.md
+[17:07:27] Picture infomations saved to global/it-IT/history/2026/12/31_it-IT.md
+[17:07:27] Start geting global Bing Wallpaper, region=es-ES, local time is 2026-12-31 18:07:27.507037+01:00
+[17:07:27] Successful get url: https://www.bing.com/th?id=OHR.LondonNYE_ES-ES6909295031_UHD.jpg
+[17:07:27] Picture infomations saved to  global/es-ES/README.md
+[17:07:27] Picture infomations saved to global/es-ES/history/2026/12/31_es-ES.md
+[17:07:27] Start geting global Bing Wallpaper, region=fr-CA, local time is 2026-12-31 12:07:27.629677-05:00
+[17:07:27] Successful get url: https://www.bing.com/th?id=OHR.LondonNYE_FR-CA4844778718_UHD.jpg
+[17:07:27] Picture infomations saved to  global/fr-CA/README.md
+[17:07:27] Picture infomations saved to global/fr-CA/history/2027/01/01_fr-CA.md
+Program exit at 17:07:27
