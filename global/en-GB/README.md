@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2027-01-01
-![](https://www.bing.com/th?id=OHR.LondonNYE_EN-GB4428693194_UHD.jpg&w=1000)Download: [Big Ben at midnight on New Year's Eve, London (© oversnap/Getty Images)](https://www.bing.com/th?id=OHR.LondonNYE_EN-GB4428693194_UHD.jpg)
+Update: 2027-01-02
+![](https://www.bing.com/th?id=OHR.TreeLions_EN-GB1743366444_UHD.jpg&w=1000)Download: [Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)](https://www.bing.com/th?id=OHR.TreeLions_EN-GB1743366444_UHD.jpg)
 
 Auto get programm by LtgX

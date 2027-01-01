@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2026-12-31
-![](https://www.bing.com/th?id=OHR.CapodannoTorino_IT-IT1367942406_UHD.jpg&w=1000)Download: [Fuochi d’artificio a Capodanno, Torino (© MartiBstock/ShutterStock)](https://www.bing.com/th?id=OHR.CapodannoTorino_IT-IT1367942406_UHD.jpg)
+Update: 2027-01-01
+![](https://www.bing.com/th?id=OHR.TreeLions_IT-IT4616749977_UHD.jpg&w=1000)Download: [Leoni che riposano su un albero, Parco Nazionale del Serengeti, Tanzania (© Photoservice/Getty Images Plus)](https://www.bing.com/th?id=OHR.TreeLions_IT-IT4616749977_UHD.jpg)
 
 Auto get programm by LtgX
