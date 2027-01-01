@@ -11,9 +11,9 @@
 ||*Copyright: シェズリー湖に映るモンブラン山群、シャモニー、オート・サヴォワ県、フランス (© Roberto Moiola/Getty Images)*
 ||
 |||
-|2027-01-01|**Region: en-IN**||
-||![](https://www.bing.com/th?id=OHR.TreeLions_EN-IN0702760887_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.TreeLions_EN-IN0702760887_UHD.jpg)|
-||*Copyright: Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)*
+|2027-01-02|**Region: en-IN**||
+||![](https://www.bing.com/th?id=OHR.BlancMassif_EN-IN4611374319_UHD.jpg&pid=hp&w=1152&h=648&rs=1&c=4)| [download](https://www.bing.com/th?id=OHR.BlancMassif_EN-IN4611374319_UHD.jpg)|
+||*Copyright: Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France (© Roberto Moiola/Getty Images)*
 ||
 |||
 |2027-01-02|**Region: pt-BR**||

@@ -58,3 +58,63 @@ Python Interpreter Name: CPython
 [17:19:01] Picture infomations saved to  global/fr-CA/README.md
 [17:19:01] Picture infomations saved to global/fr-CA/history/2027/01/02_fr-CA.md
 Program exit at 17:19:01
+
+Program started at 21:54:41
+Operating System Name: Linux
+Operating System Version: #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026
+System Architecture: ('64bit', 'ELF')
+Computer Type: x86_64
+Computer Name: runnervmtxfie
+Processor Type: 
+Python Version: 3.12.16
+Python Interpreter Name: CPython
+[21:54:42] Start geting CN Bing Wallpaper
+[21:54:42] Successful get url: https://www.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg
+[21:54:42] Image saved to img/background.jpg
+[21:54:42] Info saved to README.md
+[21:54:42] Image saved to history/2027/01/02.md
+[21:54:42] Start geting global Bing Wallpaper, region=en-US, local time is 2027-01-01 16:54:42.165324-05:00
+[21:54:42] Successful get url: https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg
+[21:54:42] Picture infomations saved to  global/en-US/README.md
+[21:54:42] Picture infomations saved to global/en-US/history/2027/01/02_en-US.md
+[21:54:42] Start geting global Bing Wallpaper, region=ja-JP, local time is 2027-01-02 06:54:42.289702+09:00
+[21:54:42] Successful get url: https://www.bing.com/th?id=OHR.BlancMassif_JA-JP4980002255_UHD.jpg
+[21:54:42] Picture infomations saved to  global/ja-JP/README.md
+[21:54:42] Picture infomations saved to global/ja-JP/history/2027/01/02_ja-JP.md
+[21:54:42] Start geting global Bing Wallpaper, region=en-IN, local time is 2027-01-02 03:24:42.499298+05:30
+[21:54:42] Successful get url: https://www.bing.com/th?id=OHR.BlancMassif_EN-IN4611374319_UHD.jpg
+[21:54:42] Picture infomations saved to  global/en-IN/README.md
+[21:54:42] Picture infomations saved to global/en-IN/history/2027/01/02_en-IN.md
+[21:54:42] Start geting global Bing Wallpaper, region=pt-BR, local time is 2027-01-01 18:54:42.651105-03:00
+[21:54:42] Successful get url: https://www.bing.com/th?id=OHR.TreeLions_PT-BR5229932422_UHD.jpg
+[21:54:42] Picture infomations saved to  global/pt-BR/README.md
+[21:54:42] Picture infomations saved to global/pt-BR/history/2027/01/02_pt-BR.md
+[21:54:42] Start geting global Bing Wallpaper, region=fr-FR, local time is 2027-01-01 22:54:42.750828+01:00
+[21:54:42] Successful get url: https://www.bing.com/th?id=OHR.TreeLions_FR-FR1396262380_UHD.jpg
+[21:54:42] Picture infomations saved to  global/fr-FR/README.md
+[21:54:42] Picture infomations saved to global/fr-FR/history/2027/01/01_fr-FR.md
+[21:54:42] Start geting global Bing Wallpaper, region=de-DE, local time is 2027-01-01 22:54:42.875274+01:00
+[21:54:42] Successful get url: https://www.bing.com/th?id=OHR.TreeLions_DE-DE4915515039_UHD.jpg
+[21:54:42] Picture infomations saved to  global/de-DE/README.md
+[21:54:42] Picture infomations saved to global/de-DE/history/2027/01/01_de-DE.md
+[21:54:42] Start geting global Bing Wallpaper, region=en-CA, local time is 2027-01-01 16:54:42.986456-05:00
+[21:54:43] Successful get url: https://www.bing.com/th?id=OHR.TreeLions_EN-CA0299371880_UHD.jpg
+[21:54:43] Picture infomations saved to  global/en-CA/README.md
+[21:54:43] Picture infomations saved to global/en-CA/history/2027/01/02_en-CA.md
+[21:54:43] Start geting global Bing Wallpaper, region=en-GB, local time is 2027-01-01 21:54:43.095089+00:00
+[21:54:43] Successful get url: https://www.bing.com/th?id=OHR.TreeLions_EN-GB1743366444_UHD.jpg
+[21:54:43] Picture infomations saved to  global/en-GB/README.md
+[21:54:43] Picture infomations saved to global/en-GB/history/2027/01/02_en-GB.md
+[21:54:43] Start geting global Bing Wallpaper, region=it-IT, local time is 2027-01-01 22:54:43.229267+01:00
+[21:54:43] Successful get url: https://www.bing.com/th?id=OHR.TreeLions_IT-IT4616749977_UHD.jpg
+[21:54:43] Picture infomations saved to  global/it-IT/README.md
+[21:54:43] Picture infomations saved to global/it-IT/history/2027/01/01_it-IT.md
+[21:54:43] Start geting global Bing Wallpaper, region=es-ES, local time is 2027-01-01 22:54:43.592126+01:00
+[21:54:43] Successful get url: https://www.bing.com/th?id=OHR.TreeLions_ES-ES1955401832_UHD.jpg
+[21:54:43] Picture infomations saved to  global/es-ES/README.md
+[21:54:43] Picture infomations saved to global/es-ES/history/2027/01/01_es-ES.md
+[21:54:43] Start geting global Bing Wallpaper, region=fr-CA, local time is 2027-01-01 16:54:43.728738-05:00
+[21:54:43] Successful get url: https://www.bing.com/th?id=OHR.TreeLions_FR-CA0433981926_UHD.jpg
+[21:54:43] Picture infomations saved to  global/fr-CA/README.md
+[21:54:43] Picture infomations saved to global/fr-CA/history/2027/01/02_fr-CA.md
+Program exit at 21:54:43
