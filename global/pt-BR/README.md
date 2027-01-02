@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2027-01-02
-![](https://www.bing.com/th?id=OHR.TreeLions_PT-BR5229932422_UHD.jpg&w=1000)Download: [Leões descansando em uma árvore, Parque Nacional do Serengeti, Tanzânia (© Photoservice/Getty Images Plus)](https://www.bing.com/th?id=OHR.TreeLions_PT-BR5229932422_UHD.jpg)
+Update: 2027-01-03
+![](https://www.bing.com/th?id=OHR.BlancMassif_PT-BR3128135473_UHD.jpg&w=1000)Download: [Maciço do Mont Blanc refletido nos Lagos de Chéserys, Chamonix, Alta Saboia, França (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.BlancMassif_PT-BR3128135473_UHD.jpg)
 
 Auto get programm by LtgX

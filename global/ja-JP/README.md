@@ -1,5 +1,5 @@
 ## Today's Bing Wallpaper
-Update: 2027-01-02
-![](https://www.bing.com/th?id=OHR.BlancMassif_JA-JP4980002255_UHD.jpg&w=1000)Download: [シェズリー湖に映るモンブラン山群、シャモニー、オート・サヴォワ県、フランス (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.BlancMassif_JA-JP4980002255_UHD.jpg)
+Update: 2027-01-03
+![](https://www.bing.com/th?id=OHR.GoldenKing_JA-JP7325907580_UHD.jpg&w=1000)Download: [ツタンカーメンの黄金の棺、大エジプト博物館、ギザ、エジプト (© Mohamed el-Shahed/Getty Images)](https://www.bing.com/th?id=OHR.GoldenKing_JA-JP7325907580_UHD.jpg)
 
 Auto get programm by LtgX
